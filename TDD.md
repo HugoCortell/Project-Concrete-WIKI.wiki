@@ -57,7 +57,7 @@ Due to time constraints, heavy usage of third party plugins and content will be 
 Text goes here
 ## Methodology - Programming
 Text goes here
-# Folder Structure
+### Folder Structure
 ***NOTE: The folder structure will be made for ease of development, some items might be located near relevant items instead of the default designated location.***  
 Tabbing keeps selecting the "save" button instead of adding actual tabs so I guess I cant make a list right now please come aback later.
 ## Methodology - Visuals & Audio
