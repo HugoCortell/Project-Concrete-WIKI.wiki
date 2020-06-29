@@ -1,0 +1,64 @@
+# Technical Design Document  
+This Technical Design Document includes all details necessary to understand a general overview of resource utilization and execution of design ideals listed on the Game Design Document.  
+## Light Summary Description
+Project Concrete is a first-person (HTC-Vive) VR light-platforming puzzle game.
+## Similar titles
+[Watching Paint Dry: The Game](https://www.moddb.com/mods/watching-paint-dry-the-game) - Story direction  
+[I expect you to die](https://iexpectyoutodie.schellgames.com/) - VR Interactions and puzzle-solving  
+[Pavlov VR](https://store.steampowered.com/app/555160/Pavlov_VR/) - VR movement scheme  
+
+## Tools- Hardware
+| Item | Price Range (USD)|
+| ------ | ------ |
+| VR-Ready Computer| 500 - 1500|
+| Microsoft Windows 10| 150|
+| Original HTC Vive| 250 - 800|
+| External Microphone| 20 - 150|
+## Tools- Software (General)
+In terms of software, our team is committed to utilizing free, open-source tools whenever possible.  
+
+| Item | Price Range (USD)|
+| ------ | ------ |
+| Unity| FREE|
+| Discord| FREE|
+| Github| FREE|
+| Visual Studio Community| FREE|
+### Tools- Software - Art, Visuals & Audio
+| Item | Price Range (USD)|
+| ------ | ------ |
+| GIMP| FREE|
+| Materialize| FREE|
+| Audacity| FREE|
+| Shotcut| FREE|
+| Blender| FREE|
+### Tools - Software - Unity Plugins & Third Party Content  
+Due to time constraints, heavy usage of third party plugins and content will be utilized to most effectively implement assets into the game without the expenditure of manpower.
+
+| Item | Link| Reasoning|
+| ------ | ------ | ------ |
+| Sabre GSC| [Link](https://github.com/sabresaurus/SabreCSG/wiki)| Reduces artistic cost of level design|
+| Realtime CSG| [Link](https://realtimecsg.com/index.html)| Replacement for Sabre during production|
+| LightShafts| [Link](https://github.com/Kerfuffles/LightShafts)| Improves visual fidelity of light|
+| Fake Interiors| [Link](https://assetstore.unity.com/packages/vfx/shaders/fake-interiors-free-104029)| Reduces performance costs of level design|
+| Amplify Occlusion| [Link](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/amplify-occlusion-56739)| Improves visual fidelity of world objects|
+| GenericIKSystem| [Link](https://github.com/kitepro/UnityGenericIKSystem)| Implements IK system|
+| Mesh Combiner| [Link](https://github.com/dawid-t/Mesh-Combiner)| Reduces Draw Calls|
+| cell | [Link](XXXX)| cell |
+## Milestones  
+***NOTE: Date is listed as DD/MM/YYYY.***
+
+| Stage| Deadline| Accomplishment Goal|
+| ------ | ------ | ------ |
+| Movement Prototype| UNKNOWN| Creation of basic showcase of movement|
+| Interaction Prototype| UNKNOWN| Creation of basic physical interactions|
+| Voice Command Implementation| UNKNOWN| Implementation of voice recognition libraries|
+| cell | UNKNOWN| cell |
+## Methodology - Game Design
+Text goes here
+## Methodology - Programming
+Text goes here
+# Folder Structure
+***NOTE: The folder structure will be made for ease of development, some items might be located near relevant items instead of the default designated location.***  
+Tabbing keeps selecting the "save" button instead of adding actual tabs so I guess I cant make a list right now please come aback later.
+## Methodology - Visuals & Audio
+Text goes here
