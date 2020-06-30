@@ -31,7 +31,7 @@ In terms of software, our team is committed to utilizing free, open-source tools
 | Audacity| FREE|
 | Shotcut| FREE|
 | Blender| FREE|
-### Tools - Software - Unity Plugins & Third Party Content  
+### Tools - Software - Unity Plugins & Third-Party Content  
 Due to time constraints, heavy usage of third party plugins and content will be utilized to most effectively implement assets into the game without the expenditure of manpower.
 
 | Item | Link| Reasoning|
@@ -53,12 +53,13 @@ Due to time constraints, heavy usage of third party plugins and content will be 
 | Interaction Prototype| UNKNOWN| Creation of basic physical interactions|
 | Voice Command Implementation| UNKNOWN| Implementation of voice recognition libraries|
 | cell | UNKNOWN| cell |
-## Methodology - Game Design
-Text goes here
-## Methodology - Programming
-Text goes here
+## Methodology - Game Design Implementation
+This section includes details about the implementation (both as a general overview and programming specifics) of the contents stated in the Game Design Document.
+### Implementation of Voice Recognition Library  
+For the voice recognition library, I will be using the windows 10 built-in "Cortana" system comes with all standard versions of Unity.  
+Unlike most other code, voice recognition -related lines will use `cases` instead of `if statements` in order to comply with programming standards presented by Microsoft on their documentation.
+
+Design-wise, *all voice commands will be made to be executed with no more than **a single word***, anything more would be overcomplicated both on a technical level in terms of response-time performance and in terms of the end user's experience.
 ### Folder Structure
 ***NOTE: The folder structure will be made for ease of development, some items might be located near relevant items instead of the default designated location.***  
-Tabbing keeps selecting the "save" button instead of adding actual tabs so I guess I cant make a list right now please come aback later.
-## Methodology - Visuals & Audio
-Text goes here
+Tabbing keeps selecting the "save" button instead of adding actual tabs so I guess I cant make a list right now please come back later.
