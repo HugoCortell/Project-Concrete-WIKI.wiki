@@ -2,6 +2,8 @@
 The documents presented below will all be shorter than those presented by teams with more manpower,  
 but will hopefully still provide sufficient insight through the usage of exact words & will deliver in expectations of quality.
 ## List of Relevant pages
+### Report Journal
+[View RJ page](https://github.com/HugoCortell/Project-Concrete/wiki/RJ)  
 ### Game Design Document
 [View GDD page](https://github.com/HugoCortell/Project-Concrete/wiki/GDD)  
 [View CDD page](https://github.com/HugoCortell/Project-Concrete/wiki/CDD)  
