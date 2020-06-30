@@ -76,4 +76,5 @@ The highlight vision allows the player to highlight important objects within his
 
 The game manager will upon loading a new level find and clear the player's "important" object array, then it will find an object named "Local Database" which stores that level's level-specific references (they are assigned in-editor) and have the player copy its "important" object array over.  
 Once this is done, the player will be able to activate this ability, which upon activation will get every object in the array using `foreach` and apply a shader which makes it glow red. This can be toggled using a simple boolean.  
+
 ![](https://cdn.discordapp.com/attachments/727625891076898826/727625923423109190/TDDexp.jpg)
