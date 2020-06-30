@@ -63,3 +63,17 @@ Design-wise, *all voice commands will be made to be executed with no more than *
 ### Folder Structure
 ***NOTE: The folder structure will be made for ease of development, some items might be located near relevant items instead of the default designated location.***  
 Tabbing keeps selecting the "save" button instead of adding actual tabs so I guess I cant make a list right now please come back later.
+
+# Technical Design Document - Mechanics Breakdown  
+## VR-Related Interactions  
+
+## Speech-Specific Interaction  
+
+## Abilities  
+Abilities are the player's superpowers, they are presented as [Word here for the field of medicine of peg legs] enhancements.
+### Highlight Vision  
+The highlight vision allows the player to highlight important objects within his field of view.  
+
+The game manager will upon loading a new level find and clear the player's "important" object array, then it will find an object named "Local Database" which stores that level's level-specific references (they are assigned in-editor) and have the player copy its "important" object array over.  
+Once this is done, the player will be able to activate this ability, which upon activation will get every object in the array using `foreach` and apply a shader which makes it glow red. This can be toggled using a simple boolean.  
+![](https://cdn.discordapp.com/attachments/727625891076898826/727625923423109190/TDDexp.jpg)
