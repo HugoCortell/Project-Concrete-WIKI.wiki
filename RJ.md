@@ -1,1 +1,12 @@
-aaaaaaaaaaaaaaaaaaaa
+# Report Journal
+Originally titled "Daily Report Journal" but later renamed due to doubts about commitment to such a time-consuming process.  
+The language showcased here may not be optimal or even at times safe for work, this is a personal report.  
+_**NOTE: There might be some reports that have the same day written, this is because my work time is 6pm to 6am.**_  
+
+## Pre-Milestones  
+This section encompasses all work done previous to any milestone, this is pre-prototype stuff.
+### Day 000 [00/00/0000]  
+* This is a sample section, and this is its sample description.  
+### Day 001 [29/06/2020]  
+* Updated Unity to 2019.4.1f1 (LTS), this will be the version used for the entire project unless I were to encounter technical issues, in which case I will downgrade to 2018.X.X.  
+* Downloaded VRTK4 Beta so I may tomorrow use the Tilia packages.
