@@ -38,7 +38,7 @@ Due to time constraints, heavy usage of third party plugins and content will be 
 | ------ | ------ | ------ |
 | Sabre GSC| [Link](https://github.com/sabresaurus/SabreCSG/wiki)| Reduces artistic cost of level design|
 | Realtime CSG| [Link](https://realtimecsg.com/index.html)| Replacement for Sabre during production|
-| LightShafts| [Link](https://github.com/Kerfuffles/LightShafts)| Improves visual fidelity of light|
+| LightShafts| [Link](https://github.com/robertcupisz/LightShafts)| Improves visual fidelity of light|
 | Fake Interiors| [Link](https://assetstore.unity.com/packages/vfx/shaders/fake-interiors-free-104029)| Reduces performance costs of level design|
 | Amplify Occlusion| [Link](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/amplify-occlusion-56739)| Improves visual fidelity of world objects|
 | GenericIKSystem| [Link](https://github.com/kitepro/UnityGenericIKSystem)| Implements IK system|
