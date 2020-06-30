@@ -61,8 +61,35 @@ Unlike most other code, voice recognition -related lines will use `cases` instea
 
 Design-wise, *all voice commands will be made to be executed with no more than **a single word***, anything more would be overcomplicated both on a technical level in terms of response-time performance and in terms of the end user's experience.
 ### Folder Structure
-***NOTE: The folder structure will be made for ease of development, some items might be located near relevant items instead of the default designated location.***  
-Tabbing keeps selecting the "save" button instead of adding actual tabs so I guess I cant make a list right now please come back later.
+***NOTE: The folder structure will be made for ease of development, some items might be located near other relevant items instead of the default designated location.***  
+
+```YAML
+ Assets
+    ├───Art
+    │   ├───2D
+    │   │   ├───Materials
+    │   │   ├───Other
+    │   │   ├───Sprites
+    │   │   │   ├───Animated
+    │   │   │   └───Static
+    │   │   └───UI
+    │   └───3D
+    │       ├───Animations
+    │       └───Models
+    ├───Audio
+    │   ├───SFX
+    │   │   ├───Player
+    │   │   └───World
+    │   └───VO
+    │       ├───AI
+    │       ├───GOD
+    │       └───Others
+    ├───Scenes
+    │   └───[Scenes]
+    ├───Scripts
+    │   └───[Function-Specific]
+    └───[Plugin Folders]
+```
 
 # Technical Design Document - Mechanics Breakdown  
 ## VR-Related Interactions  
