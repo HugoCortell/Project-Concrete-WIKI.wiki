@@ -7,6 +7,14 @@ Project Concrete is a first-person (HTC-Vive) VR light-platforming puzzle game.
 [I expect you to die](https://iexpectyoutodie.schellgames.com/) - VR Interactions and puzzle-solving  
 [Pavlov VR](https://store.steampowered.com/app/555160/Pavlov_VR/) - VR movement scheme  
 
+## Engine evaluation & Target Platform  
+Unity is indisputably the best choice for our project, every team member has experience with the engine and at least a basic understanding of C#.  
+Not just that, but Unity has much more free and open third-party content than any other engine on the open market today, third-party tools, plugins and assets are essential to our development plan if we wish to meet our deadlines.  
+
+As for our target platform, we will target Windows 10 HTC Vive users for two reasons:  
+* We do not have the resources to accommodate a wider range of VR headsets.  
+* Windows 10 is necessary for voice recognition to function due to system dependencies.  
+
 ## Tools- Hardware
 | Item | Price Range (USD)|
 | ------ | ------ |
@@ -105,3 +113,28 @@ The game manager will upon loading a new level find and clear the player's "impo
 Once this is done, the player will be able to activate this ability, which upon activation will get every object in the array using `foreach` and apply a shader which makes it glow red. This can be toggled using a simple boolean.  
 
 ![](https://cdn.discordapp.com/attachments/727625891076898826/727625923423109190/TDDexp.jpg)
+
+# Technical Design Document - Level Breakdown  
+### Legend
+* The contrast between white and blue is used to indicate differences in height.
+* Doors are indicated as nudges on the walls.
+* Doors that are orange represent windows.
+* Walls with holes smaller than 1u symbolize that there is space under it or there is no wall blocking the view from another level.
+### Annotations
+* The player is equal to one unit.
+* The height of walls will be decided upon during production but can be estimated by looking at the number of levels within one room.
+* Unless stated otherwise, objects will not be shown on the schematics.
+## Intro Scenes
+### Menu Level
+### Tram Ride
+## Biomedical Centre Entrance (Biomedical Research Institute)
+### BCE1
+**Note:** _This was the first-ever fully designed level, because of its age it is lacking some of the streamlined features noted in the legends._  
+_To be more specific, the first chamber with two levels has no walls but it is incorrectly marked._  
+
+This is the testing subject arrivals station of the biomedical research institute.  
+The player is allowed out of the tram through automatic doors and proceeds to enter a corridor without a door, once the player has gotten comfortable with moving, he will be greeted by the first manual door in the game and proceed to be taught how to interact with it.  
+
+Once inside the first test chamber, the player will be introduced to physics interactions, having to push over some boxes before taking some stairs to the next chamber. The second chamber is full of small items, one of them is a key to a door in a previous corridor door which is required to proceed; This key can be found by using the player's first ability, Importance Highlight (name pending).  
+Once the player has found and used the key, he can proceed to the elevator that will take him to the next set of tests.  
+![](https://cdn.discordapp.com/attachments/727625891076898826/727996031622447265/BCE1.png)
