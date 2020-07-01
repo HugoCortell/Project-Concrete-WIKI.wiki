@@ -1,5 +1,32 @@
 # Concept (Design) Document
-Text goes here
+The game is referred to as "Project Concrete" until I find a better name.  
+It is a Puzzle-Platformer game. In VR (AKA First Person).  
+[Tagline, one liner]  
+
+## High Concept  
+BVASDGBA  
+
+## Key Features  
+### Movement Controlls  
+Slideeeeeeeeeeeee  
+### Feature  
+asdadsa  
+### Feature  
+asdadsa  
+### Feature  
+asdadsa  
+### Feature  
+asdadsa  
+
+## Market Analysis  
+### Target Audience  
+Buisns ppl, not g*amers  
+### Competitors  
+lol no  
+
+### Contact Information  
+gd58hugo@vfs.com - Everything  
+NOTE TO SELF: INCLUDE THE MENTION OF NO AI BEHAVRIOUR, A UI EXPALANTATION AND LEVEL DESIGN MOCKUP
 
 # GDD Vertical Slice
 This is included on the same page as the CDD due to their similarity in nature.
