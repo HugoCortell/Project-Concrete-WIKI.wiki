@@ -10,3 +10,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 001 [29/06/2020]  
 * Updated Unity to 2019.4.1f1 (LTS), this will be the version used for the entire project unless I were to encounter technical issues, in which case I will downgrade to 2018.X.X.  
 * Downloaded VRTK4 Beta so I may tomorrow use the Tilia packages.
+### Day 002 [30/06/2020]  
+* Worked on docs, there is a lot of stuff to clear before moving onto Tilia, I believe I will do it tomorrow instead.
+* Added GDD VS to CDD
