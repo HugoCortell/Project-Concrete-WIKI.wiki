@@ -16,8 +16,6 @@ I am of the belief that the radical concept is well worth the time and resource 
 ### Technical Design Document
 [View TDD page](https://github.com/HugoCortell/Project-Concrete/wiki/TDD)
 
-### Media Design Document
+## List of Not-So-Relevant pages  
+### Media Design Document  
 [View MDD page](https://github.com/HugoCortell/Project-Concrete/wiki/MDD)
-
-## List of Not-So-Relevant pages
-Nothing to list here.. Yet.
