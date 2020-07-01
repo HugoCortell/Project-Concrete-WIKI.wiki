@@ -1,2 +1,51 @@
 # Concept (Design) Document
 Text goes here
+
+# GDD Vertical Slice
+This is included on the same page as the CDD due to their similarity in nature.
+
+## High Concept  
+
+## Vision Statement  
+
+## Pillars  
+### Pillar  
+ASDADS  
+### Pillar  
+ASDADS  
+### Pillar  
+ASDADS  
+### Pillar  
+ASDADS  
+### Pillar  
+ASDADS  
+### Pillar  
+ASDADS  
+
+## Main Character Characteristics  
+
+## Top 5 Features  
+Is this actually features or mechanics? AKA does movement count?
+### Feature  
+asdasd  
+### Feature  
+asdasd  
+### Feature  
+asdasd  
+### Feature  
+asdasd  
+### Feature  
+asdasd  
+
+## Singular In-Depth Mechanic Specifications  
+Due to time constraints, I will only review a singular mechanic below.  
+### Highlight Important Items Ability  
+Overview of mechanic  
+### Visualization  
+![](https://cdn.discordapp.com/attachments/727625891076898826/727625922408218644/Basic.jpg)  
+Description  
+### Table of Metrics
+What  
+
+## World Themes & Backstory  
+Fascism bad kids.
