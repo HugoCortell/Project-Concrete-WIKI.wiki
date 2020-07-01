@@ -7,7 +7,7 @@ but will hopefully still provide sufficient insight through the usage of exact w
 The report journal will contain hemi-constant updates about my progress.  
 ### Game Design Document
 [View GDD page](https://github.com/HugoCortell/Project-Concrete/wiki/GDD)  
-[View CDD page](https://github.com/HugoCortell/Project-Concrete/wiki/CDD)  
+[View CDD page](https://github.com/HugoCortell/Project-Concrete/wiki/CDD) (_Includes GDD Vertical Slice_)  
 The game is full of experimental ideas, some of which with no set precedent that I know of;  
 this means that a lot of the design will be dependent on the results of testing and experimentation.  
 
