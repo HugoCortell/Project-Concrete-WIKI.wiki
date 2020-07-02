@@ -19,3 +19,5 @@ I am of the belief that the radical concept is well worth the time and resource 
 ## List of Not-So-Relevant pages  
 ### Media Design Document  
 [View MDD page](https://github.com/HugoCortell/Project-Concrete/wiki/MDD)
+
+![Group Photo with the whole team - Circa 2020](https://cdn.discordapp.com/attachments/727625891076898826/728077001910386718/unknown.png)
