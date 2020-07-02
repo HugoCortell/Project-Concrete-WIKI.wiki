@@ -1,9 +1,10 @@
 # Concept (Design) Document
 The game is referred to as "Project Concrete" until I find a better name.  
-It is a Puzzle-Platformer game. In VR (AKA First Person).  
+It is a Puzzle-Platformer game. In VR (AKA First Person), scale is relative to the player's actual height.  
 
 ## High Concept  
 You are a bionic super soldier trying to ditch conscription by escaping an AI-governed facility.  
+Hook: Getting to explore an appealing environment in VR whilst having platforming and puzzle challenges.
 
 ## Level Sample & Philosophy Dissection
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/727996031622447265/BCE1.png" width="420">  
@@ -63,8 +64,11 @@ This game does not compete on the open market.
 In terms of similar games, Pavlov VR is probably the closest given that there are not many (popular) VR platformer games that are designed so similarly to non-vr games. But in order to have the game become a platformer, you must modify it yourself, which invalidates any direct comparison.
 
 ### Contact Information  
-gd58hugo@vfs.com - Everything  
-NOTE TO SELF: INCLUDE THE MENTION OF NO AI BEHAVRIOUR, A UI EXPALANTATION AND LEVEL DESIGN MOCKUP
+gd58hugo@vfs.com - Lead Designer  
+gd58hugo@vfs.com - Assistant Design  
+gd58hugo@vfs.com - Programming Lead  
+gd58hugo@vfs.com - Head Artist  
+gd58hugo@vfs.com - Scriptwriter Chief  
 
 # GDD Vertical Slice
 This is included on the same page as the CDD due to their similarity in nature.
