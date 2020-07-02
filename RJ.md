@@ -17,4 +17,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Emailed literally everyone in existence, even though it was a festive some people replied, with good info too.
 * Worked some more on the TTD, now it has map layouts, also found a cool way to make maps that does not involve the dreaded PS.
 * Set up the Vive, started testing on VRTK4 (which required a complete remake of all code up to this point).
-* Experienced the very definition of documentation hell and also caused an explosion trying to set up the headset (dont ask).
+* Experienced the very definition of documentation hell and also almost caused an explosion trying to set up the headset (dont ask).
