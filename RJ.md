@@ -22,4 +22,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Started serious work on the CDD.  
 * Found the "correct" documentation required to proceed with prototype development.  
 * Secured the right to make the MDD on the wiki system, which will improve the quality of the MDD greatly.  
-* This is a sample section, and this is its sample description.  
+* Got the first functional build of the game (just you and a pair of poorly lit and glitchy floating hands)!  
