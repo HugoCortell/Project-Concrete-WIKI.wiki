@@ -18,3 +18,8 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Worked some more on the TTD, now it has map layouts, also found a cool way to make maps that does not involve the dreaded PS.
 * Set up the Vive, started testing on VRTK4 (which required a complete remake of all code up to this point).
 * Experienced the very definition of documentation hell and also almost caused an explosion trying to set up the headset (dont ask).
+### Day 004 [02/07/2020]  
+* Started serious work on the CDD.  
+* Found the "correct" documentation required to proceed with prototype development.  
+* Secured the right to make the MDD on the wiki system, which will improve the quality of the MDD greatly.  
+* This is a sample section, and this is its sample description.  
