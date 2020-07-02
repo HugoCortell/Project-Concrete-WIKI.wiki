@@ -13,3 +13,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 002 [30/06/2020]  
 * Worked on docs, there is a lot of stuff to clear before moving onto Tilia, I believe I will do it tomorrow instead.
 * Added GDD VS to CDD
+### Day 003 [01/07/2020]  
+* Emailed literally everyone in existence, even though it was a festive some people replied, with good info too.
+* Worked some more on the TTD, now it has map layouts, also found a cool way to make maps that does not involve the dreaded PS.
+* Set up the Vive, started testing on VRTK4 (which required a complete remake of all code up to this point).
