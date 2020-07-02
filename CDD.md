@@ -3,10 +3,10 @@ The game is referred to as "Project Concrete" until I find a better name.
 It is a Puzzle-Platformer game. In VR (AKA First Person).  
 
 ## High Concept  
-You are a cyborg soldier trying to ditch conscription by escaping an AI lab.  
+You are a bionic super soldier trying to ditch conscription by escaping an AI-governed facility.  
 
 ## Level Sample & Philosophy Dissection
-<img src="https://cdn.discordapp.com/attachments/727625891076898826/727996031622447265/BCE1.png" width="720">  
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/727996031622447265/BCE1.png" width="420">  
 
 The game's level design philosophy is to divide the game in two sections: The teaching part and the challenge part.  
 The player will spend the first half of the game in a "safe" environment where he can freely test and learn the game's mechanics and also become accustomed to the control scheme and other nausea-inducing features of VR.  
@@ -34,6 +34,21 @@ This allows the player to activate his abilities (superpowers) without the need 
 It also creates a new, more immersive way to interact with characters, being able to almost directly talk to them.  
 The player will have a dialogue menu just like most RPG games, but he will be able to speak the first word of each sentence to have it register the action.  
 
+## UI design and execution
+UI does not generally work well with VR titles, as such most of the UI will be shown as in-world objects.  
+For example, tutorial tips will be videos being played on flatscreen TVs, this follows the artistic theme too.  
+The game's menu will be a black room with a single light pointing to a button that says "Start".  
+
+Though that is not to say that the game will not include on-screen UI, some large items (for example: gas mask overlays, not that there will be any) will render on-screen but will follow the player's head momentum to ensure it does not feel out of place.  
+<img src="https://miro.medium.com/max/848/0*0J-VNVRJKEGMFsdv" width="420">  
+The best example of this is the way the UI jitters with momentum when the player moves on Metroid Prime. 
+
+## Artificial Intelligence (Character Behaviour Programming)
+The game will have no AI-driven NPCs (though a character is themed as an AI), it is designed deliberately so that the player never once physically encounters another character. Those characters that the player does meet are all either obscured or not visible whatsoever.  
+
+This is done for two reasons, the first one is to save time but most importantly it is done to create an eerie setting for the player to imagine about. The same way that Darksouls or Lovecraftian horror thrives in the questions it does not answer, this feeds into it all the same.  
+A big part of the story is trying to understand why the player is trying to ditch draft, not knowing who you are fighting or even what you are fighting for is a powerful way of expanding the value of the story without writing or showcasing much.  
+
 ## Market Analysis  
 ### Target Audience  
 The main target audience will be game developers looking to hire people.  
@@ -45,7 +60,7 @@ This still filters through to the first audience because its good PR.
 
 ### Competitors  
 This game does not compete on the open market.  
-In terms of similar games... SADFSAFGASFAS
+In terms of similar games, Pavlov VR is probably the closest given that there are not many (popular) VR platformer games that are designed so similarly to non-vr games. But in order to have the game become a platformer, you must modify it yourself, which invalidates any direct comparison.
 
 ### Contact Information  
 gd58hugo@vfs.com - Everything  
