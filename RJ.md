@@ -24,3 +24,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Secured the right to make the MDD on the wiki system, which will improve the quality of the MDD greatly.  
 * Got the first functional build of the game (just you and a pair of poorly lit and glitchy floating hands)!  
 * Begun work on both slide movement and interactables, progress is slow.  
+* Started development on my own debug tools.
