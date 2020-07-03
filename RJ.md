@@ -30,3 +30,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Moved GDDVS to GDD.  
 * Fixed collision issues with old system + added pseudo-body.  
 * Begun work on simple climbing mechanics.  
+* Testing on Real Time CSG has begun. Its quite good.  
