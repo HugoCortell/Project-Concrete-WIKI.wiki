@@ -20,7 +20,9 @@ _Its sci-fi Takeshi's castle / Wipeout._
 The player controls the game with two separate systems:  
 
 The first one is the controller itself, you rub your finger on the Vive's pad to move around the scene, it uses slide movement.  
-It is an adaptation of standard FPS movement translated into a VR environment.
+It is an adaptation of standard FPS movement translated into a VR environment.  
+<img src="https://cdn.discordapp.com/attachments/716792975228665868/728728332857901168/ezgifcom-gif-maker.gif" width="420">  
+(_**Note:** Video from 03/07/2020, may not reflect the current state of polish_) 
 
 The second one is the player's voice, the game uses voice recognition which allows the player to activate his abilities (superpowers) without the need to fiddle with the controller itself, it is far more immersive too.
 
