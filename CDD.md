@@ -10,7 +10,7 @@ Hook: Getting to explore an appealing environment in VR whilst having platformin
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/727996031622447265/BCE1.png" width="420">  
 
 The game's level design philosophy is to divide the game in two sections: The teaching part and the challenge part.  
-The player will spend the first half of the game in a "safe" environment where he can freely test and learn the game's mechanics and also become accustomed to the control scheme and other nausea-inducing features of VR.  
+The player will spend the first half of the game in a "safe" environment where he can freely test and learn the game's mechanics and also become accustomed to the control scheme and other nausea-inducing effects of VR.  
 In the level provided above, the player is taught how to interact with physics objects, doors and how to use voice commands, there are no threats in the level itself, though there are some small puzzles along the way.  
 
 The other half of the game will be spent challenging the player which now has a strong grasp of his own capabilities, there won't be any bad guys with guns running at him, it will be puzzle and platforming challenges, dodging lasers while in a spinning platform kind of stuff.  
