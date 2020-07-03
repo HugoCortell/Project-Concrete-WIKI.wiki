@@ -74,6 +74,7 @@ gd58hugo@vfs.com - Scriptwriter Chief
 This is included on the same page as the CDD due to their similarity in nature.
 
 ## High Concept  
+You inur solkdier no memory bad world escape ai aaaaaaaaaaaaaaaaaaaa, basically give me more detgails than the CDD
 
 ## Vision Statement  
 
