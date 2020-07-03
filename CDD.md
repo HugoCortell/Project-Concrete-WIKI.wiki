@@ -70,6 +70,10 @@ gd58hugo@vfs.com - Programming Lead
 gd58hugo@vfs.com - Head Artist  
 gd58hugo@vfs.com - Scriptwriter Chief  
 
+
+***
+
+
 # GDD Vertical Slice
 This is included on the same page as the CDD due to their similarity in nature.
 
