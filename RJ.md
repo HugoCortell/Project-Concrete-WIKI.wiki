@@ -26,4 +26,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Begun work on both slide movement and interactables, progress is slow.  
 * Started development on my own debug tools.  
 ### Day 005 [03/07/2020]  
-* Initial Tests with the new movement system have proved successful although not to the degree hoped to.    
+* Simple locomotion is fully complete.  
+* Moved GDDVS to GDD.  
+* Fixed collision issues with old system + added pseudo-body.  
+* Begun work on simple climbing mechanics.  
