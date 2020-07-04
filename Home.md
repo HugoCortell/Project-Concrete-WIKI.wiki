@@ -1,4 +1,4 @@
-# Welcome to the Index
+# Welcome to the Index 🗺
 The documents presented below will all be shorter than those presented by teams with more manpower,  
 but will hopefully still provide sufficient insight through the usage of exact words & will deliver in expectations of quality.
 ## List of Relevant pages
