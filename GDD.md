@@ -1,4 +1,4 @@
-# Game Design Document 🔬
+# Game Design Document 📝
 This is included on the same page as the CDD due to their similarity in nature.
 
 ## High Concept  
