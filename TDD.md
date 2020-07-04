@@ -53,14 +53,23 @@ Due to time constraints, heavy usage of third party plugins and content will be 
 | Mesh Combiner| [Link](https://github.com/dawid-t/Mesh-Combiner)| Reduces Draw Calls|
 | cell | [Link](XXXX)| cell |
 ## Milestones  
-***NOTE: Date is listed as DD/MM/YYYY.***
+***NOTE**: Date is listed as DD/MM/YYYY.*  
 
-| Stage| Deadline| Accomplishment Goal|
-| ------ | ------ | ------ |
-| Movement Prototype| UNKNOWN| Creation of basic showcase of movement|
-| Interaction Prototype| UNKNOWN| Creation of basic physical interactions|
-| Voice Command Implementation| UNKNOWN| Implementation of voice recognition libraries|
-| cell | UNKNOWN| cell |
+**Status Breakdown:**  
+✔   Completed  
+🛠   In-Progress  
+🔜   In to-do list  
+📆   Unknown (Planned, but not being worked on)  
+❌   Failed  
+
+| Stage| Deadline| Status| Accomplishment Goal|
+| ------ | ------ | ------ | ------ |
+| Movement Prototype| UNKNOWN| ✔| Creation of basic showcase of movement|
+| Interaction Prototype| UNKNOWN| 🛠| Creation of basic physical interactions|
+| Voice Command Implementation| UNKNOWN| ✔| Implementation of voice recognition libraries|
+| cell | UNKNOWN| 📆| cell |
+| cell | UNKNOWN| 📆| cell |
+| cell | UNKNOWN| 📆| cell |
 ## Methodology - Game Design Implementation
 This section includes details about the implementation (both as a general overview and programming specifics) of the contents stated in the Game Design Document.
 ### Implementation of Voice Recognition Library  
