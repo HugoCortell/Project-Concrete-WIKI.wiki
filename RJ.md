@@ -38,4 +38,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Retrieved (oh yeah and also implemented) voice recognition code from archives.  
 * Updated TDD with better deadline statuses 📆📆📆  
 
-<!-- [anchor](#latest-report) -->
+[anchor](#latest-report)
