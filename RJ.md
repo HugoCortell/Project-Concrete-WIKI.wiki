@@ -35,4 +35,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 006 [04/07/2020]  
 * Begun work on bug fixing locomotion issues (vertical and horizontal speed combine at intersections)  
 * Finished final hand model, collision models & animations. Implementation will take place at a later date.  
-* Retrieved voice recognition code from archives.  
+* Retrieved (oh yeah and also implemented) voice recognition code from archives.  
+* Updated TDD with better deadline statuses 📆📆📆  
