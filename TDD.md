@@ -1,4 +1,4 @@
-# Technical Design Document  
+# Technical Design Document 💾  
 This Technical Design Document includes all details necessary to understand a general overview of resource utilization and execution of design ideals listed on the Game Design Document.  
 ## Light Summary Description
 Project Concrete is a first-person (HTC-Vive) VR light-platforming puzzle game.
