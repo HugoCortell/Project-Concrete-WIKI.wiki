@@ -1,4 +1,4 @@
-# Game Design Document (Currently in Vertical Slice Mode)
+# Game Design Document 🔬
 This is included on the same page as the CDD due to their similarity in nature.
 
 ## High Concept  
