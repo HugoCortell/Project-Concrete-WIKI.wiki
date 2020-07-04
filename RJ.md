@@ -1,4 +1,4 @@
-# Report Journal
+# Report Journal 📜
 Originally titled "Daily Report Journal" but later renamed due to doubts about commitment to such a time-consuming process.  
 The language showcased here may not be optimal or even at times safe for work, this is a personal report.  
 _**NOTE: There might be some reports that have the same day written, this is because my work time is 6pm to 6am.**_  
