@@ -44,7 +44,7 @@ Due to time constraints, heavy usage of third party plugins and content will be 
 
 | Item | Link| Reasoning|
 | ------ | ------ | ------ |
-| Sabre GSC| [Link](https://github.com/sabresaurus/SabreCSG/wiki)| Reduces artistic cost of level design|
+| HOTween V2| [Link](http://dotween.demigiant.com/)| Allows for a superior animation workflow|
 | Realtime CSG| [Link](https://realtimecsg.com/index.html)| Replacement for Sabre during production|
 | LightShafts| [Link](https://github.com/robertcupisz/LightShafts)| Improves visual fidelity of light|
 | Fake Interiors| [Link](https://assetstore.unity.com/packages/vfx/shaders/fake-interiors-free-104029)| Reduces performance costs of level design|
