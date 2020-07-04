@@ -26,8 +26,9 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Begun work on both slide movement and interactables, progress is slow.  
 * Started development on my own debug tools.  
 ### Day 005 [03/07/2020]  
-* Simple locomotion is fully complete.  
+* Simple locomotion is fully complete, now with sprinting.  
 * Moved GDDVS to GDD.  
 * Fixed collision issues with old system + added pseudo-body.  
 * Begun work on simple climbing mechanics.  
 * Testing on Real Time CSG has begun. Its quite good. Actually, its really really good.  
+* Begun working on the final hand model and animation.  
