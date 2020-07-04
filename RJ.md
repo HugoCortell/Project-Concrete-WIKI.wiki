@@ -32,3 +32,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Begun work on simple climbing mechanics.  
 * Testing on Real Time CSG has begun. Its quite good. Actually, its really really good.  
 * Begun working on the final hand model and animation.  
+### Day 006 [04/07/2020]  
+* Begun work on bug fixing locomotion issues (vertical and horizontal speed combine at intersections)  
+* Finished final hand model, collision models & animations. Implementation will take place at a later date.  
+* Retrieved voice recognition code from archives.  
