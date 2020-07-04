@@ -2,7 +2,7 @@
 This is included on the same page as the CDD due to their similarity in nature.
 
 ## High Concept  
-You inur solkdier no memory bad world escape ai aaaaaaaaaaaaaaaaaaaa, basically give me more detgails than the CDD
+This is a first-person VR game where you play as a bionic supersoldier which has to go through training in order to adapt to his new body modifications, re-conscription will mean certain death, your goal is to escape the institute through its dangerous puzzle-like rooms.  
 
 ## Vision Statement  
 
