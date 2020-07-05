@@ -78,7 +78,7 @@ Unlike most other code, voice recognition -related lines will use `cases` instea
 
 Design-wise, *all voice commands will be made to be executed with no more than **a single word***, anything more would be overcomplicated both on a technical level in terms of response-time performance and in terms of the end user's experience.
 ### Folder Structure
-***NOTE: The folder structure will be made for ease of development, some items might be located near other relevant items instead of the default designated location.***  
+***NOTE:** The folder structure will be made for ease of development, some items might be located near other relevant items instead of the default designated location.*  
 
 ```YAML
  Assets
