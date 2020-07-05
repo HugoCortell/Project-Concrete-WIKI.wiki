@@ -3,8 +3,7 @@ The game is referred to as "Project Concrete" until I find a better name.
 It is a Puzzle-Platformer game. In VR (AKA First Person), scale is relative to the player's actual height.  
 
 ## High Concept  
-You are a bionic super soldier trying to ditch conscription by escaping an AI-governed facility.  
-Hook: Getting to explore an appealing environment in VR whilst having platforming and puzzle challenges.
+This is a first-person VR game where the player, a mere conscript turned bionic supersoldier after an accident, must puzzle his way out of military re-conscription and escape a high-tech research institute operated by an evil AI.
 
 ## Level Sample & Philosophy Dissection
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/727996031622447265/BCE1.png" width="420">  
