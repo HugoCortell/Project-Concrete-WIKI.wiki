@@ -37,3 +37,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Finished final hand model, collision models & animations. Implementation will take place at a later date.  
 * Retrieved (oh yeah and also implemented) voice recognition code from archives.  
 * Updated TDD with better deadline statuses 📆📆📆  
+### Day 007 [05/07/2020]  
+* Unsuccessfully continued to work on bugfixes for locomotion issues. This is going to be a tough nut to crack.  
+* Fully compatibilized HTC hardware with voice recognition, removed the req for a microphone from the TDD.  
