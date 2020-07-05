@@ -2,7 +2,7 @@
 This is included on the same page as the CDD due to their similarity in nature.
 
 ## High Concept  
-This is a first-person VR game where you play as a bionic supersoldier which has to go through training in order to adapt to his new body modifications, re-conscription will mean certain death, your goal is to escape the institute through its dangerous puzzle-like rooms.  
+This is a first-person VR game where the player, a mere conscript turned bionic supersoldier after an accident, must puzzle his way out of military re-conscription and escape a high-tech research institute operated by an evil AI.
 
 ## Vision Statement  
 
