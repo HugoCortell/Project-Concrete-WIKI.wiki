@@ -56,21 +56,33 @@ In the case of "The AI", its been programmed by an evil fascist authoritarian st
 "The AI" is never shown, you only hear it through an intercom system that runs throughout the entire facility. 
 Its voice will be based on a combination of "The Announcer" from the portal series and "HAL-9000".
 ### Character Name
-His name, what he looks like and why hes doing what he is doin  
+Yet another nameless character, referred to as "GOD" in the game files, is exactly what it sounds like, he will appear before you when you first "win" the game, telling you about your death and encouraging you to reboot the last level and find a secret path that will lead you to the second half of the game were you try to escape.  
+He has no apparent reason to do so, he just feels pitty.  
 ### Mood Board
-<img src="https://storage.googleapis.com/spikeybits-staging-bucket/2017/09/imperial-guard-hor-wal.jpeg" width="420">
-<img src="https://miro.medium.com/max/2400/0*oGIebVgYshLsiCGx.jpg" width="420">  
-Text
+<img src="https://techcrunch.com/wp-content/uploads/2010/03/breen.jpg" width="420">
+
+I had another imagine on mind but was unable to find it.  
+God is meant to be portrayed as some sort of agent, like he belongs to a much bigger organization somehow pulling the strings of fate.  
 
 ### Character 3/4
-[Image of my guy with colour palette and scale]  
-Talk about his size, colour palette and rigging.  
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/729155630522171442/delete.png" width="420">  
+
+God is about 190cm tall, wears an old-style khaki suit that time has turned brown, and has a well-trimmed and maintained white beard.   
+Brown and white are the predominant colours, but he is always shown in a pitch-dark, hard to see-in environment.  
+
+There will be no rigging for this character, thanks to the darkness in the room and the fact that the player will be locked in position, I will probably be able to get away with making him a bunch of animated sprites that slightly vibrate.  
+This is why this 3/4 seems more like 2/6, this would basically be the entire character in-game, no legs and only half a head.  
 
 ## Environments
 ### Decription
-Describ y its all concrette (also why it gud 4 vr)
+All environments will be based off brutalism, a style often attributed to both authoritarian regimes and progressive ideals such as egalitarianism.  
+Brutalism is not just chosen because of its depressive yet breathtaking architecture, it is also chosen because of how cheap and easy it is to produce levels in the style.
+
+On top of that, this is a very deliberate choice for the platform, slide movement can make people very sick and disoriented if handled poorly.  
+While I pride myself in having a solid implementation of the system, it does not hurt to ensure that the level design makes it easy to understand continuity between spaces and be able to retain a sense of position within the world map.  
+Large, open (in terms of visibility, they are enclosed otherwise) spaces make it easy for players to utilize reference points to locate themselves.    
 ### Mood Boards
-MOTHER RUSSIA CALLS, COMRADE.
+![](https://cdn.discordapp.com/attachments/727625891076898826/727736522165452804/delete1.jpg)
 ### Hero Props
 [Image of lenin statue with scale and palette]  
 Talk about his size, colour palette.  
@@ -85,7 +97,3 @@ Talk about primary and secondary font.
 (Show all logos up until the final ver)
 ### Team Logo
 FUR LA FRANCEEEEEEEEEEEE
-
-## Extras
-Here is every single reference image gathered during pre-prototype:
-![All early refs in one place.](https://cdn.discordapp.com/attachments/727625891076898826/727736522165452804/delete1.jpg)
