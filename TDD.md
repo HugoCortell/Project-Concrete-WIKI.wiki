@@ -138,8 +138,8 @@ Once this is done, the player will be able to activate this ability, which upon 
 ### Tram Ride
 ## Biomedical Centre Entrance (Biomedical Research Institute)
 ### BCE1
-**Note:** _This was the first-ever fully designed level, because of its age it is lacking some of the streamlined features noted in the legends._  
-_To be more specific, the first chamber with two levels has no walls but it is incorrectly marked._  
+**Note:*** This was the first-ever fully designed level, because of its age it is lacking some of the streamlined features noted in the legends._  
+_To be more specific, the first chamber with two levels has no walls but it is incorrectly marked.*  
 
 This is the testing subject arrivals station of the biomedical research institute.  
 The player is allowed out of the tram through automatic doors and proceeds to enter a corridor without a door, once the player has gotten comfortable with moving, he will be greeted by the first manual door in the game and proceed to be taught how to interact with it.  
