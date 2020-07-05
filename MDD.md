@@ -1,6 +1,6 @@
 # Media Design Document 🎨  
-Project Concrete, by Team Beton (Béton volonté).
-Composed by Hugo Cortell, Hugo Cortell & Hugo Cortell.
+Project Concrete, by Team Beton (Béton volonté).  
+Composed by Hugo Cortell, Hugo Cortell & Hugo Cortell.  
 
 ## High Concept
 ### Camera
