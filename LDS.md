@@ -1,4 +1,4 @@
-# Level Design Specifications
+# Level Design Specifications - Level Dimensions
 [Explain CSGs and why they allow for such mathematical perfection]
 Player dimensions are 45cm width and ~180cm height.
 
@@ -28,3 +28,6 @@ Player dimensions are 45cm width and ~180cm height.
 | ------ | ------ |
 | Recommended | 10cm / 15cm|
 | Maximun| 20cm|
+
+# Level Design Specifications - Lightmap Production  
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
