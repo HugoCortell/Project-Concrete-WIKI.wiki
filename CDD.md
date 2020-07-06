@@ -65,8 +65,4 @@ This game does not compete on the open market.
 In terms of similar games, Pavlov VR is probably the closest given that there are not many (popular) VR platformer games that are designed so similarly to non-vr games. But in order to have the game become a platformer, you must modify it yourself, which invalidates any direct comparison.
 
 ### Contact Information  
-gd58hugo@vfs.com - Lead Designer  
-gd58hugo@vfs.com - Assistant Design  
-gd58hugo@vfs.com - Programming Lead  
-gd58hugo@vfs.com - Head Artist  
-gd58hugo@vfs.com - Scriptwriter Chief  
+gd58hugo@vfs.com - Designer or something.  
