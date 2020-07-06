@@ -40,3 +40,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 007 [05/07/2020]  
 * Unsuccessfully continued to work on bugfixes for locomotion issues. This is going to be a tough nut to crack.  
 * Fully compatibilized HTC hardware with voice recognition, removed the req for a microphone from the TDD.  
+* Completed the first fully functional ability. [Freeze](https://twitter.com/CortellHugo/status/1279940870595391489).
+* Begun work on "hand usage alternator", allowing the player to enable or disable collisions on hands at will.
