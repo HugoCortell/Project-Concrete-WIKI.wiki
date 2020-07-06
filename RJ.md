@@ -42,3 +42,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Fully compatibilized HTC hardware with voice recognition, removed the req for a microphone from the TDD.  
 * Completed the first fully functional ability. [Freeze](https://twitter.com/CortellHugo/status/1279940870595391489).
 * Locomotion Improvement: "hand usage alternator", allows the player to enable or disable collisions on hands at will.
+### Day 008 [06/07/2020]  
+* Added new dev textures and heavily expanded the demo map.
+* Added SSAO to camera in order to help with orientation.
+* Added new page to wiki (tutorial on how versions work on the github wiki)
