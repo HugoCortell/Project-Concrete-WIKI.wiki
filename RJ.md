@@ -38,7 +38,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Retrieved (oh yeah and also implemented) voice recognition code from archives.  
 * Updated TDD with better deadline statuses 📆📆📆  
 ### Day 007 [05/07/2020]  
-* Located the source of locomotion issues, the vertical (Y axis) has a multiplier malfunction.  
+* Located the source of locomotion issues, the vertical (Y axis) has a multiplier malfunction. Begun work on fix.  
 * Fully compatibilized HTC hardware with voice recognition, removed the req for a microphone from the TDD.  
 * Completed the first fully functional ability. [Freeze](https://twitter.com/CortellHugo/status/1279940870595391489).
 * Begun work on "hand usage alternator", allowing the player to enable or disable collisions on hands at will.
