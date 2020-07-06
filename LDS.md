@@ -30,4 +30,22 @@ Player dimensions are 45cm width and ~180cm height.
 | Maximun| 20cm|
 
 # Level Design Specifications - Lightmap Production  
-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+## Directional Light Setup
+* Must be set to mixed on scenes that include outdoors sections, baked when indoors.
+* Real-Time Hard Shadows set to .75f strength.
+* Make light 100% white instead of yellowish.
+
+![](https://cdn.discordapp.com/attachments/727625891076898826/729837907220758528/unknown.png)
+
+## Baking Setup
+* Make it low-res, people won't notice and shadows are expensive.
+
+![](https://cdn.discordapp.com/attachments/727625891076898826/729838654704451624/unknown.png)
+![](https://cdn.discordapp.com/attachments/727625891076898826/729838764431507516/unknown.png)
+
+## (Real Time) CSG Setup
+* Select the map and click "Update Lightmap UVs".
+* Make sure pack margin and "scale in lightmap" are not set to outrageously high numbers.
+* (UNTESTED: Use Stich Seams)
+
+![](https://cdn.discordapp.com/attachments/727625891076898826/729839671953326220/unknown.png)
