@@ -21,5 +21,6 @@ I am of the belief that the radical concept is well worth the time and resource 
 
 ## List of Not-So-Relevant pages  
 **Level Design Specifications:** [View LDS page](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/LDS)  
+**Understanding Versioning and Revisions:** [View VAR page](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/VAR)  
 
 ![Group Photo with the whole team - Circa 2020](https://cdn.discordapp.com/attachments/727625891076898826/728077001910386718/unknown.png)
