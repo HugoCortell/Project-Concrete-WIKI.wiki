@@ -233,6 +233,12 @@ Once this is done, the player will be able to activate this ability, which upon 
 
 ![](https://cdn.discordapp.com/attachments/727625891076898826/727625923423109190/TDDexp.jpg)
 
+### Freeze  
+Freeze is really straightforward and simple, requiring less than 20 lines of (new) code in total. There won't be a diagram for this one.
+
+Using events, the game will store in a list every game object that is currently being picked up by the player.  
+If the player uses the voice recognition to activate the ability, it will run a `foreach` item in the list and disable/enable its rigid body gravity.  
+
 # Technical Design Document - Level Breakdown  
 ### Legend
 * The contrast between white and blue is used to indicate differences in height.
