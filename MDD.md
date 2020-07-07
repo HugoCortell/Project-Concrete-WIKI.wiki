@@ -80,7 +80,9 @@ Brutalism is not just chosen because of its depressive yet breathtaking architec
 
 On top of that, this is a very deliberate choice for the platform, slide movement can make people very sick and disoriented if handled poorly.  
 While I pride myself in having a solid implementation of the system, it does not hurt to ensure that the level design makes it easy to understand continuity between spaces and be able to retain a sense of position within the world map.  
-Large, open (in terms of visibility, they are enclosed otherwise) spaces make it easy for players to utilize reference points to locate themselves.    
+Large, open (in terms of visibility, they are enclosed otherwise) spaces make it easy for players to utilize reference points to locate themselves.
+
+A very important thing to note too is that most detail will be presented in the form of texture normals, for performance reason polycounts will be fairly low while texture details will be the opposite... PBR.    
 ### Mood Boards
 ![](https://cdn.discordapp.com/attachments/727625891076898826/727736522165452804/delete1.jpg)
 ### Hero Props
