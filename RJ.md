@@ -48,3 +48,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Tested FXAA, due to the "dual camera" nature of VR, this proved inadequate.
 * Added new page to wiki (tutorial on how versions work on the github wiki) + did some serious work on the TDD + Big List o' Bugs.
 * Partially fixed prop surfing, will now only occur during velocity changes or direct pickups.
+### Day 009 [07/07/2020]  
+* Continued misc work on documentation after talking to Scott.
