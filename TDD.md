@@ -202,11 +202,14 @@ Once this is done, the player will be able to activate this ability, which upon 
 * The contrast between white and blue is used to indicate differences in height.
 * Doors are indicated as nudges on the walls.
 * Doors that are orange represent windows.
-* Walls with holes smaller than 1u symbolize that there is space under it or there is no wall blocking the view from another level.
+* Walls/Lasers with holes in their outline smaller than 1u symbolize that there is space under it.
+* Objects with holes in their outline smaller than 1u symbolize that they are on a lower level/floor.
+* Red 0.5u lines are lasers.
+* Physics Props that are relevant to the puzzle will be shown as orange blocks.
 ### Annotations
 * The player is equal to one unit.
 * The height of walls will be decided upon during production but can be estimated by looking at the number of levels within one room.
-* Unless stated otherwise, objects will not be shown on the schematics.
+* Unless stated otherwise, non-essential objects will not be shown on the schematics.
 ## Intro Scenes
 ### Menu Level
 ### Tram Ride
