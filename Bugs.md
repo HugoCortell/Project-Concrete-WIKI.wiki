@@ -1,0 +1,27 @@
+# The big list of bugs™️
+Unlike small-time bugs that stay within the confines of a sticky note on my monitor, these bugs are either important or persistent enough to deserve a permanent position in this list. Not all of them are caused by my programming, some of it may be part of a plugin I use, in which case it takes much longer than usual to fix because I'm touching code I'm not used to.
+
+Refer to the Report Journal for progress updates on bugs.
+## Legend
+### Importance
+From least to most important:  
+🟢 - Non-essential bug, does not affect gameplay, performance or stability.  
+🟡 - This is a problem.  
+🟠 - This is a problem that needs attention.  
+🔴 - Oh god the game is on fire.  
+
+### Status
+✔ - Fixed  
+🩹 - Patched (partial fix)  
+🛠 - In-Progress  
+🔜 - In to-do list  
+❌ - Failed  
+
+## The List
+| Name| Description| Importance| Status|
+| ------ | ------ | ------ | ------ |
+| Propsurfing| Players can push themselves with props| 🟠| 🛠|
+| SideSlide| Players can double their speed by moving in a direction where two axises intersect| 🟠| 🛠|
+| NAME| DESCRIPTION| ------ | 🔜|
+| NAME| DESCRIPTION| ------ | 🔜|
+| NAME| DESCRIPTION| ------ | 🔜|
