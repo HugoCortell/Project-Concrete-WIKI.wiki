@@ -44,10 +44,10 @@ Due to time constraints, heavy usage of third party plugins and content will be 
 | Item | Link| Reasoning|
 | ------ | ------ | ------ |
 | HOTween V2| [Link](http://dotween.demigiant.com/)| Allows for a superior animation workflow|
-| Realtime CSG| [Link](https://realtimecsg.com/index.html)| Replacement for Sabre during production|
+| Realtime CSG| [Link](https://realtimecsg.com/index.html)| Primary level design tool|
 | LightShafts| [Link](https://github.com/robertcupisz/LightShafts)| Improves visual fidelity of light|
-| Amplify Occlusion| [Link](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/amplify-occlusion-56739)| Improves visual fidelity of world objects|
-| GenericIKSystem| [Link](https://github.com/kitepro/UnityGenericIKSystem)| Implements IK system|
+| Amplify Occlusion| [Link](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/amplify-occlusion-56739)| Improves visual fidelity of level intersections|
+| Amplify FXAA| [Link](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/fxaa-fast-approximate-anti-aliasing-3590)| Replacement for MSAA system|
 | cell | [Link](XXXX)| cell |
 ## Milestones  
 ***NOTE**: Date is listed as DD/MM/YYYY.*  
