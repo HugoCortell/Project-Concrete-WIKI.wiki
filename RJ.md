@@ -44,5 +44,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Locomotion Improvement: "hand usage alternator", allows the player to enable or disable collisions on hands at will.
 ### Day 008 [06/07/2020]  
 * Added new dev textures and heavily expanded the demo map.
-* Added SSAO to camera in order to help with orientation.
-* Added new page to wiki (tutorial on how versions work on the github wiki)
+* Added SSAO to camera in order to help with orientation, then FXAA to replace MSAA for performance reasons.
+* Added new page to wiki (tutorial on how versions work on the github wiki) + did some serious work on the TDD.
