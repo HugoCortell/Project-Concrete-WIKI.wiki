@@ -1,4 +1,15 @@
 # Technical Design Document 💾  
+## Index
+The index contains all the relevant parts of the document in order to allow you access to specific sections with ease.  
+Below you will find all the section titulars and any especially important micro-sections within a section.
+ 
+* [Technical Design Document - General](XXX)
+* [Technical Design Document - General](XXX)
+* [Technical Design Document - General](XXX)
+* [Technical Design Document - General](XXX)
+* [Technical Design Document - General](XXX)
+
+# Technical Design Document - General
 This Technical Design Document includes all details necessary to understand a general overview of resource utilization and execution of design ideals listed on the Game Design Document.  
 ## Light Summary Description
 Project Concrete is a first-person (HTC-Vive) VR light-platforming puzzle game.
@@ -7,7 +18,7 @@ Project Concrete is a first-person (HTC-Vive) VR light-platforming puzzle game.
 [I expect you to die](https://iexpectyoutodie.schellgames.com/) - VR Interactions and puzzle-solving  
 [Pavlov VR](https://store.steampowered.com/app/555160/Pavlov_VR/) - VR movement scheme  
 
-## Engine evaluation & Target Platform  
+## Engine Evaluation & Target Platform  
 Unity is indisputably the best choice for our project, every team member has experience with the engine and at least a basic understanding of C#.  
 Not just that, but Unity has much more free and open third-party content than any other engine on the open market today, third-party tools, plugins and assets are essential to our development plan if we wish to meet our deadlines.  
 
@@ -68,7 +79,7 @@ Due to time constraints, heavy usage of third party plugins and content will be 
 | cell | UNKNOWN| 📆| cell |
 | cell | UNKNOWN| 📆| cell |
 | cell | UNKNOWN| 📆| cell |
-## Methodology - Game Design Implementation
+## Design Implementation
 This section includes details about the implementation (both as a general overview and programming specifics) of the contents stated in the Game Design Document.
 ### Implementation of Voice Recognition Library  
 For the voice recognition library, I will be using the windows 10 built-in "Cortana" system comes with all standard versions of Unity.  
@@ -105,6 +116,67 @@ Design-wise, *all voice commands will be made to be executed with no more than *
     │   └───[Function-Specific]
     └───[Plugin Folders]
 ```
+### Preferred File Format & Naming Convention
+The naming convention will be quite simple, anything goes as long as it is descriptive of its contents and it capitalizes each word.  
+Example: `PlayerCameraGraphicSettingsAlternator.cs` or `ControllerLeftPadButtonPress.png`.  
+
+File formats will be as follows whenever possible:
+| Format Type| Extension|
+| ------ | ------ |
+| Images (+ animated)| .png .gif|
+| Audio| .wav .ogg|
+| Video| .webm|
+
+## Assets list
+Due to the combination of superb design tools and an architectural style that thrives on simplicity, the amount of assets is lower than usual.  
+The game is also influenced by the design philosophy of immersive sims, one-off rules and level-specific content is to be avoided at all costs, this means that there won't be much in terms of level-specific content.  
+
+### Assets list 2D
+| Level|  Name| Ammount|
+| ------ | ------ | ------ |
+| cell | cell | cell |
+| cell | cell | cell |
+| cell | cell | cell |
+| cell | cell | cell |
+| cell | cell | cell |
+
+### Assets list 3D
+| Level|  Name| Ammount|
+| ------ | ------ | ------ |
+| cell | cell | cell |
+| cell | cell | cell |
+| cell | cell | cell |
+| cell | cell | cell |
+| cell | cell | cell |
+
+### Assets list Audio & Video
+| Level|  Name| Ammount|
+| ------ | ------ | ------ |
+| cell | cell | cell |
+| cell | cell | cell |
+| cell | cell | cell |
+| cell | cell | cell |
+| cell | cell | cell |
+
+### Prefabs
+| Level|  Name| Ammount|
+| ------ | ------ | ------ |
+| cell | cell | cell |
+| cell | cell | cell |
+| cell | cell | cell |
+| cell | cell | cell |
+| cell | cell | cell |
+
+### Levels
+| Section| Ammount|
+| ------ | ------ |
+| cell | cell |
+| cell | cell |
+| cell | cell |
+| cell | cell |
+| cell | cell |
+# Technical Design Document - Programming Conventions
+The golden rule: Keep it readable, Keep it simple and Keep it fast.
 
 # Technical Design Document - Mechanics Breakdown  
 ## VR-Related Interactions  
@@ -136,12 +208,21 @@ Once this is done, the player will be able to activate this ability, which upon 
 ### Tram Ride
 ## Biomedical Centre Entrance (Biomedical Research Institute)
 ### BCE1
-**Note:*** This was the first-ever fully designed level, because of its age it is lacking some of the streamlined features noted in the legends._  
-_To be more specific, the first chamber with two levels has no walls but it is incorrectly marked.*  
+**Note:*** This was the first-ever fully designed level, because of its age it is lacking some of the streamlined features noted in the legends.*  
+*To be more specific, the first chamber with two levels has no walls but it is incorrectly marked.*  
 
 This is the testing subject arrivals station of the biomedical research institute.  
 The player is allowed out of the tram through automatic doors and proceeds to enter a corridor without a door, once the player has gotten comfortable with moving, he will be greeted by the first manual door in the game and proceed to be taught how to interact with it.  
 
 Once inside the first test chamber, the player will be introduced to physics interactions, having to push over some boxes before taking some stairs to the next chamber. The second chamber is full of small items, one of them is a key to a door in a previous corridor door which is required to proceed; This key can be found by using the player's first ability, Importance Highlight (name pending).  
 Once the player has found and used the key, he can proceed to the elevator that will take him to the next set of tests.  
-![](https://cdn.discordapp.com/attachments/727625891076898826/727996031622447265/BCE1.png)
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/727996031622447265/BCE1.png" width="420">  
+
+# Technical Design Document - Testing Plan  
+Besides in-house testing done by myself and my dad, public builds will be handed out to volunteers across several platforms in order to ensure a vast supply of feedback.  
+
+There is no set schedule for tests, it will be whenever a major feature has been added or a deadline is either soon or has already past.  
+All feedback will be received directly through Discord instead of a form, this allows me to dissect and better understand the complaints and suggestions of testers through talking to them.  
+
+# Technical Design Document - Risks  
+Its a solo game, the entire project is a risk lol (this is a placeholder)
