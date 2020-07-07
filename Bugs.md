@@ -20,8 +20,9 @@ From least to most important:
 ## The List
 | Name| Description| Importance| Status|
 | ------ | ------ | ------ | ------ |
-| Propsurfing| Players can push themselves with props| 🟠| 🛠|
-| SideSlide| Players can double their speed by moving in a direction where two axises intersect| 🟠| 🛠|
+| Propsurfing| Players can push themselves with props.| 🟠| 🛠|
+| SideSlide| Players can double their speed by moving in a direction where two axises intersect.| 🟠| 🛠|
+| Occlusion Render| Occlusion will sometimes only render on one eye.| 🟢| 🔜|
 | NAME| DESCRIPTION| ------ | 🔜|
 | NAME| DESCRIPTION| ------ | 🔜|
 | NAME| DESCRIPTION| ------ | 🔜|
