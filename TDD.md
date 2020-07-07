@@ -3,11 +3,16 @@
 The index contains all the relevant parts of the document in order to allow you access to specific sections with ease.  
 Below you will find all the section titulars and any especially important micro-sections within a section.
  
+* [Technical Design Document - General](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---general)
+* * [Tools - Software (General)](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#tools--software-general)
+* * [Milestones](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#milestones)
+* * [Design Implementation](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#design-implementation)
+* * [Assets List](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#assets-list)
+* [Technical Design Document - Programming Conventions](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---programming-conventions)
+* [Technical Design Document - Mechanics Breakdown](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---mechanics-breakdown)
+* [Technical Design Document - Level Breakdown](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---level-breakdown)
 * [Technical Design Document - General](XXX)
-* [Technical Design Document - General](XXX)
-* [Technical Design Document - General](XXX)
-* [Technical Design Document - General](XXX)
-* [Technical Design Document - General](XXX)
+* * [Technical Design Document - General](XXX)
 
 # Technical Design Document - General
 This Technical Design Document includes all details necessary to understand a general overview of resource utilization and execution of design ideals listed on the Game Design Document.  
@@ -26,7 +31,7 @@ As for our target platform, we will target Windows 10 HTC Vive users for two rea
 * We do not have the resources to accommodate a wider range of VR headsets.  
 * Windows 10 is necessary for voice recognition to function due to system dependencies.  
 
-## Tools- Hardware
+## Tools - Hardware
 | Item | Price Range (USD)|
 | ------ | ------ |
 | VR-Ready Computer| 500 - 1500|
@@ -41,7 +46,7 @@ In terms of software, our team is committed to utilizing free, open-source tools
 | Discord| FREE|
 | Github| FREE|
 | Visual Studio Community| FREE|
-### Tools- Software - Art, Visuals & Audio
+### Tools - Software - Art, Visuals & Audio
 | Item | Price Range (USD)|
 | ------ | ------ |
 | GIMP| FREE|
