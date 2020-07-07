@@ -59,11 +59,11 @@ Due to time constraints, heavy usage of third party plugins and content will be 
 📆   Unknown (Planned, but not being worked on)  
 ❌   Failed  
 
-| Stage| Deadline| Status| Accomplishment Goal|
+| Milestone| Deadline| Status| Accomplishment Goal|
 | ------ | ------ | ------ | ------ |
-| Movement Prototype| UNKNOWN| ✔| Creation of basic showcase of movement|
-| Interaction Prototype| UNKNOWN| 🛠| Creation of basic physical interactions|
-| Voice Command Implementation| UNKNOWN| ✔| Implementation of voice recognition libraries|
+| Movement Prototype| 21/07/2020| ✔| Creation of basic showcase of movement|
+| Interaction Prototype| 21/07/2020| 🛠| Creation of basic physical interactions|
+| Voice Command Implementation| 21/07/2020| ✔| Implementation of voice recognition libraries|
 | Creation of DEMO scene| 21/07/2020| 🔜| Level to showcase prototype progress|
 | cell | UNKNOWN| 📆| cell |
 | cell | UNKNOWN| 📆| cell |
