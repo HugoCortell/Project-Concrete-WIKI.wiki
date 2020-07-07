@@ -254,6 +254,13 @@ If the player uses the voice recognition to activate the ability, it will run a 
 * Unless stated otherwise, non-essential objects will not be shown on the schematics.
 ## Intro Scenes
 ### Menu Level
+The game's menu is an actual level, this is because staring at floating text is not immersive.  
+
+The way the level is set up is quite simple, the player appears in a dark room where there are a few TV's explaining the bare basics of movement and interaction with buttons. A voice will help the player along if he takes too long to figure it out.  
+
+The player will inevitably cross the dark room in order to press the big, bright, red button.  
+This will fade the screen out and play an audio cue letting the player know who he is and what is is doing before loading the next level.  
+The audio will be of a doctor and a nurse debating if he is ready to be sent to the BRI, after all, he only lost the majority of its body parts and functions a short while ago!  
 ### Tram Ride
 ## Biomedical Centre Entrance (Biomedical Research Institute)
 ### BCE1
