@@ -64,7 +64,7 @@ Due to time constraints, heavy usage of third party plugins and content will be 
 | Movement Prototype| UNKNOWN| ✔| Creation of basic showcase of movement|
 | Interaction Prototype| UNKNOWN| 🛠| Creation of basic physical interactions|
 | Voice Command Implementation| UNKNOWN| ✔| Implementation of voice recognition libraries|
-| Creation of DEMO scene| 21/07/2020| 🔜| Once all the basics have been created, a level is needed to showcase them.|
+| Creation of DEMO scene| 21/07/2020| 🔜| Level to showcase prototype progress|
 | cell | UNKNOWN| 📆| cell |
 | cell | UNKNOWN| 📆| cell |
 | cell | UNKNOWN| 📆| cell |
