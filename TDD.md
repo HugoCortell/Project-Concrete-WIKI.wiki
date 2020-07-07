@@ -215,15 +215,20 @@ Once this is done, the player will be able to activate this ability, which upon 
 ### Tram Ride
 ## Biomedical Centre Entrance (Biomedical Research Institute)
 ### BCE1
-**Note:*** This was the first-ever fully designed level, because of its age it is lacking some of the streamlined features noted in the legends.*  
-*To be more specific, the first chamber with two levels has no walls but it is incorrectly marked.*  
-
 This is the testing subject arrivals station of the biomedical research institute.  
-The player is allowed out of the tram through automatic doors and proceeds to enter a corridor without a door, once the player has gotten comfortable with moving, he will be greeted by the first manual door in the game and proceed to be taught how to interact with it.  
+The player is allowed out of the tram through automatic doors and is guided to a corridor, the player will be properly introduced to movement here.
 
-Once inside the first test chamber, the player will be introduced to physics interactions, having to push over some boxes before taking some stairs to the next chamber. The second chamber is full of small items, one of them is a key to a door in a previous corridor door which is required to proceed; This key can be found by using the player's first ability, Importance Highlight (name pending).  
-Once the player has found and used the key, he can proceed to the elevator that will take him to the next set of tests.  
-<img src="https://cdn.discordapp.com/attachments/727625891076898826/727996031622447265/BCE1.png" width="420">  
+Once inside the first test chamber, the player will be introduced to physics interactions, having to push over some boxes before going up some stairs to the next chamber.  
+The second chamber is full of small items, one of them is a key to a door in a previous corridor door which is required to proceed; This key can be found by using the player's first ability, "Highlight".  
+Once the player has found and placed the key near the door's scanner, he can proceed to the elevator that will take him to the next tests.  
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/730163871981240500/BCE1.png" width="420">  
+
+### BCE2
+The elevator leads to a large, hopen room with a statue at the centre of it;  
+The player is instructed to approach the statue if he wishes to know more about it, here he will be introduced to the utilization of voice recognition for actual interaction with characters.
+
+Above the main room are two bridges that can be accessed via some stairs at each side of the room, these bridges, however, are blocked with lasers, the player will be introduced to the next ability when he reaches the first laser, "freeze", which will allow him to pick up heavy objects and use them to block the lasers in order to proceed to the next elevator unharmed.  
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/730162213243060294/BCE2.png" width="420">  
 
 # Technical Design Document - Testing Plan & Risks  
 ## Testing Plan
