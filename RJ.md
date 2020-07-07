@@ -47,3 +47,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Added SSAO to camera in order to help with perception.
 * Tested FXAA, due to the "dual camera" nature of VR, this proved inadequate.
 * Added new page to wiki (tutorial on how versions work on the github wiki) + did some serious work on the TDD.
+* Partially fixed prop surfing, will now only occur during velocity changes or direct pickups.
