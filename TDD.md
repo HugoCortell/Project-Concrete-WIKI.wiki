@@ -180,7 +180,43 @@ The game is also influenced by the design philosophy of immersive sims, one-off 
 | cell | cell |
 | cell | cell |
 # Technical Design Document - Programming Conventions
-The golden rule: Keep it readable, Keep it simple and Keep it fast.
+## The Priorities
+The golden rule: Readable, Fast, Simple.  
+The priority in this order.
+
+Keeping it readable will mean that I will be able to edit ancient code with ease, knowing what each section of the code does at any given time.  
+Keeping it fast will mean that players wont vomit all over the floor when they play the game, VR games must be well optimized from the get-go.  
+Keeping it simple is not very important given that all will be extensively documented, but it will mean that modifications and recycling will be easier.  
+
+## Architecture
+Unity is designed to facilitate OOP, there is no reason to go against such methods.  
+This is also the most common form of architecture according to my peers, thus it makes sense to learn this if I wish to further my career.
+
+## Rules, conventions and schemes
+Examples of code will be either on the line itself or right below it depending on size.  
+
+* All non-function variables should use pascal alongside upper camel case, for example: `_ThisIsAVariable`.
+* Every discernible section of code should have a titular, notations beyond that are recommended but not necessary.
+```cs
+    // Trigger-based stuff
+    private void OnTriggerEnter(Collider col)
+    {
+        // Player-Specific, position reset
+         if(col.transform.root.tag == "Player")
+        {
+            col.transform.root.transform.position = Vector3.zero;
+            Debug.Log("<color=red>[A]KillZ:</color> The player fell and was placed at position ZERO!");
+        }
+        
+        // Deletion of all else
+        Debug.Log("<color=red>[A]KillZ:</color> An object has fallen and been destroyed!" + " (" + col + ")");
+        Destroy(col.gameObject);
+    }
+```
+* The usage of `Update` is to be avoided at all costs, when possible replace it with a self-calling delayed function.
+* The usage of `Type.Find` outside of awake is also to be avoided at all costs, unless absolutely necessary for reasons such as automation.
+* If a function only leads to one line of code, then it must all be written in one line using lambda.
+* Similarly, If an `if` statement leads to only one line of code, then it must all be written in one line.
 
 # Technical Design Document - Mechanics Breakdown  
 ## VR-Related Interactions  
