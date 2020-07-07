@@ -195,7 +195,7 @@ This is also the most common form of architecture according to my peers, thus it
 ## Rules, conventions and schemes
 Examples of code will be either on the line itself or right below it depending on size.  
 
-* All non-function variables should use pascal alongside upper camel case, for example: `_ThisIsAVariable`.
+* All non-function variables should use pascal alongside upper camel case (PascalCase), for example: `_ThisIsAVariable`.
 * Every discernible section of code should have a titular, notations beyond that are recommended but not necessary.
 ```cs
     // Trigger-based stuff
