@@ -12,7 +12,7 @@ Puzzle Platformer
 
 **Inspiration Sources:**  
 [Watching Paint Dry: The Game](https://www.moddb.com/mods/watching-paint-dry-the-game) - Story direction  
-[I expect you to die](https://iexpectyoutodie.schellgames.com/) - VR Interactions and puzzle-solving  
+[Source Engine](https://developer.valvesoftware.com/wiki/Source) - Physics Interactions and puzzle-solving design  
 [Pavlov VR](https://store.steampowered.com/app/555160/Pavlov_VR/) - VR movement scheme  
 
 ### High Concept Paragraph
