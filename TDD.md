@@ -223,11 +223,12 @@ Once inside the first test chamber, the player will be introduced to physics int
 Once the player has found and used the key, he can proceed to the elevator that will take him to the next set of tests.  
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/727996031622447265/BCE1.png" width="420">  
 
-# Technical Design Document - Testing Plan  
+# Technical Design Document - Testing Plan & Risks  
+## Testing Plan
 Besides in-house testing done by myself and my dad, public builds will be handed out to volunteers across several platforms in order to ensure a vast supply of feedback.  
 
 There is no set schedule for tests, it will be whenever a major feature has been added or a deadline is either soon or has already past.  
 All feedback will be received directly through Discord instead of a form, this allows me to dissect and better understand the complaints and suggestions of testers through talking to them.  
 
-# Technical Design Document - Risks  
+## Risks  
 Its a solo game, the entire project is a risk lol (this is a placeholder)
