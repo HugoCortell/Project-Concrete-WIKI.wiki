@@ -19,8 +19,8 @@ Puzzle Platformer
 This is a first-person VR game where the player, a mere conscript turned bionic supersoldier after an accident, must puzzle his way out of military re-conscription and escape a high-tech research institute operated by an evil AI.
 
 ### Gameplay Mockup
-[Image]
-Explain and defend why u made the game the way u did it
+![](https://cdn.discordapp.com/attachments/727625891076898826/730124421699862549/delete.png)
+In the image above you can see a very simple puzzle, the room has an exit that is blocked by a deadly laser, the player must use his hands to grab and push both cubes in order to block the laser and be granted safe passage.
 
 ## Relevant Characters
 ### Character Name
@@ -84,8 +84,12 @@ Large, open (in terms of visibility, they are enclosed otherwise) spaces make it
 ### Mood Boards
 ![](https://cdn.discordapp.com/attachments/727625891076898826/727736522165452804/delete1.jpg)
 ### Hero Props
-[Image of lenin statue with scale and palette]  
-Talk about his size, colour palette.  
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/730133828181557258/delete.png" width="420">
+
+First thing to note is that all props will be part of the level geometry, meaning that they will be made using a CSG instead of being a true 3D model.  
+
+This hero prop is a statue of a generic authoritarian strong man, to reflect a sense of strength, the statue is massive in comparison with the player (using GOD for scale), this sense of scale will feel even greater when starting from the bottom up with a VR headset.  
+Like most statues, it will be primarily made out of either concrete, metal, bricks or a combination of all; this palette of brown and shades of grey also help convey a sense of darkness. The lack of vivid colours reinforces the fact that this is not a nice place to exist in.  
 
 ## Fonts
 ### Font Choices
