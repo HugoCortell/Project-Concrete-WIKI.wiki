@@ -11,8 +11,8 @@ Below you will find all the section titulars and any especially important micro-
 * [Technical Design Document - Programming Conventions](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---programming-conventions)
 * [Technical Design Document - Mechanics Breakdown](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---mechanics-breakdown)
 * [Technical Design Document - Level Breakdown](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---level-breakdown)
-* [Technical Design Document - General](XXX)
-* * [Technical Design Document - General](XXX)
+* [Technical Design Document - Testing Plan & Risks](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---testing-plan--risks)
+* * [Technical Design Document - Risks](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#risks)
 
 # Technical Design Document - General
 This Technical Design Document includes all details necessary to understand a general overview of resource utilization and execution of design ideals listed on the Game Design Document.  
