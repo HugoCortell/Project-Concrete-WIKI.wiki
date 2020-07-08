@@ -54,4 +54,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Fixed occlusion bug, now it's only a tiny bit broken and that's ok.
 * Did research on shaders, skyboxes and tweening.
 ### Day 010 [08/07/2020]  
-* Started working on laser traps.
+* Started working on laser traps, killer lasers and (pro)anti-gravitational (lasers)fields.
