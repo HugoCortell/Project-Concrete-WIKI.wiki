@@ -51,4 +51,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 009 [07/07/2020]  
 * Continued misc work on documentation after talking to Scott.
 * Continued working on bugfixes (not much progress, but hopefully this will be the groundwork needed for a fix).
+* Fixed occlusion bug, now it's only a tiny bit broken and that's ok.
 * Did research on shaders, skyboxes and tweening.
