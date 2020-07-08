@@ -262,6 +262,8 @@ The way the level is set up is quite simple, the player appears in a dark room w
 The player will inevitably cross the dark room in order to press the big, bright, red button.  
 This will fade the screen out and play an audio cue letting the player know who he is and what is is doing before loading the next level.  
 The audio will be of a doctor and a nurse debating if he is ready to be sent to the BRI, after all, he only lost the majority of its body parts and functions a short while ago!  
+
+On a similar topic, the game does not feature a pause menu because SteamVR already provides one. Its better than anything I could make for sure.
 ### Tram Ride
 ## Biomedical Centre Entrance (Biomedical Research Institute)
 ### BCE1
