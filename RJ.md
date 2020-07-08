@@ -50,3 +50,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Partially fixed prop surfing, will now only occur during velocity changes or direct pickups.
 ### Day 009 [07/07/2020]  
 * Continued misc work on documentation after talking to Scott.
+* Continued working on bugfixes (not much progress, but hopefully this will be the groundwork needed for a fix).
+* Begun learning about shaders, because honestly, I don't understand them too well.
