@@ -63,7 +63,7 @@ Due to time constraints, heavy usage of third party plugins and content will be 
 | Realtime CSG| [Link](https://realtimecsg.com/index.html)| Primary level design tool|
 | LightShafts| [Link](https://github.com/robertcupisz/LightShafts)| Improves visual fidelity of light|
 | Amplify Occlusion| [Link](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/amplify-occlusion-56739)| Improves visual fidelity of level intersections|
-| Ultimate 10+ Shaders| [Link](https://thedevelopers.tech/ultimate_10_plus_shaders.html)| Saves work needed to produce high-quality shaders|
+| ShaderForge| [Link](https://github.com/FreyaHolmer/ShaderForge)| Makes shader creation easier|
 | cell | [Link](XXXX)| cell |
 ## Milestones  
 ***NOTE**: Date is listed as DD/MM/YYYY.*  
