@@ -27,6 +27,8 @@ Ensure that all makes sense within the environment it is being built in. If it c
 The player traverses the game's levels using slide controls, this is more immersive and fairer on the level design than the standard teleport system seen in nearly all other VR titles.  
 ### Voice Recognition  
 Players will be able to use their voice in order to activate abilities and even talk to other characters, this helps alleviate the issue caused by the lack of buttons and methods of interaction presented by the HTC Vive's controller and proves a more seamless experience.  
+### Ability Utilization  
+Blah blah solve stuff in creative ways thing idk how imma get the last 2 lol
 
 ## Singular In-Depth Mechanic Specifications  
 Due to time constraints, I will only review a singular mechanic below.  
@@ -39,8 +41,16 @@ Description
 What  
 
 # Game Design Document - Narrative & Characters
-## Main Character Characteristics  
-Hes a Katawa Shoujo character lmaooooooo  
+## Main Character Backstory & Characteristics  
+The main character has been explicitly left disabled by the realities of war.  
+Because this is a sci-fi story, a disabled character is not someone who is to be pitied, but instead empowered by the fortunes of technology.  
+This is the in-game explanation for why the player has soo many far-fetched special abilities.  
+
+Although the player is fortunate enough to not be in a permanently crippled state, he was given this technology (against his will) because he is a conscript belonging to an authoritarian regime. He is now a tool for warfare and will be re-conscripted and sent back to the front as soon as he is deemed ready for combat. Thankfully, all soldiers that return from the front have their memories wiped so they don't speak of the state of the war or the things they may have seen or done in the process.  
+The player will need to go through training all over again before he is shipped out to the front, this is the only opportunity he will get to escape and flee from conscription...
+
+Though this backstory establishes that the player is stronger and more capable than your every man, he is, as much as everyone else, at the mercy of the ruling class. He will live or die at the whim of the people in charge.  
+Whether this is a story of an exemplary man cutting down the chains of oppression that hold him down, or the story of a measly man simply wishing to live another day is up for interpretation.
 
 ## World Themes & Backstory  
 Fascism bad kids.
