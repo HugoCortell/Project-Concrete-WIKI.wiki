@@ -55,4 +55,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Did research on shaders, skyboxes and tweening.
 ### Day 010 [08/07/2020]  
 * Started working on laser traps, killer lasers and (pro)anti-gravitational (lasers)fields.
+* Custom gravity physics for the anti-gravitational fields has been finished, including an all new object data system.
 * Removed all shaders and started learning shader forge (the VFS-friendly version of Amplify Shader Editor).
