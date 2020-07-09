@@ -1,7 +1,8 @@
 # The big list of bugs™️
 Unlike small-time bugs that stay within the confines of a sticky note on my monitor, these bugs are either important or persistent enough to deserve a permanent position in this list. Not all of them are caused by my programming, some of it may be part of a plugin I use, in which case it takes much longer than usual to fix because I'm touching code I'm not used to.
 
-Refer to the Report Journal for progress updates on bugs.
+Refer to the Report Journal for progress updates on bugs.  
+Solved bugs will be kept here for archival purposes, but bugs that were later proven to not be bugs will be removed.  
 ## Legend
 ### Importance
 From least to most important:  
@@ -23,7 +24,6 @@ From least to most important:
 | Propsurfing| Players can push themselves with props.| 🟠| 🛠|
 | SideSlide| Players can double their speed by moving in a direction where two axises intersect.| 🟠| 🛠|
 | SingleOcclusion| Occlusion will sometimes only render on one eye.| 🟢| ✔|
-| ShaderWorldSpace| Shaders wont operate on world space for some reason.| 🟢| 🔜|
 | AustrlianRender| The world renders upside down in the laser shaders, might have to do with the background node.| 🟡| 🔜|
 | NAME| DESCRIPTION| ------ | 🔜|
 | NAME| DESCRIPTION| ------ | 🔜|
