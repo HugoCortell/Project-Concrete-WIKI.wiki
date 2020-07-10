@@ -279,8 +279,17 @@ Once the player has found and placed the key near the door's scanner, he can pro
 The elevator leads to a large, hopen room with a statue at the centre of it;  
 The player is instructed to approach the statue if he wishes to know more about it, here he will be introduced to the utilization of voice recognition for actual interaction with characters.
 
-Above the main room are two bridges that can be accessed via some stairs at each side of the room, these bridges, however, are blocked with lasers, the player will be introduced to the next ability when he reaches the first laser, "freeze", which will allow him to pick up heavy objects and use them to block the lasers in order to proceed to the next elevator unharmed.  
+Above the main room are two bridges that can be accessed via some stairs at each side of the room, these bridges, however, are blocked with lasers, the player will have to push large objects (crates) to block the lasers in order to proceed to the next elevator unharmed.  
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/730162213243060294/BCE2.png" width="420">  
+
+### BCE3
+This level starts with one large room that leads to a set of stairs, there is a one-way door (this room being in the out direction) to the side.  
+Once the player takes the stairs, he will have to cross a short bridge (~0.5 - 0.15u), if the player falls to the lower level in this platform or any after it, he will have an exit that will lead him back out into the start.  
+
+The second platform is far more complex, the player is tasked to use his newly gained "freeze" ability to shoot small boxes into a target, once the player hits the target, a bridge (marked as the green stairs) will appear and allow the player through.  
+
+The final platform is the exact same challenge except that now the distance is much shorter but also there is an "anti-gravitational field" which will re-enable the gravity of any object that passes through it. The player can solve this task by either using a normal throw to toss an object or if he is creative enough, go to the lower level and freeze the object at an angle where the laser won't hit it.  
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/730997197180633150/BCE3.png" width="420">  
 
 # Technical Design Document - Testing Plan & Risks  
 ## Testing Plan
