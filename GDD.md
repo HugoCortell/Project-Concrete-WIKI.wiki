@@ -5,7 +5,21 @@ This is a first-person VR game where the player, a mere conscript turned bionic 
 ## Vision Statement  
 The goal of Project Concrete is to create an awe-inspiring world to go alongside the well-thought-out control scheme that will lead to an environment where immersion is maximized and used to great effect in order enhance the puzzle-solving gameplay of the game.
 
+## Pillars of Identity & Personality  
+These pillars help answer questions and establish guidelines about how to handle thematic implementations.
+### The many work for the few
+In this world, those few who hold power oppress the many that don't and uses them as a cheap, disposable workforce, all whilst portraying themselves as the good guys. The world is unified under oppression and violence.  
+### In the future, we still use CRTs
+The so-called "Human Federation" has been in a slow, painful economic and technological decline for decades due to the expenses of war.  
+The player may be in a facility meant to show the most cutting edge of technology, but it seems like the cut corners there too...  
+### Every building is a castle
+Tall ceilings, open spaces, thick walls.  
+Everything about the architecture must radiate an imposing feeling of strength, almost as if they built it to become an impromptu bunker when needed.
+### The player is a small part of the puzzle
+The narrative may be built around the player, but much of the greater story does not involve the player in any way, this is a whole world, you are just experiencing a small piece of it from the perspective of a single individual.  
+
 ## Pillars of Design & Development  
+These pillars are the ones that guide the decision making of every team member when developing the game.  
 ### Know Your Weaknesses  
 Nobody is perfect, in fact most people are only good at a very small range of things.  
 Know what your weakenesses are and either work around them or find a way to close the gap.  
