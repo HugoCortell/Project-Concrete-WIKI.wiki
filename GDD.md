@@ -42,7 +42,13 @@ The player traverses the game's levels using slide controls, this is more immers
 ### Voice Recognition  
 Players will be able to use their voice in order to activate abilities and even talk to other characters, this helps alleviate the issue caused by the lack of buttons and methods of interaction presented by the HTC Vive's controller and proves a more seamless experience.  
 ### Ability Utilization  
-Blah blah solve stuff in creative ways thing idk how imma get the last 2 lol
+Blah blah solve stuff in creative ways thing
+ 
+| Ability Name| Short Description|
+| ------ | ------ |
+| Highlight| Makes important items or objects glow for a short period of time, useful for finding key items or secrets.|
+| Freeze| Allows you to disable/enable the gravity of any object you touch.|
+| XXX| XXX|
 
 ## Singular In-Depth Mechanic Specifications  
 Due to time constraints, I will only review a singular mechanic below.  
