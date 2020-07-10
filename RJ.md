@@ -60,3 +60,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 011 [09/07/2020]  
 * Finalized prototype laser shaders.
 * Refactored all laser code for efficiency and removed all autoUV code, the new laser shader uses worldspace UVs.
+* Continued progress on bugfixes.
