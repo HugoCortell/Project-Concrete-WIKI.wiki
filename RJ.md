@@ -61,3 +61,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Finalized prototype laser shaders.
 * Refactored all laser code for efficiency and removed all autoUV code, the new laser shader uses worldspace UVs.
 * Continued progress on bugfixes.
+### Day 012 [10/07/2020]  
+* Major strides on bug fixing related to SideSlide. Nothing to show for it at the time being, but I am much closer to fixing it.
