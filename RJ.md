@@ -66,8 +66,8 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Preparing to create an online task list to "replace" my post-its, in all honestly, given how fluid development is when you have so many unknowns to account for, it will, with absolute certainty, be useless to me. But it will make the teachers happy I guess.  
 * Finished Killer Laser, now with pushback and optimized longitude recalculation.  
 * Learned the process for making meshes with the CSG system.  
-### Day 012 [10/07/2020]  
+### Day 012 [11/07/2020]  
 * Lasers now calculate length independently from angle or rotation. Fantastic for level design.  
-* More progress on the propsurfing bug, now the player can hold objects and run.
-* Updated all dependencies... manually. 
-* The previous of which required that I re-made all of the player-related code and prefabs up to that point. It is difficult to use words to describe the immense dread that this causes.
+* ~More progress on the propsurfing bug, now the player can hold objects and run.~
+* Updated all dependencies... manually. This involved remaking all of the player -related prefabs and code, which was mentally painful and physically sickening. It also destroyed all progress on the propsurfing bug, but it completely fixed the SideSlide bug.
+* Having fixed the SideSlide bug is sufficient progress to prone taking all of tomorrow off. I god damn deserve it.
