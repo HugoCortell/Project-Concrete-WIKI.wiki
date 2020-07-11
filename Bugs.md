@@ -19,11 +19,11 @@ From least to most important:
 ❌ - Failed  
 
 ## The List
-| Name| Description| Importance| Status|
-| ------ | ------ | ------ | ------ |
-| Propsurfing| Players can push themselves with props.| 🟠| 🛠|
-| SideSlide| Players can double their speed by moving in a direction where two axises intersect.| 🟠| 🛠|
-| SingleOcclusion| Occlusion will sometimes only render on one eye.| 🟢| ✔|
-| NAME| DESCRIPTION| ------ | 🔜|
-| NAME| DESCRIPTION| ------ | 🔜|
-| NAME| DESCRIPTION| ------ | 🔜|
+| Name| Description| Importance| Status| Fix|
+| ------ | ------ | ------ | ------ | ------ |
+| Propsurfing| Players can push themselves with props.| 🟠| 🛠| DESCRIPTION|
+| SideSlide| Players can double their speed by moving in a direction where two axises intersect.| 🟠| 🛠| DESCRIPTION|
+| SingleOcclusion| Occlusion will sometimes only render on one eye.| 🟢| ✔| Disabled downscaling, temporal filtering and recalibrated blur intersections.|
+| NAME| DESCRIPTION| ------ | 🔜| DESCRIPTION|
+| NAME| DESCRIPTION| ------ | 🔜| DESCRIPTION|
+| NAME| DESCRIPTION| ------ | 🔜| DESCRIPTION|
