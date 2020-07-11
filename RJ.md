@@ -68,3 +68,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Learned the process for making meshes with the CSG system.  
 ### Day 012 [10/07/2020]  
 * Lasers now calculate length independently from angle or rotation. Fantastic for level design.  
+* Updated all dependencies... manually. 
