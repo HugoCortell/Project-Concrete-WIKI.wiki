@@ -66,3 +66,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Preparing to create an online task list to "replace" my post-its, in all honestly, given how fluid development is when you have so many unknowns to account for, it will, with absolute certainty, be useless to me. But it will make the teachers happy I guess.  
 * Finished Killer Laser, now with pushback and optimized longitude recalculation.  
 * Learned the process for making meshes with the CSG system.  
+### Day 012 [10/07/2020]  
+* Lasers now calculate length independently from angle or rotation. Fantastic for level design.  
