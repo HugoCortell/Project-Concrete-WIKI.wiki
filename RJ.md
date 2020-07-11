@@ -64,3 +64,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 012 [10/07/2020]  
 * Major strides on bug fixing related to SideSlide. Nothing to show for it at the time being, but I am much closer to fixing it.  
 * Preparing to create an online task list to "replace" my post-its, in all honestly, given how fluid development is when you have so many unknowns to account for, it will, with absolute certainty, be useless to me. But it will make the teachers happy I guess.  
+* Finished Killer Laser, now with pushback and optimized longitude recalculation.  
