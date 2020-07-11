@@ -68,5 +68,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Learned the process for making meshes with the CSG system.  
 ### Day 012 [10/07/2020]  
 * Lasers now calculate length independently from angle or rotation. Fantastic for level design.  
-* Updated all dependencies... manually. 
 * More progress on the propsurfing bug, now the player can hold objects and run.
+* Updated all dependencies... manually. 
+* The previous of which required that I re-made all of the player-related code and prefabs up to that point. It is difficult to use words to describe the immense dread that this causes.
