@@ -94,12 +94,27 @@ This hero prop is a statue of a generic authoritarian strong man, to reflect a s
 Like most statues, it will be primarily made out of either concrete, metal, bricks or a combination of all; this palette of brown and shades of grey also help convey a sense of darkness. The lack of vivid colours reinforces the fact that this is not a nice place to exist in.  
 
 ## Fonts
-### Font Choices
-Talk about primary and secondary font.   
-[IMG]
+### **Primary Font:** M+ OUTLINE FONTS, Cōji Morishita
+Simple, elegant and flexible.  
+This font has everything I could possibly want and more, without the shadow of a doubt this is the font I will primarily utilize.
+
+Look at the site that hosts the font, its the very definition of art: http://mplus-fonts.osdn.jp/about-en.html  
+
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/731688220366209085/unknown.png" width="420">  
+
+_Licence: SIL Open Font License 1.1 (OFL)_
+
+### **Secondary Font:** HK Grotesk, Alfredo Marco Pradil.  
+Simple, strong and striking.  
+This font will server for a perfect highlight/titular font for my primary font.  
+
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/731688658872303686/unknown.png" width="420">  
+
+_Licence: SIL Open Font License (OFL)_
 
 ## Logos
 ### Project Logo
-(Show all logos up until the final ver)
+<img src="https://cdn.discordapp.com/attachments/727625190175015044/731669867190812752/Splash.png" width="420">
+
 ### Team Logo
 FUR LA FRANCEEEEEEEEEEEE
