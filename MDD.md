@@ -117,4 +117,7 @@ _Licence: SIL Open Font License (OFL)_
 <img src="https://cdn.discordapp.com/attachments/727625190175015044/731669867190812752/Splash.png" width="420">
 
 ### Team Logo
-FUR LA FRANCEEEEEEEEEEEE
+Not the most subtle team logo, being a literal heart of brutalist concrete,  
+but I think it looks quite good, it certainly took a lot of effort (one and a half hours to make).
+
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/731711759324282991/BV_TEAMLOGO.png" width="420">
