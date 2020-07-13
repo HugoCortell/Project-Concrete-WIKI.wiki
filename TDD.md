@@ -34,7 +34,7 @@ As for our target platform, we will target Windows 10 HTC Vive users for two rea
 ## Tools - Hardware
 | Item | Price Range (USD)|
 | ------ | ------ |
-| [VR-Ready Computer](https://store.steampowered.com/app/250820/SteamVR/)| 500 - 1500|
+| VR-Ready Computer| 500 - 1500|
 | Microsoft Windows 10| 150|
 | Original HTC Vive| 250 - 800|
 ## Tools- Software (General)
