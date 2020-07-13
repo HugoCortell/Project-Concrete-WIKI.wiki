@@ -37,6 +37,15 @@ As for our target platform, we will target Windows 10 HTC Vive users for two rea
 | VR-Ready Computer| 500 - 1500|
 | Microsoft Windows 10| 150|
 | Original HTC Vive| 250 - 800|
+## Tools - Hardware - Minimun System Specifications
+| Item | Model|
+| ------ | ------ |
+| OS| Windows 10|
+| Processor| Intel Core i5-4590|
+| Graphics| NVIDIA GeForce GTX 970|
+| Memory| 4GB DDR3|
+| Storage| 15GB Free|
+
 ## Tools- Software (General)
 In terms of software, our team is committed to utilizing free, open-source tools whenever possible.  
 
@@ -65,7 +74,7 @@ Due to time constraints, heavy usage of third party plugins and content will be 
 | Amplify Occlusion| [Link](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/amplify-occlusion-56739)| Improves visual fidelity of level intersections|
 | ShaderForge| [Link](https://github.com/FreyaHolmer/ShaderForge)| Makes shader creation easier|
 | cell | [Link](XXXX)| cell |
-## Milestones  
+## Milestones (TO BE MOVED TO NEW PAGE)  
 ***NOTE**: Date is listed as DD/MM/YYYY.*  
 
 **Status Breakdown:**  
