@@ -1,6 +1,5 @@
 # Concept (Design) Document 🧪
-The game is referred to as "Project Concrete" until I find a better name.  
-It is a Puzzle-Platformer game. In VR (AKA First Person), scale is relative to the player's actual height.  
+Project Concrete is a Puzzle-Platformer game. In VR (AKA First Person), scale is relative to the player's actual height.  
 
 ## High Concept  
 This is a first-person VR game where the player, a mere conscript turned bionic supersoldier after an accident, must puzzle his way out of military re-conscription and escape a high-tech research institute operated by an evil AI.
