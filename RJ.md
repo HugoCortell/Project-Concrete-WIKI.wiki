@@ -71,3 +71,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * ~More progress on the propsurfing bug, now the player can hold objects and run.~
 * Updated all dependencies... manually. This involved remaking all of the player -related prefabs and code, which was mentally painful and physically sickening. It also destroyed all progress on the propsurfing bug, but it completely fixed the SideSlide bug.
 * Having fixed the SideSlide bug is sufficient progress to prone taking all of tomorrow off. I god damn deserve it.
+### Day 013 [13/07/2020]  
+* What did I do today? Fuck all. The new SteamVR update broke my HTC and I have been refused support.
