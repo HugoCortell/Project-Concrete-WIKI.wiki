@@ -73,3 +73,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Having fixed the SideSlide bug is sufficient progress to prone taking all of tomorrow off. I god damn deserve it.
 ### Day 013 [13/07/2020]  
 * What did I do today? Fuck all. The new SteamVR update broke my HTC and I have been refused support.
+### Day 014 [15/07/2020]  
+* The official statement by support is "go fuck yourself and buy a new one".
+* I have placed a new order and I'm now waiting on it.
