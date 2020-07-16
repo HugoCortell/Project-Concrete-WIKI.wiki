@@ -63,7 +63,7 @@ Makes important items or objects glow for a short period of time, useful for fin
 ### Visualization
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/727625922408218644/Basic.jpg" width="420">
 
-ASDSA  
+The ability is able to change the shader (material) of pre-selected objects when activated.  
 ### Metrics
 | Item | Value|
 | ------ | ------ |
@@ -73,12 +73,13 @@ ASDSA
 ## Freeze
 Allows you to disable/enable the gravity of any object you touch.
 ### Visualization
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/733393809857052713/Untitled_Diagram.jpg" width="420">
 
-<img src="https://cdn.discordapp.com/attachments/727625891076898826/730162213243060294/BCE2.png" width="420">
-asdsad  
+When the player grabs the object, he is able to activate the ability which will, in turn, disable the gravity of the grabbed object.   
 ### Metrics
 | Item | Value|
 | ------ | ------ |
+| Gravity| No|
 
 # Game Design Document - Narrative & Characters
 ## Main Character Backstory & Characteristics  
