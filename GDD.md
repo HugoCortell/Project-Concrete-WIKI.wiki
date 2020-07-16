@@ -43,22 +43,42 @@ The player traverses the game's levels using slide controls, this is more immers
 Players will be able to use their voice in order to activate abilities and even talk to other characters, this helps alleviate the issue caused by the lack of buttons and methods of interaction presented by the HTC Vive's controller and proves a more seamless experience.  
 ### Ability Utilization  
 Blah blah solve stuff in creative ways thing
- 
-| Ability Name| Short Description|
+See a more in-depth breakdown at the Ability Specifications section.  
+
+# Game Design Document - Features - Ability Specifications 
+This section follows a template, which demands things that might not be necessary in every case, such as a visualization or metrics.  
+## Template (removed when all abilities are completed)
+Description  
+### Visualization
+<img src="" width="420"> 
+
+Description of image contents.  
+### Metrics
+| Item | Value|
 | ------ | ------ |
-| Highlight| Makes important items or objects glow for a short period of time, useful for finding key items or secrets.|
-| Freeze| Allows you to disable/enable the gravity of any object you touch.|
 | XXX| XXX|
 
-## Singular In-Depth Mechanic Specifications  
-Due to time constraints, I will only review a singular mechanic below.  
-### Highlight Important Items Ability  
-Overview of mechanic  
-### Visualization  
-Description  
-![](https://cdn.discordapp.com/attachments/727625891076898826/727625922408218644/Basic.jpg)  
-### Table of Metrics
-What  
+## Highlight
+Makes important items or objects glow for a short period of time, useful for finding vital progression items or secret pathways.
+### Visualization
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/727625922408218644/Basic.jpg" width="420">
+
+ASDSA  
+### Metrics
+| Item | Value|
+| ------ | ------ |
+| Duration (Seconds)| 10|
+| Highlight Colour| Red|
+
+## Freeze
+Allows you to disable/enable the gravity of any object you touch.
+### Visualization
+
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/730162213243060294/BCE2.png" width="420">
+asdsad  
+### Metrics
+| Item | Value|
+| ------ | ------ |
 
 # Game Design Document - Narrative & Characters
 ## Main Character Backstory & Characteristics  
