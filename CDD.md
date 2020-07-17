@@ -51,6 +51,8 @@ There are in-depth level breakdowns at the TDD, [click this link right here](htt
 UI does not generally work well with VR titles, as such most of the UI will be shown as in-world objects.  
 For example, tutorial tips will be videos being played on flatscreen TVs, this follows the artistic theme too.  
 The game's menu will be a black room with a single light pointing to a button that says "Start".  
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/733792234067066981/delete.png" width="420">   
+<sub>This screenshot shows the menu room, with notes showcasing what each placeholder item is supposed to be.</sub>
 
 Though that is not to say that the game will not include on-screen UI, some large items (for example: gas mask overlays, not that there will be any) will render on-screen but will follow the player's head momentum to ensure it does not feel out of place.  
 <img src="https://miro.medium.com/max/848/0*0J-VNVRJKEGMFsdv" width="420">  
