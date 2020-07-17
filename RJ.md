@@ -72,7 +72,10 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Updated all dependencies... manually. This involved remaking all of the player -related prefabs and code, which was mentally painful and physically sickening. It also destroyed all progress on the propsurfing bug, but it completely fixed the SideSlide bug.
 * Having fixed the SideSlide bug is sufficient progress to prone taking all of tomorrow off. I god damn deserve it.
 ### Day 013 [13/07/2020]  
-* What did I do today? Fuck all. The new SteamVR update broke my HTC and I have been refused support.
+* What did I do today? Not much at all. The new SteamVR update broke my HTC and I have been refused support.
 ### Day 014 [15/07/2020]  
-* The official statement by support is "go fuck yourself and buy a new one".
+* The official statement by support is "go sort it out yourself and buy a new one".
 * I have placed a new order and I'm now waiting on it.
+### Day 015 [17/07/2020]  
+* More work on documentation and assignments.
+* Contacted HTC support instead of Steam support, they were able to help me narrow down the issue.
