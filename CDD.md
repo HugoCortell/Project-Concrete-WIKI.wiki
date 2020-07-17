@@ -30,10 +30,10 @@ All the player needs to do is to speak out the name of the ability and it will t
 
 It also creates a new, more immersive way to interact with characters, being able to almost directly talk to them.  
 The player will have a dialogue menu just like most RPG games, but instead of clicking on an option, a word will be highlighted for each option, the player can speak that word and the game will automatically select that as the chosen answer.  
-<img src="https://cdn.discordapp.com/attachments/727625891076898826/733777655786373180/delete.png" width="420">  
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/733777655786373180/delete.png" width="420">   
+<sub>The image above shows a photoshopped version of Fallout 3, the "keyword" for each dialogue option is glowing yellow.</sub>
 
 Though this description is simple, this is how the system works, you just call out either an ability or a dialogue option and the game will then automatically process it and react accordingly.  
-There are more details [on the TDD](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#implementation-of-voice-recognition-library) if you want a breakdown from a technical perspective.
 
 ## Level Sample & Philosophy Dissection  
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/727996031622447265/BCE1.png" width="420">  
@@ -54,6 +54,8 @@ The game's menu will be a black room with a single light pointing to a button th
 
 Though that is not to say that the game will not include on-screen UI, some large items (for example: gas mask overlays, not that there will be any) will render on-screen but will follow the player's head momentum to ensure it does not feel out of place.  
 <img src="https://miro.medium.com/max/848/0*0J-VNVRJKEGMFsdv" width="420">  
+<sub>The reference image above shows the UI from Metroid Prime, it jitters with movement.</sub>  
+
 The best example of this is the way the UI jitters with momentum when the player moves on Metroid Prime. 
 
 ## Artificial Intelligence (Character Behaviour Programming)
