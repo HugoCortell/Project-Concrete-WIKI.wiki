@@ -14,20 +14,28 @@ It is an adaptation of standard FPS movement translated into a VR environment.
 
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/733754859307925596/delete.png" width="720">  
 
-The second one is the player's voice, the game uses voice recognition which allows the player to activate his abilities (superpowers) without the need to fiddle with the controller itself, it is far more immersive too.
+The second one is the player's voice, the game uses voice recognition which allows the player to invoke abilities (superpowers) by saying their name, this is a solution to the lack of buttons on the Vive controller and the awkwardness of floating UI. it is far more immersive too.
 
 ## Basic Feature Descriptions
 ### Movement & Manipulation  
 The player will be able to walk around with slide movement and manipulate physics objects with his hands.
 
+The player rubs the Vive's pad to move the character in that direction, the speed is based on the combined longitude from the centre of the pad to the position of the finger and the amount of pressure applied on the pad.  
+You can also pick up objects with the trigger button or hold the grip button to push objects, by making these actions be separate states, we slove the very common issue of players misjudging force due to a lack of friction and pushing an object over when they meant to gently pick it up.
+
 ## Exotic Feature Descriptions
 ### Voice Recognition  
 This allows the player to activate his abilities (superpowers) without the need to fiddle with the controller itself.  
+All the player needs to do is to speak out the name of the ability and it will take effect.  
 
 It also creates a new, more immersive way to interact with characters, being able to almost directly talk to them.  
-The player will have a dialogue menu just like most RPG games, but he will be able to speak the first word of each sentence to have it register the action.  
+The player will have a dialogue menu just like most RPG games, but instead of clicking on an option, a word will be highlighted for each option, the player can speak that word and the game will automatically select that as the chosen answer.  
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/733777655786373180/delete.png" width="420">  
 
-## Level Sample & Philosophy Dissection
+Though this description is simple, this is how the system works, you just call out either an ability or a dialogue option and the game will then automatically process it and react accordingly.  
+There are more details [on the TDD](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#implementation-of-voice-recognition-library) if you want a breakdown from a technical perspective.
+
+## Level Sample & Philosophy Dissection  
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/727996031622447265/BCE1.png" width="420">  
 
 The game's level design philosophy is to divide the game in two sections: The teaching part and the challenge part.  
