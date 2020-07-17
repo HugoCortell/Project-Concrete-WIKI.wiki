@@ -1,6 +1,6 @@
 # Game Design Document 📝
 ## High Concept  
-This is a first-person VR game where the player, a mere conscript turned bionic supersoldier after an accident, must puzzle his way out of military re-conscription and escape a high-tech research institute operated by an evil AI.
+This is a first-person VR game where the player, a mere conscript turned bionic supersoldier after an accident, must use his using his newfound abilities to puzzle a way out of military re-conscription and escape a high-tech medical research institute operated by an evil AI.
 
 ## Vision Statement  
 The goal of Project Concrete is to create an awe-inspiring world to go alongside the well-thought-out control scheme that will lead to an environment where immersion is maximized and used to great effect in order enhance the puzzle-solving gameplay of the game.
@@ -21,8 +21,8 @@ The narrative may be built around the player, but much of the greater story does
 ## Pillars of Design & Development  
 These pillars are the ones that guide the decision making of every team member when developing the game.  
 ### Know Your Weaknesses  
-Nobody is perfect, in fact most people are only good at a very small range of things.  
-Know what your weakenesses are and either work around them or find a way to close the gap.  
+Nobody is perfect, in fact, most people are only good at a very small range of things.  
+Know what your weaknesses are and either work around them or find a way to close the gap.  
 > If you know the enemy and know yourself, you need not fear the result of a hundred battles. If you know yourself but not the enemy, for every victory gained you will also suffer a defeat. If you know neither the enemy nor yourself, you will succumb in every battle.
 ### Keep. It. Simple.  
 When making documents, use swift, sharp words.  
@@ -39,6 +39,18 @@ Ensure that all makes sense within the environment it is being built in. If it c
 ## Top 5 Features  
 ### Movement Controlls  
 The player traverses the game's levels using slide controls, this is more immersive and fairer on the level design than the standard teleport system seen in nearly all other VR titles.  
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/733754859307925596/delete.png" width="720"> 
+
+| Movement Type| Units Per Second|
+| ------ | ------ |
+| Walking| 1.5|
+| Sprinting| 3|
+
+| Deadzone| Value|
+| ------ | ------ |
+| Inner-Ring| 25%|
+| Outer-Ring| 25%|
+
 ### Voice Recognition  
 Players will be able to use their voice in order to activate abilities and even talk to other characters, this helps alleviate the issue caused by the lack of buttons and methods of interaction presented by the HTC Vive's controller and proves a more seamless experience.  
 ### Ability Utilization  
