@@ -2,7 +2,7 @@
 Project Concrete is a Puzzle-Platformer game. In VR (AKA First Person), scale is relative to the player's actual height.  
 
 ## High Concept  
-This is a first-person VR game where the player, a mere conscript turned bionic supersoldier after an accident, must puzzle his way out of military re-conscription and escape a high-tech research institute operated by an evil AI.
+This is a first-person VR game where the player, a mere conscript turned bionic supersoldier after an accident, must use his using his newfound abilities to puzzle a way out of military re-conscription and escape a high-tech medical research institute operated by an evil AI.
 
 ## Controls
 The player controls the game with two separate systems:  
@@ -11,6 +11,8 @@ The first one is the controller itself, you rub your finger on the Vive's pad to
 It is an adaptation of standard FPS movement translated into a VR environment.  
 <img src="https://cdn.discordapp.com/attachments/716792975228665868/728728332857901168/ezgifcom-gif-maker.gif" width="420">  
 (_**Note:** Video from 03/07/2020, may not reflect the current state of polish_) 
+
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/733754859307925596/delete.png" width="720">  
 
 The second one is the player's voice, the game uses voice recognition which allows the player to activate his abilities (superpowers) without the need to fiddle with the controller itself, it is far more immersive too.
 
@@ -33,7 +35,9 @@ The player will spend the first half of the game in a "safe" environment where h
 In the level provided above, the player is taught how to interact with physics objects, doors and how to use voice commands, there are no threats in the level itself, though there are some small puzzles along the way.  
 
 The other half of the game will be spent challenging the player which now has a strong grasp of his own capabilities, there won't be any bad guys with guns running at him, it will be puzzle and platforming challenges, dodging lasers while in a spinning platform kind of stuff.  
-_Its sci-fi Takeshi's castle / Wipeout._
+_Its sci-fi Takeshi's castle / Wipeout._  
+
+There are in-depth level breakdowns at the TDD, [click this link right here](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---level-breakdown) to view it.  
 
 ## UI design and execution
 UI does not generally work well with VR titles, as such most of the UI will be shown as in-world objects.  
