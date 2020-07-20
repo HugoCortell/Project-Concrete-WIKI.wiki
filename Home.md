@@ -19,6 +19,9 @@ I am of the belief that the radical concept is well worth the time and resource 
 ### Media Design Document  
 [View MDD page](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/MDD)
 
+### Level Design Document  
+[View LDD page](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/LDD)
+
 ## List of Not-So-Relevant pages  
 **Level Design Specifications:** [View LDS page](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/LDS)  
 **Understanding Versioning and Revisions:** [View VAR page](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/VAR)  
