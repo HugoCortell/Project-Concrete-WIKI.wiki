@@ -1,4 +1,9 @@
-# Game Design Document 📝
+# Game Design Document 📝 
+When I made the CDD, I made it knowing it was a concept document, something I could theorise and make radical, far-fetched assumption with.  
+Here, I wish to work with proven ideas. While fantasising is all well and good, it means that what's written will either need to be scrapped or entirely re-written as soon as I am faced with the realities of testing. This is a massive, unnecessary time sink.
+
+This document will only include things that I can either prove or have high confidence that it can be done.  
+
 ## High Concept  
 This is a first-person VR game where the player, a mere conscript turned bionic supersoldier after an accident, must use his using his newfound abilities to puzzle a way out of military re-conscription and escape a high-tech medical research institute operated by an evil AI.
 
