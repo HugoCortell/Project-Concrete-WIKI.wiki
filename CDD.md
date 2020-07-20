@@ -45,7 +45,7 @@ In the level provided above, the player is taught how to interact with physics o
 The other half of the game will be spent challenging the player which now has a strong grasp of his own capabilities, there won't be any bad guys with guns running at him, it will be puzzle and platforming challenges, dodging lasers while in a spinning platform kind of stuff.  
 _Its sci-fi Takeshi's castle / Wipeout._  
 
-There are in-depth level breakdowns at the TDD, [click this link right here](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---level-breakdown) to view it.  
+There are in-depth level breakdowns at the LDD, [click this link right here](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/LDD) to view it.  
 
 ## UI design and execution
 UI does not generally work well with VR titles, as such most of the UI will be shown as in-world objects.  
