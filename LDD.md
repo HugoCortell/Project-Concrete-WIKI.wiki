@@ -1,8 +1,9 @@
 # Level Design Document 🧱
 ## Index
-* [X](XXX)
-* [X](XXX)
-* [X](XXX)
+* [Details and Information](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/LDD#details)
+
+* [Intro Section](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/LDD#intro-scenes)
+* [Biomedical Centre Entrance](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/LDD#biomedical-centre-entrance-biomedical-research-institute)
 
 ## Details
 ### Legend
