@@ -1,4 +1,10 @@
 # Level Design Document 🧱
+## Index
+* [X](XXX)
+* [X](XXX)
+* [X](XXX)
+
+## Details
 ### Legend
 * The contrast between white and blue is used to indicate differences in height.
 * Doors are indicated as nudges on the walls.
