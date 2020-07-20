@@ -79,3 +79,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 015 [17/07/2020]  
 * More work on documentation and assignments.
 * Contacted HTC support instead of Steam support, they were able to help me narrow down the issue.
+### Day 016 [20/07/2020]  
+* More work on documentation
+* Replacement arrives tomorrow mid-day.
