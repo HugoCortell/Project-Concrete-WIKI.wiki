@@ -63,25 +63,14 @@ Blah blah solve stuff in creative ways thing
 See a more in-depth breakdown at the Ability Specifications section.  
 
 # Game Design Document - Features - Ability Specifications 
-This section follows a template, which demands things that might not be necessary in every case, such as a visualization or metrics.  
-## Template (removed when all abilities are completed)
-Description  
-### Visualization
-<img src="" width="420"> 
-
-Description of image contents.  
-### Metrics
-| Item | Value|
-| ------ | ------ |
-| XXX| XXX|
-
+_**NOTE:** Not every ability has metrics that can be tweaked._
 ## Highlight
 Makes important items or objects glow for a short period of time, useful for finding vital progression items or secret pathways.
 ### Visualization
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/727625922408218644/Basic.jpg" width="420">
 
 The ability is able to change the shader (material) of pre-selected objects when activated.  
-### Metrics
+### Metrics & Variables
 | Item | Value|
 | ------ | ------ |
 | Duration (Seconds)| 10|
@@ -92,11 +81,7 @@ Allows you to disable/enable the gravity of any object you touch.
 ### Visualization
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/733393809857052713/Untitled_Diagram.jpg" width="420">
 
-When the player grabs the object, he is able to activate the ability which will, in turn, disable the gravity of the grabbed object.   
-### Metrics
-| Item | Value|
-| ------ | ------ |
-| Gravity| No|
+When the player grabs an object, he is able to activate this ability which will, in turn, invert the gravity state of said object.   
 
 # Game Design Document - Narrative & Characters
 ## Main Character Backstory & Characteristics  
