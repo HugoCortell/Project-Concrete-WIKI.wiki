@@ -57,10 +57,10 @@ The player traverses the game's levels using slide controls, this is more immers
 | Outer-Ring| 25%|
 
 ### Voice Recognition  
-Players will be able to use their voice in order to activate abilities and even talk to other characters, this helps alleviate the issue caused by the lack of buttons and methods of interaction presented by the HTC Vive's controller and proves a more seamless experience.  
-### Ability Utilization  
-Blah blah solve stuff in creative ways thing
-See a more in-depth breakdown at the Ability Specifications section.  
+Players will be able to use their voice in order to activate abilities and even talk to other characters, this helps alleviate the issue caused by the lack of buttons/methods of interaction presented by the HTC Vive's controller and proves a more seamless experience.  
+
+Throughout normal gameplay, the player will be able to activate his unlocked abilities by speaking out their name.  
+At specific points the player will be presented with a dialogue tree which he can interact with and select an option by speaking out the singular keyword that each dialogue option has, the keyword will be presented in glowing yellow whilst the rest of the text will be a different colour. 
 
 # Game Design Document - Features - Ability Specifications 
 _**NOTE:** Not every ability has metrics that can be tweaked._
