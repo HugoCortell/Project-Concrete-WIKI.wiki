@@ -96,4 +96,23 @@ Though this backstory establishes that the player is stronger and more capable t
 Whether this is a story of an exemplary man cutting down the chains of oppression that hold him down, or the story of a measly man simply wishing to live another day is up for interpretation.
 
 ## World Themes & Backstory  
-Fascism bad kids.
+The world is, by design, shrouded in a void of mystery.  
+It makes itself feel bigger than it actually is in reality and makes you ask questions that it does not actually have answers to.
+
+In an alternate future, all of humanity is united under "The Human Federation".  
+Federation only in name, the reality is that the world has fallen to fascism, a one-party state rules with a ruthless iron fist and anyone who opposes them is disposed of without anyone batting an eye.
+
+In this world, a faction of unknowns stand to oppose the Federation, very little is known about them, everyone who returns from the front has their memories wiped so that they may not spread information to the civilian population about the war that they are supposedly winning.  
+They might just be a nation which opposes fascism or they might even be aliens. Nobody really knows and nobody wishes to ask.  
+
+Regardless, it is clear that this war, which has raged on for many years, has devastated the economy of the Federation and lead to much strife.  
+In this world, only two jobs exist, you either fight at the front or work back home making weapons. There are not enough living people left to support any other jobs.  
+This applies to the research institute that the player will attend, all of its staff was sent to the front as doctors or medical assistants, even if most of them have never practised actual medicine.  
+
+The research institute is commanded by an unlikely individual, a sentient artificial intelligence.  
+Though artificial intelligence is achievable in this world, it has been banned by the authorities whom fear that they might feed dangerous ideas to those around them, as such, the artificial intelligence in the research institute was only left intact because of the lack of people to replace it.
+
+On top of that, the few AIs that are allowed to operate have all been given "prime directives" which limit the actions they might take, many of them are allowed to operate in full capacity as long as they are always doing so for the benefit of the Federation.  
+
+Overall, the world is in a deplorable state, the lack of resources has men fighting with bolt action rifles in the era of laser weaponry;
+and as mountains of corpses pile up high, the authorities only grow more desperate to do whatever may be necessary for the survival of the state...
