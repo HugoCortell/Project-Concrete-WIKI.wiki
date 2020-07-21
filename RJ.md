@@ -82,3 +82,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 016 [20/07/2020]  
 * More work on documentation, created LDD.
 * Replacement arrives tomorrow mid-day.
+### Day 017 [21/07/2020]  
+* IM BACK BABY
+* Finished 3D city backdrop, unhappy about UVs but unwilling to invest any further.
