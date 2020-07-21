@@ -56,6 +56,8 @@ In the case of "The AI", its been programmed by an evil fascist authoritarian st
 "The AI" is never shown, you only hear it through an intercom system that runs throughout the entire facility. 
 Its voice will be based on a combination of "The Announcer" from the portal series and "HAL-9000".
 ### Character Name
+**EDIT!!! This character is now no longer canon or wahtever, im replacing him with another, more reasonable, and even cheaper to produce character.**
+
 Yet another nameless character, referred to as "GOD" in the game files, is exactly what it sounds like, he will appear before you when you first "win" the game, telling you about your death and encouraging you to reboot the last level and find a secret path that will lead you to the second half of the game were you try to escape.  
 He has no apparent reason to do so, he just feels pitty.  
 ### Mood Board
