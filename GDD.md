@@ -4,6 +4,21 @@ Here, I wish to work with proven ideas. While fantasising is all well and good, 
 
 This document will only include things that I can either prove or have high confidence that it can be done.  
 
+## Index
+_**Note:** This GDD does not include things such as level design or art direction, visit the respective pages for that._
+
+### General
+* [High Concept & Vision Statement](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#high-concept)
+* [Pillars (Multiple)](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#pillars-of-identity--personality)
+* [Features](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#pillars-of-identity--personality)
+* * [Core Features](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#core-features)
+* * * [Ability Specifications](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#top-5-features)
+* [Narrative & Characters](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#top-5-features)
+
+### Player-Specific
+* [Controll Scheme](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#movement-controlls)
+* [Character Backstory](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#main-character-backstory--characteristics)
+
 ## High Concept  
 This is a first-person VR game where the player, a mere conscript turned bionic supersoldier after an accident, must use his using his newfound abilities to puzzle a way out of military re-conscription and escape a high-tech medical research institute operated by an evil AI.
 
@@ -41,7 +56,7 @@ Ensure that all makes sense within the environment it is being built in. If it c
 > A victorious army first obtains conditions for victory, then seeks to do battle. A defeated army first seeks to do battle, then obtains conditions for victory.
 
 # Game Design Document - Features
-## Top 5 Features  
+## Core Features  
 ### Movement Controlls  
 The player traverses the game's levels using slide controls, this is more immersive and fairer on the level design than the standard teleport system seen in nearly all other VR titles.  
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/733754859307925596/delete.png" width="720"> 
