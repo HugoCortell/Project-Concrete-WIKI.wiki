@@ -87,3 +87,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Finished 3D city backdrop, unhappy about UVs but unwilling to invest any further.
 * Made progress with propsurfing bug, not yet fully fixed but functional enough for now.
 * Updated player collisions to handle going up small hills.
+* Run first-ever performance test, performance is staggeringly close to in-engine results, but it is far more stable.
