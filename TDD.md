@@ -5,7 +5,7 @@ Below you will find all the section titulars and any especially important micro-
  
 * [Technical Design Document - General](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---general)
 * * [Tools - Software (General)](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#tools--software-general)
-* * [Milestones](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#milestones)
+* * [MOVED: Milestones](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/Milestones)
 * * [Design Implementation](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#design-implementation)
 * * [Assets List](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#assets-list)
 * [Technical Design Document - Programming Conventions](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---programming-conventions)
@@ -74,25 +74,7 @@ Due to time constraints, heavy usage of third party plugins and content will be 
 | Amplify Occlusion| [Link](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/amplify-occlusion-56739)| Improves visual fidelity of level intersections|
 | ShaderForge| [Link](https://github.com/FreyaHolmer/ShaderForge)| Makes shader creation easier|
 | cell | [Link](XXXX)| cell |
-## Milestones (TO BE MOVED TO NEW PAGE)  
-***NOTE**: Date is listed as DD/MM/YYYY.*  
 
-**Status Breakdown:**  
-✔   Completed  
-🛠   In-Progress  
-🔜   In to-do list  
-📆   Unknown (Planned, but not being worked on)  
-❌   Failed  
-
-| Milestone| Deadline| Status| Accomplishment Goal|
-| ------ | ------ | ------ | ------ |
-| Movement Prototype| 21/07/2020| ✔| Creation of basic showcase of movement|
-| Interaction Prototype| 21/07/2020| 🛠| Creation of basic physical interactions|
-| Voice Command Implementation| 21/07/2020| ✔| Implementation of voice recognition libraries|
-| Creation of DEMO scene| 21/07/2020| 🔜| Level to showcase prototype progress|
-| cell | UNKNOWN| 📆| cell |
-| cell | UNKNOWN| 📆| cell |
-| cell | UNKNOWN| 📆| cell |
 ## Design Implementation
 This section includes details about the implementation (both as a general overview and programming specifics) of the contents stated in the Game Design Document.
 ### Implementation of Voice Recognition Library  
