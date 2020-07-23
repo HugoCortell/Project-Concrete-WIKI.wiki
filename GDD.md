@@ -127,8 +127,7 @@ Federation only in name, the reality is that the world has fallen to fascism, a 
 In this world, a faction of unknowns stand to oppose the Federation, very little is known about them, everyone who returns from the front has their memories wiped so that they may not spread information to the civilian population about the war that they are supposedly winning.  
 They might just be a nation which opposes fascism or they might even be aliens. Nobody really knows and nobody wishes to ask.  
 
-<img src="https://cdn.discordapp.com/attachments/727625891076898826/735981003654299708/hcbTFbVP_PjrvcEc3OBtog_r.gif" width="420"> 
-<img src="https://cdn.discordapp.com/attachments/727625891076898826/735985006693843024/ezgif.com-gif-maker3.png" width="420"> 
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/735985006693843024/ezgif.com-gif-maker3.png" width="720"> 
 
 Regardless, it is clear that this war, which has raged on for many years, has devastated the economy of the Federation and lead to much strife.  
 In this world, only two jobs exist, you either fight at the front or work back home making weapons. There are not enough living people left to support any other jobs.  
