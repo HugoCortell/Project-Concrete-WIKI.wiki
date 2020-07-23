@@ -49,3 +49,7 @@ Player dimensions are 45cm width and ~180cm height.
 * (UNTESTED: Use Stich Seams)
 
 ![](https://cdn.discordapp.com/attachments/727625891076898826/729839671953326220/unknown.png)
+
+# Level Design Specifications - PhyInteractable Setup
+Sometimes VRTK devs are just incredibly nice <3
+[View Link to Details](https://github.com/ExtendRealityLtd/Tilia.Interactions.Interactables.Unity/issues/38)
