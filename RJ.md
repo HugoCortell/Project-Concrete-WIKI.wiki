@@ -93,3 +93,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * First true "static interactable"! A gate with a sliding level, exciting!
 * Experimented with adding virtual weight to objects, thanks VRTK team!
 * Implemented SpriteSheet animations.
+### Day 019 [23/07/2020]  
+* Worked more on the GDD, deadline is tomorrow.
