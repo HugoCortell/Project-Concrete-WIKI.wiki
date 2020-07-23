@@ -2,6 +2,8 @@
 [Explain CSGs and why they allow for such mathematical perfection]
 Player dimensions are 45cm width and ~180cm height.
 
+Min height of 3m for all rooms! No head bumping!
+
 ## Hallways
 | Item | Dimensions (Width)|
 | ------ | ------ |
