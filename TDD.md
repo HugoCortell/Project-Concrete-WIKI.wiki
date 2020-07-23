@@ -236,9 +236,9 @@ Physics Interactables are game objects which contain physics and will execute co
 The simplest example of this is a grabbable cube, it's just an object that can either be pushed around, thrown or grabbed by the player.  
 
 The majority of physics interactables utilize "Point Accuracy" which allows the player to grab said object at the nearest intersection point of the colliders. This enables a higher fidelity of interactions at the cost of minimal performance lost.  
-Very small objects (such as sliders) will use the transform directly instead of point accuracy because there is no visible difference due size.  
+Very small objects (such as sliders) will use the transform directly instead of point accuracy because there is no visible difference due to size.  
 
-Physics Interactables that are meant to represent larger, heavier objects will have "emulated weight", it is unrealistic for large objects to become weightless when picked up (as small objects do, they become kinematic) but it is also highly unrealistic to expect a small team with little programming know-how to be able to produce the code required to simulate weight in VR that games such as BoneWorks have (which took several years and an entire programming team to make) in just a few months.  
+Physics Interactables that are meant to represent larger, heavier objects will have "emulated weight", it is unrealistic for large objects to become weightless when picked up (as small objects do, they become kinematic) but it is also highly unrealistic to expect a small team with little programming know-how to be able to produce in just a few months the code required to simulate weight in VR to a similar spec to games such as BoneWorks (which took several years and an entire programming team to make).  
 Instead, the game emulates the illusion of weight by modifying the drag velocity of larger objects, this makes actions such as lifting and dragging objects require more momentum than smaller objects.  
 
 The only flaw to adjusting the drag velocity of larger objects is the fact that an object's position and the player's controller position will very often be off-sync, this is an issue caused by the fact that even though momentum can be tracked and translated into the game, the output velocity cant be translated back out into real-life (not without exoskeletons at least).  
