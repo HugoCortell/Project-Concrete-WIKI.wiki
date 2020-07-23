@@ -77,6 +77,13 @@ Players will be able to use their voice in order to activate abilities and even 
 Throughout normal gameplay, the player will be able to activate his unlocked abilities by speaking out their name.  
 At specific points the player will be presented with a dialogue tree which he can interact with and select an option by speaking out the singular keyword that each dialogue option has, the keyword will be presented in glowing yellow whilst the rest of the text will be a different colour. 
 
+### Physics Interactables
+The game features a physics interactables system, certain objects (all of which have physics to some degree, even if kinematic/restricted) will be able to be picked up and manipulated by the player.  
+Physics interactions are a very big part of VR experiences, but it is also a really complicated thing to implement and tune, as such this game aspires to emulate the quality of better titles with the polish that is expected of a one-man army with no programming background.
+
+Given the high-technical nature of Physics Interactables, please [click here](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#physics-interactables) to view this section on the TDD.  
+The TDD section includes things such as how weight is emulated, procedures and utilization for "static interactables".
+
 # Game Design Document - Features - Ability Specifications 
 _**NOTE:** Not every ability has metrics that can be tweaked._
 ## Highlight
