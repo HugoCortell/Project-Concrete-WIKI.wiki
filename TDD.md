@@ -231,6 +231,28 @@ Freeze is really straightforward and simple, requiring less than 20 lines of (ne
 Using events, the game will store in a list every game object that is currently being picked up by the player.  
 If the player uses the voice recognition to activate the ability, it will run a `foreach` item in the list and disable/enable its rigid body gravity.  
 
+## Physics Interactables
+Physics Interactables are game objects which contain physics and will execute code when grabbed or otherwise interacted with.  
+The simplest example of this is a grabbable cube, it's just an object that can either be pushed around, thrown or grabbed by the player.  
+
+The majority of physics interactables utilize "Point Accuracy" which allows the player to grab said object at the nearest intersection point of the colliders. This enables a higher fidelity of interactions at the cost of minimal performance lost.  
+Very small objects (such as sliders) will use the transform directly instead of point accuracy because there is no visible difference due size.  
+
+Physics Interactables that are meant to represent larger, heavier objects will have "emulated weight", it is unrealistic for large objects to become weightless when picked up (as small objects do, they become kinematic) but it is also highly unrealistic to expect a small team with little programming know-how to be able to produce the code required to simulate weight in VR that games such as BoneWorks have (which took several years and an entire programming team to make) in just a few months.  
+Instead, the game emulates the illusion of weight by modifying the drag velocity of larger objects, this makes actions such as lifting and dragging objects require more momentum than smaller objects.  
+
+The only flaw to adjusting the drag velocity of larger objects is the fact that an object's position and the player's controller position will very often be off-sync, this is an issue caused by the fact that even though momentum can be tracked and translated into the game, the output velocity cant be translated back out into real-life (not without exoskeletons at least).  
+This can be solved in a number of ways, the most common is to very slowly lerp the position of the object into the player's hand whilst still retaining and abiding by rigidbody mass. The issue to this approach is that it partially nullifies the entire point of adding weight and can be easily exploited in environments with verticality.  
+As such, Project Concrete opts to instead have the game automatically force the player to ungrab an object after a specific amount of distance is set between the object's grab point and the player's controller position.
+
+All physics interactables include a script inside of their collider called "Object Data", it stores any references necessary alongside other misc data that might be needed on runtime. This is also needed to ensure there are no hierarchy errors when trying to find the parent.  
+For example, every object has an Object ID, the default is "NA" but certain key objects might have different, unique IDs to allow for more in-depth interactions between triggers and colliders.  
+An example of this is the slider mentioned before, it has a unique ID that matches the ID of the trigger it is supposed to activate, when these two entities collide, the trigger will check for a match and if it finds one, will then proceed to execute code (ex: open a door).
+
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/735925684274462821/ezgif.com-optimize.gif" width="720"> 
+
+Interactables that are not meant to represent physics objects (such as a ball or crate) but instead meant to be items such as buttons or sliders are generally referred to as "Static Interactables" even though they all feature physics.
+
 # Technical Design Document - Testing Plan & Risks  
 ## Testing Plan
 Besides in-house testing done by myself and my dad, public builds will be handed out to volunteers across several platforms in order to ensure a vast supply of feedback.  
