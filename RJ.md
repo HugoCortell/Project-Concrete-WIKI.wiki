@@ -90,3 +90,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Run first-ever performance test, performance is staggeringly close to in-engine results, but it is far more stable.
 ### Day 018 [22/07/2020]  
 * Worked more on the GDD
+* First true "static interactable"! A gate with a sliding level, exciting!
+* Experimented with adding virtual weight to objects, thanks VRTK team!
