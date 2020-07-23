@@ -79,7 +79,7 @@ At specific points the player will be presented with a dialogue tree which he ca
 
 ### Physics Interactables
 The game features a physics interactables system, certain objects (all of which have physics to some degree, even if kinematic/restricted) will be able to be picked up and manipulated by the player.  
-Physics interactions are a very big part of VR experiences, but it is also a really complicated thing to implement and tune, as such this game aspires to emulate the quality of better titles with the polish that is expected of a one-man army with no programming background.
+Physics interactions are a very big part of VR experiences, but it is also a really complicated thing to implement and tune, as such this game aspires to emulate the quality of better titles but with the polish that is expected of a one-man army with no programming background.
 
 Given the high-technical nature of Physics Interactables, please [click here](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#physics-interactables) to view this section on the TDD.  
 The TDD section includes things such as how weight is emulated, procedures and utilization for "static interactables".
