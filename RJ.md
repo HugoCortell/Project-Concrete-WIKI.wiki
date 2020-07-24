@@ -96,3 +96,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 019 [23/07/2020]  
 * Worked more on the GDD, deadline is tomorrow.
 * Continued work with emulated weight, distance-based ungrabbing. Not much progress so far.
+### Day 029 [24/07/2020]  
+* Implemented polymorphism, the modular trigger interaction system is now fully integrated. Thanks Willy!
+* Continued work on emulated weight, might have a breaktrough on my hands.
