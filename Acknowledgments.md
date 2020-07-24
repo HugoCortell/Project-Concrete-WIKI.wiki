@@ -1,5 +1,5 @@
 # Acknowledgments 📑
-This is both a "credits" and a "legal" file acknowledging the involvement of first and third parties.
+This acts both as a "credits" and a "legal" file acknowledging the involvement of first and third parties.
 
 ## First-Party Individuals & Organizations
 ### Vancouver Film School
