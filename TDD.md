@@ -261,4 +261,6 @@ There is no set schedule for tests, it will be whenever a major feature has been
 All feedback will be received directly through Discord instead of a form, this allows me to dissect and better understand the complaints and suggestions of testers through talking to them.  
 
 ## Risks  
-Its a solo game, the entire project is a risk lol (this is a placeholder)
+| IF| BY| THEN|
+| ------ | ------ | ------ |
+| AAA| BBB| CCC|
