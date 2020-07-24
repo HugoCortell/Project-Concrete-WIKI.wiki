@@ -95,3 +95,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Implemented SpriteSheet animations.
 ### Day 019 [23/07/2020]  
 * Worked more on the GDD, deadline is tomorrow.
+* Continued work with emulated weight, distance-based ungrabbing. Not much progress so far.
