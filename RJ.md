@@ -98,4 +98,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Continued work with emulated weight, distance-based ungrabbing. Not much progress so far.
 ### Day 020 [24/07/2020]  
 * Implemented polymorphism, the modular trigger interaction system is now fully integrated. Thanks Willy!
-* Continued work on emulated weight, might have a breaktrough on my hands.
+* Continued work on emulated weight, more bugs are slowing down the process. But ill get there... eventually.
