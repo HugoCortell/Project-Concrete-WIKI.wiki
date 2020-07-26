@@ -25,6 +25,7 @@ From least to most important:
 | SideSlide| Players can double their speed by moving in a direction where two axises intersect.| 🟠| ✔|
 | SingleOcclusion| Occlusion will sometimes only render on one eye.| 🟢| ✔|
 | WeightProblems| High-Mass Objects behave like low-mass objects.| 🟡| 🛠|
+| CalculationJitter| Not a bug. The screen jitters when teleporting back into bounds.| 🟡| 🔜|
 | NAME| DESCRIPTION| ------ | 🔜|
 | NAME| DESCRIPTION| ------ | 🔜|
 | NAME| DESCRIPTION| ------ | 🔜|
