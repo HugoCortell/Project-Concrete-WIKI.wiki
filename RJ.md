@@ -103,3 +103,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Tested video compatibility. Sucess.
 * Expanded on generic door code.
 * Added buttons, like, springy buttons. The fun kind.
+* Continued work on debugging the weight system, I think I narrowed down the suspects.
