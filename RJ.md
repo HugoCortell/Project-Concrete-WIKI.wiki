@@ -99,3 +99,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 020 [24/07/2020]  
 * Implemented polymorphism, the modular trigger interaction system is now fully integrated. Thanks Willy!
 * Continued work on emulated weight, more bugs are slowing down the process. But ill get there... eventually.
+### Day 021 [25/07/2020]  
+* Tested video compatibility. Sucess.
+* Expanded on generic door code.
+* Added buttons, like, springy buttons. The fun kind.
