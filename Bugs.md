@@ -26,7 +26,7 @@ From least to most important:
 | SingleOcclusion| Occlusion will sometimes only render on one eye.| 🟢| ✔|
 | WeightProblems| High-Mass Objects behave like low-mass objects.| 🟡| 🛠|
 | CalculationJitter| Not a bug. The screen jitters when teleporting back into bounds.| 🟡| 🔜|
-| FeatherFall| If the players slides and falls off a set of stairs, his fall speed is reduced greatly.| 🟢| 🔜|
+| FeatherFall| If the players slides and falls off a set of stairs, fall speed is reduced greatly.| 🟢| 🔜|
 | NAME| DESCRIPTION| ------ | 🔜|
 | NAME| DESCRIPTION| ------ | 🔜|
 | NAME| DESCRIPTION| ------ | 🔜|
