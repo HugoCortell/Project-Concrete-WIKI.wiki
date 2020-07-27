@@ -1,6 +1,8 @@
 # The big list of bugs™️
 Unlike small-time bugs that stay within the confines of a sticky note on my monitor, these bugs are either important or persistent enough to deserve a permanent position in this list. Not all of them are caused by my programming, some of it may be part of a plugin I use, in which case it takes much longer than usual to fix because I'm touching code I'm not used to.
 
+There are also bugs caused by VRTK, these are bugs I cannot fix because updating the toolkit would undo my fixes, instead, I rely on submitting bug reports and waiting for an official patch. This strategy has proven so far to be slow but effective.
+
 Refer to the Report Journal for progress updates on bugs.  
 Solved bugs will be kept here for archival purposes, but bugs that were later proven to not be bugs will be removed.  
 ## Legend
