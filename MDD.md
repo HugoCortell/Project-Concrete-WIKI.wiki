@@ -22,8 +22,8 @@ This is a first-person VR game where the player, a mere conscript turned bionic 
 ![](https://cdn.discordapp.com/attachments/727625891076898826/730124421699862549/delete.png)
 In the image above you can see a very simple puzzle, the room has an exit that is blocked by a deadly laser, the player must use his hands to grab and push both cubes in order to block the laser and be granted safe passage.
 
-## Relevant Characters
-### Character Name
+# Media Design Document - Relevant Characters
+## Character Name
 “He”, “Him”, The character is never referred to by name for plot reasons, he's just some conscript, nobody cares about his name.  
 His motivation is trying to ditch military draft so he does not die.  
 ### Mood Board
@@ -43,7 +43,7 @@ The height of the player will vary depending on the user's actual height, for th
 
 The only rig necessary is for the hands, it has more bones than usual because of the importance of the hands.
 
-### Character Name
+## Character Name
 "The AI" is the artificial intelligence in charge of managing part the Biomedical Research Institute, it is a very friendly, professional and accomodating host (its a machine after all) as long as you do not act against its will or that of its masters, its motivation is to its job, its raison d'être.
 ### Mood Board
 <img src="https://i1.theportalwiki.net/img/thumb/7/79/GLaDOS_P2.png/400px-GLaDOS_P2.png" width="256">
@@ -55,7 +55,7 @@ In the case of "The AI", its been programmed by an evil fascist authoritarian st
 ### Character 3/4
 "The AI" is never shown, you only hear it through an intercom system that runs throughout the entire facility. 
 Its voice will be based on a combination of "The Announcer" from the portal series and "HAL-9000".
-### Character Name
+## Character Name
 ASCU, the Auxiliary Sentient Combat Unit, 
 it is an artificial intelligence embedded within one of the neural interconnection chips inside the main character's parietal lobe.
 
@@ -70,7 +70,7 @@ I intend to have the audio sound like SHODAN or Glados if I cant figure out how.
 Literally just a microchip somewhere in between some gooey brain stuffs™.  
 I could upload an image either way just for giggles but I'm unsure if I would like to look at opened-up skulls.
 
-## Environments
+# Media Design Document - Environments
 ### Decription
 All environments will be based off brutalism, a style often attributed to both authoritarian regimes and progressive ideals such as egalitarianism.  
 Brutalism is not just chosen because of its depressive yet breathtaking architecture, it is also chosen because of how cheap and easy it is to produce levels in the style.
@@ -90,6 +90,7 @@ First thing to note is that all props will be part of the level geometry, meanin
 This hero prop is a statue of a generic authoritarian strong man, to reflect a sense of strength, the statue is massive in comparison with the player (using GOD for scale), this sense of scale will feel even greater when starting from the bottom up with a VR headset.  
 Like most statues, it will be primarily made out of either concrete, metal, bricks or a combination of all; this palette of brown and shades of grey also help convey a sense of darkness. The lack of vivid colours reinforces the fact that this is not a nice place to exist in.  
 
+# Media Design Document - Other
 ## Fonts
 ### **Primary Font:** M+ OUTLINE FONTS, Cōji Morishita
 Simple, elegant and flexible.  
