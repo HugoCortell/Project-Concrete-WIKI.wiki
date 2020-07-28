@@ -56,24 +56,19 @@ In the case of "The AI", its been programmed by an evil fascist authoritarian st
 "The AI" is never shown, you only hear it through an intercom system that runs throughout the entire facility. 
 Its voice will be based on a combination of "The Announcer" from the portal series and "HAL-9000".
 ### Character Name
-**EDIT!!! This character is now no longer canon or wahtever, im replacing him with another, more reasonable, and even cheaper to produce character.**
+ASCU, the Auxiliary Sentient Combat Unit, 
+it is an artificial intelligence embedded within one of the neural interconnection chips inside the main character's parietal lobe.
 
-Yet another nameless character, referred to as "GOD" in the game files, is exactly what it sounds like, he will appear before you when you first "win" the game, telling you about your death and encouraging you to reboot the last level and find a secret path that will lead you to the second half of the game were you try to escape.  
-He has no apparent reason to do so, he just feels pitty.  
+It had been silently watching the player's actions throughout the game (only occasionally making noise or two out of nowhere), eventually, when the player is sentenced to death by the AI of the facility, ASCU reaches out to the player and tells the player it can help him escape.
+
 ### Mood Board
-<img src="https://techcrunch.com/wp-content/uploads/2010/03/breen.jpg" width="420">
-<img src="https://cdn.discordapp.com/attachments/727625891076898826/729155630522171442/delete.png" width="420">  
+<img src="https://cdn.ticbeat.com/src/uploads/2016/08/shodan-alternativa-peligrosa-google.jpg" width="420">
 
-I had another imagine on mind but was unable to find it.  
-God is meant to be portrayed as some sort of agent, like he belongs to a much bigger organization somehow pulling the strings of fate.  
+I intend to have the audio sound like SHODAN or Glados if I cant figure out how.
 
 ### Character 3/4
-<img src="https://cdn.discordapp.com/attachments/727625891076898826/730108918734520421/delete.png" width="420">  
-
-God is about 190cm tall, wears an old-style khaki suit that time has turned brown, and has a well-trimmed and maintained white beard.   
-Brown and white are the predominant colours, but he is always shown in a pitch-dark, hard to see-in environment.  
-
-There will be no rigging for this character, thanks to the darkness in the room and the fact that the player will be locked in position, I will probably be able to get away with making him a bunch of animated sprites that slightly vibrate to emulate motion.  
+Literally just a microchip somewhere in between some gooey brain stuffs™.  
+I could upload an image either way just for giggles but I'm unsure if I would like to look at opened-up skulls.
 
 ## Environments
 ### Decription
