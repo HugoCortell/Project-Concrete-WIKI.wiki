@@ -107,6 +107,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 022 [26/07/2020]  
 * Fixing on the physics system on the way. Unknown ETA.
 ### Day 023 [27/07/2020]  
-* Improved trigger interaction system more
+* Improved trigger interaction system more.
 * Added shader-compatible key items, shaders can be systematically animated by the trigger interaction system.
 * Created generic "laser dissolve" shader. Standard for destructible key items.
+* Edited MDD to replace god with a machine. Gosh I have been waiting so long to write this.
