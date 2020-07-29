@@ -42,3 +42,26 @@ ASDA
 
 ### ASAADAS
 ASDA
+
+## External Resources
+### M+ FONTS
+Copyright (C) 2002-2019 M+ FONTS PROJECT  
+http://mplus-fonts.osdn.jp  
+
+### ASAADAS
+ASDA
+
+### ASAADAS
+ASDA
+
+### ASAADAS
+ASDA
+
+### ASAADAS
+ASDA
+
+### ASAADAS
+ASDA
+
+### ASAADAS
+ASDA
