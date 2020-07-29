@@ -111,3 +111,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Added shader-compatible key items, shaders can be systematically animated by the trigger interaction system.
 * Created generic "laser dissolve" shader. Standard for destructible key items.
 * Edited MDD to replace god with a machine. Gosh I have been waiting so long to write this.
+### Day 024 [28/07/2020]  
+* [Managed to give an AI a stroke](https://twitter.com/CortellHugo/status/1288237246131380225).
+* Worked on assignments.
+* Added another bug to the bug list, what a productive day.
