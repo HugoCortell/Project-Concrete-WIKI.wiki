@@ -102,13 +102,9 @@ Look at the site that hosts the font, its the very definition of art: http://mpl
 
 _Licence: SIL Open Font License 1.1 (OFL)_
 
-### **Secondary Font:** HK Grotesk, Alfredo Marco Pradil.  
-Simple, strong and striking.  
-This font will server for a perfect highlight/titular font for my primary font.  
-
-<img src="https://cdn.discordapp.com/attachments/727625891076898826/731688658872303686/unknown.png" width="420">  
-
-_Licence: SIL Open Font License (OFL)_
+### **Secondary Font:** None.  
+Originally it was going to be HK Grotesk, Alfredo Marco Pradil.   
+But I soon found the M+ series to just be "too perfect", its got so many versions and variations that I have no need for anything else.  
 
 ## Logos
 ### Project Logo
