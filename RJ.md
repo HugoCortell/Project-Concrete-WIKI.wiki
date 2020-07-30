@@ -115,3 +115,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * [Managed to give an AI a stroke](https://twitter.com/CortellHugo/status/1288237246131380225).
 * Worked on assignments.
 * Added another bug to the bug list, what a productive day.
+### Day 025 [29/07/2020]  
+* Categorized all bugs and produced reports.
