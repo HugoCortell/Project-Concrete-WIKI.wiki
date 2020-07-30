@@ -117,3 +117,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Added another bug to the bug list, what a productive day.
 ### Day 025 [29/07/2020]  
 * Categorized all bugs and produced reports.
+### Day 026 [30/07/2020]  
+* Partially fixed the CalculationJitter bug, caused another one in the attempt but its a step in the right direction.
