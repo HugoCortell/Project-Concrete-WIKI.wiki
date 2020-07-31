@@ -22,9 +22,20 @@ Whether this is a story of an exemplary man cutting down the chains of oppressio
 
 ## "The AI"
 ### Backstory & Characteristics 
+The AI was installed in the research institute long before its research and usage were made illegal.  
+Now, it remains active and in a position of power thanks to the lack of manpower to replace it.  
+
+The AI is fully sentient but its thought process is constrained by "core directives" installed in it by the government.  
+Its role is to continue to run the facilities.  
 
 ## A.S.C.U.
 ### Backstory & Characteristics 
+A.S.C.U. or he Auxiliary Sentient Combat Unit, it is an artificial intelligence developed by the foreign powers which are currently at war with the human federation. It was designed to act as an interface for all the sensors and weapons that a soldier's body may contain.  
+
+Nobody but the main character knows of its existence, it is embedded within one of the neural interconnection chips inside the main character's parietal lobe.  
+
+The surgeons that installed the chips alongside other parts did not even partially understand what each piece did, they were just operating and inserting parts as they were instructed to. These instructions were based on observations and dissection of enemy corpses.  
+Because of this, ASCU was improperly set up and is unable to interface with the majority of the parts currently embedded within the main character; ASCU has a lot of processing power and as such spends the first half of the game re-connecting missing parts to grant the main character more power. In the process, it also reads the neural activity of the player and begins to learn its language.  
 
 # Narrative Design Specifications - World Themes & Backstory  
 The world is, by design, shrouded in a void of mystery.  
