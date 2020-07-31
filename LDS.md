@@ -55,3 +55,6 @@ Min height of 3m for all rooms! No head bumping!
 # Level Design Specifications - PhyInteractable Setup
 Sometimes VRTK devs are just incredibly nice <3  
 [View Link to Details](https://github.com/ExtendRealityLtd/Tilia.Interactions.Interactables.Unity/issues/38)
+
+# Level Design Specifications - Player Setup
+lol what
