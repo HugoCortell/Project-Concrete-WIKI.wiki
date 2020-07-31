@@ -13,7 +13,7 @@ _**Note:** This GDD does not include things such as level design or art directio
 * [Features](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#pillars-of-identity--personality)
 * * [Core Features](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#core-features)
 * * * [Ability Specifications](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#top-5-features)
-* [Narrative & Characters](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#top-5-features)
+* [MOVED: Narrative](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/NDS)
 
 ### Player-Specific
 * [Controll Scheme](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#movement-controlls)
@@ -104,39 +104,3 @@ Allows you to disable/enable the gravity of any object you touch.
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/733393809857052713/Untitled_Diagram.jpg" width="420">
 
 When the player grabs an object, he is able to activate this ability which will, in turn, invert the gravity state of said object.   
-
-# Game Design Document - Narrative & Characters
-## Main Character Backstory & Characteristics  
-The main character has been explicitly left disabled by the realities of war.  
-Because this is a sci-fi story, a disabled character is not someone who is to be pitied, but instead empowered by the fortunes of technology.  
-This is the in-game explanation for why the player has soo many far-fetched special abilities.  
-
-Although the player is fortunate enough to not be in a permanently crippled state, he was given this technology (against his will) because he is a conscript belonging to an authoritarian regime. He is now a tool for warfare and will be re-conscripted and sent back to the front as soon as he is deemed ready for combat. Thankfully, all soldiers that return from the front have their memories wiped so they don't speak of the state of the war or the things they may have seen or done in the process.  
-The player will need to go through training all over again before he is shipped out to the front, this is the only opportunity he will get to escape and flee from conscription...
-
-Though this backstory establishes that the player is stronger and more capable than your every man, he is, as much as everyone else, at the mercy of the ruling class. He will live or die at the whim of the people in charge.  
-Whether this is a story of an exemplary man cutting down the chains of oppression that hold him down, or the story of a measly man simply wishing to live another day is up for interpretation.
-
-## World Themes & Backstory  
-The world is, by design, shrouded in a void of mystery.  
-It makes itself feel bigger than it actually is in reality and makes you ask questions that it does not actually have answers to.
-
-In an alternate future, all of humanity is united under "The Human Federation".  
-Federation only in name, the reality is that the world has fallen to fascism, a one-party state rules with a ruthless iron fist and anyone who opposes them is disposed of without anyone batting an eye.
-
-In this world, a faction of unknowns stand to oppose the Federation, very little is known about them, everyone who returns from the front has their memories wiped so that they may not spread information to the civilian population about the war that they are supposedly winning.  
-They might just be a nation which opposes fascism or they might even be aliens. Nobody really knows and nobody wishes to ask.  
-
-<img src="https://cdn.discordapp.com/attachments/727625891076898826/735985006693843024/ezgif.com-gif-maker3.png" width="720"> 
-
-Regardless, it is clear that this war, which has raged on for many years, has devastated the economy of the Federation and lead to much strife.  
-In this world, only two jobs exist, you either fight at the front or work back home making weapons. There are not enough living people left to support any other jobs.  
-This applies to the research institute that the player will attend, all of its staff was sent to the front as doctors or medical assistants, even if most of them have never practised actual medicine.  
-
-The research institute is commanded by an unlikely individual, a sentient artificial intelligence.  
-Though artificial intelligence is achievable in this world, it has been banned by the authorities whom fear that they might feed dangerous ideas to those around them, as such, the artificial intelligence in the research institute was only left intact because of the lack of people to replace it.
-
-On top of that, the few AIs that are allowed to operate have all been given "prime directives" which limit the actions they might take, many of them are allowed to operate in full capacity as long as they are always doing so for the benefit of the Federation.  
-
-Overall, the world is in a deplorable state, the lack of resources has men fighting with bolt action rifles in the era of laser weaponry;
-and as mountains of corpses pile up high, the authorities only grow more desperate to do whatever may be necessary for the survival of the state...
