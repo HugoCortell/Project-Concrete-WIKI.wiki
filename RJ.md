@@ -121,3 +121,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Partially fixed the CalculationJitter bug, caused another one in the attempt but its a step in the right direction.
 ### Day 027 [31/07/2020]  
 * Moved all narrative elements to its own separate document, it was hogging up too much space.
+* General heavy work on documentation.
