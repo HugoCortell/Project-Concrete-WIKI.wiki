@@ -23,10 +23,10 @@ Whether this is a story of an exemplary man cutting down the chains of oppressio
 ## "The AI"
 ### Backstory & Characteristics 
 The AI was installed in the research institute long before its research and usage were made illegal.  
-Now, it remains active and in a position of power thanks to the lack of manpower to replace it.  
+Now, it remains active and in a position of power thanks to the lack of manpower to replace it as the manager and operator of the biomedical research institute.  
 
 The AI is fully sentient but its thought process is constrained by "core directives" installed in it by the government.  
-Its role is to continue to run the facilities.  
+Well mannered and very professional, the AI takes its job very seriously and does its best to behave in accordance with the core directives, even if done against its own will. 
 
 ## A.S.C.U.
 ### Backstory & Characteristics 
