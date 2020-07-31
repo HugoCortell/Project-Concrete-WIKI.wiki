@@ -1,5 +1,11 @@
 # Narrative Design Specifications 🖋
-index goes here  
+### Index
+
+### Notes
+Please view [the MDD](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/MDD) for reference images.  
+View [the GDD](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD) for details on "character power and abilities".  
+
+The gender of all characters but the main character (which is mute) will be decided by the actual gender of the voice actor/actress.  
 
 # Narrative Design Specifications - Characters
 ## Main character
