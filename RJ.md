@@ -122,3 +122,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 027 [31/07/2020]  
 * Moved all narrative elements to its own separate document, it was hogging up too much space.
 * General heavy work on documentation.
+* Partial fix for WeightProblems bug. It now retains its weight but it appears to multiply upon rotation.
