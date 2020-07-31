@@ -56,6 +56,11 @@ Ensure that all makes sense within the environment it is being built in. If it c
 > A victorious army first obtains conditions for victory, then seeks to do battle. A defeated army first seeks to do battle, then obtains conditions for victory.
 
 # Game Design Document - Features
+A very important thing to note is that a lot of "basics" (such as climbing) are covered by the "VRTK" section on the TDD, the reason why it's not shown on the GDD is because I cannot tweak or modify such content, doing so would cause issues with dependencies.  
+Essentially, the mechanics below are things I have designed and produced instead of casting them out of a mould.  
+
+The choice of using VRTK is one I do not regret, even with all the bugs and constraints it has caused, it still is what allowed me to create the project in the first place. Even if the tool is not perfect, I could not build without it.
+
 ## Core Features  
 ### Movement Controlls  
 The player traverses the game's levels using slide controls, this is more immersive and fairer on the level design than the standard teleport system seen in nearly all other VR titles.  
