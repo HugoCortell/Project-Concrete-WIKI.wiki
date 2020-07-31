@@ -9,7 +9,7 @@ Below you will find all the section titulars and any especially important micro-
 * * [Design Implementation](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#design-implementation)
 * * [Assets List](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#assets-list)
 * [Technical Design Document - Programming Conventions](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---programming-conventions)
-* [Technical Design Document - VRTK](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document--VRTK)
+* [Technical Design Document - VRTK](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---vrtk)
 * [Technical Design Document - Mechanics Breakdown](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---mechanics-breakdown)
 * [MOVED: - Level Breakdown](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/LDD)
 * [Technical Design Document - Testing Plan & Risks](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---testing-plan--risks)
