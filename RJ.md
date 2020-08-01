@@ -123,3 +123,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Moved all narrative elements to its own separate document, it was hogging up too much space.
 * General heavy work on documentation.
 * Partial fix for WeightProblems bug. It now retains its weight but it appears to multiply upon rotation.
+* Made the mentor pitch, like two weeks ahead. Because I had a great conversation with Glen that gave me the energy to do extra docs work!
