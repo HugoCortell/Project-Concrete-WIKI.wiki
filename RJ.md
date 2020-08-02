@@ -127,4 +127,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 028 [01/08/2020]  
 * Initial implementation of character interaction system, it's awful but it's my very best.
 ### Day 029 [02/08/2020]  
-* AAAAAAAAAAAA
+* Character interaction system now has "branching" (linear) dialogue.
