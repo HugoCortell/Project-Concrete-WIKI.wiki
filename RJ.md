@@ -124,3 +124,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * General heavy work on documentation.
 * Partial fix for WeightProblems bug. It now retains its weight but it appears to multiply upon rotation.
 * Made the mentor pitch, like two weeks ahead. Because I had a great conversation with Glen that gave me the energy to do extra docs work!
+### Day 028 [01/08/2020]  
+* Initial implementation of character interaction system, it's awful but it's my very best.
+### Day 029 [02/08/2020]  
+* AAAAAAAAAAAA
