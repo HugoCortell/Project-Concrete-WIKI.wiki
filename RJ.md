@@ -128,3 +128,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Initial implementation of character interaction system, it's awful but it's my very best.
 ### Day 029 [02/08/2020]  
 * Character interaction system now has "branching" (linear) dialogue.
+### Day 030 [03/08/2020]  
+* Character interaction system now has physics interaction reactions (EG: Pick cardboard Hugo up and he will get grumpy).
+* Heavy work on assignments. Like wow thats a lot of work I dont even understand.
