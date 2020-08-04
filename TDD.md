@@ -217,6 +217,39 @@ AAAA
 
 # Technical Design Document - Mechanics Breakdown  
 ## Speech-Specific Interaction  
+Speech recognition utilizes the (Windows 10 -exclusive) Cortana speech recognition system (alongside Linq for syntax reasons).  
+
+To my understanding, Cortana is always actively listening to you (even if you disable it on the settings), Project Concrete takes advantage of that and makes it assign any recognized words on a temporal variable. (The game does not keep any logs).  
+Multiple scripts with multiple keywords which have different levels of "certainty before logging" may all exist within the same level.  
+
+Once the string has been assigned, the game will check (be it actively every frame or passively once-per-word) that string against the array of "Keywords", if they both match, it will then execute any code inside that if statement.  
+In concept, it is incredibly simple! Though in reality, it takes a lot of work to ensure a certain level of quality.  
+
+### Accents & Interpretation
+By default, Cortana is told to log any words regardless of the certainty level.  
+This may seem like a poor choice but the truth is that Cortana will always favour the highest certainty interpretation, I am just lowering the barrier in case that the highest certainty interpretation is "too low" to be logged.  
+This is fantastic for people with accents, during testing I found that people with very dense accents would only need to raise their voice a little bit more in order to have accurate interpretation. This is further helped by a smart choice of design that ensures no two keywords sound too similar.
+
+To my understanding, Cortana is also given specialized libraries to handle accents based on the OS's native language.  
+
+### Character Interactions
+Ability Invocation does not have its own section because it works exactly as described previously, but character interactions work in a slightly different manner. 
+
+I prefer to describe the character interactions as "branching" but the truth is that they are linear, the player will only ever unlock one piece of dialogue at a time and there won't be sections where there are multiple choices. This was a deliberate decision (originally being a feature but later removed) due to cost concerns.  
+The game does not heavily rely on character dialogue for feedback, story content or else. As such, it would be silly to spend the time writing and then implementing the voice actor recordings just for a small amount of value.
+
+The script in charge of "Speech Interactions" is a very complex set of logic which heavily relies on its many arrays that keep track of which interactions are valid.  
+
+As is to be expected, the set of arrays begins with a string array that contains all keywords.  
+It is then followed by an array boolean that checks if a keyword can be called (if recognized but `_CanBeCalled` is false, it will not execute).  
+Afterwards, there is `_HasBeenCalled`, it is kept separate from `_CanBeCalled` because multiple "follow-ups" may be chained, meaning that not all keywords that cannot be called have already been called.  
+Then we have the "Key Lines", this is just the Text Mesh Pro renderers, individual array indexes may be disabled and re-enabled as needed.  
+We also have `_LeadUp`, this is an `int` array which its position matches that of the keyword but its value points to the next keyword that should be unlocked after being called. All that has no followup points to zero and is then invalidated.  
+Finally, we have the "Voice Clips", this contains all audio clips that are to be played.  
+
+This may seem like a lot of arrays, that is because it is.  
+But this is all with good reason, it ensures that all is kept within the domain of a single instance of Cortana and will thus reduce performance losses at the cost of memory, the instance shuts down upon completion of all dialogue or at specific triggers.  
+I also believe that it is necessary to have this large set of arrays due to the complex nature of branching (linear) dialogue.  
 
 ## Abilities  
 Abilities are the player's superpowers, they are presented as [Word here for the field of medicine of peg legs] enhancements.
