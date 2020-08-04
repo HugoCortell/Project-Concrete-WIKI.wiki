@@ -29,9 +29,6 @@ The goal of Project Concrete is to create an awe-inspiring world to go alongside
 These pillars help answer questions and establish guidelines about how to handle thematic implementations.
 ### The many work for the few
 In this world, those few who hold power oppress the many that don't and uses them as a cheap, disposable workforce, all whilst portraying themselves as the good guys. The world is unified under oppression and violence.  
-### In the future, we still use CRTs
-The so-called "Human Federation" has been in a slow, painful economic and technological decline for decades due to the expenses of war.  
-The player may be in a facility meant to show the most cutting edge of technology, but it seems like the cut corners there too...  
 ### Every building is a castle
 Tall ceilings, open spaces, thick walls.  
 Everything about the architecture must radiate an imposing feeling of strength, almost as if they built it to become an impromptu bunker when needed.
@@ -66,6 +63,10 @@ The choice of using VRTK is one I do not regret, even with all the bugs and cons
 The player traverses the game's levels using slide controls, this is more immersive and fairer on the level design than the standard teleport system seen in nearly all other VR titles.  
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/733754859307925596/delete.png" width="720"> 
 
+The player lays his fingers on the pad in order to direct the movement. 
+Speed and direction are based on a combination of length from the centre point and pressure applied to the pad.  
+The player is also capable of interacting with the environment by picking up (trigger) or pushing (grip) objects.
+
 | Movement Type| Units Per Second|
 | ------ | ------ |
 | Walking| 1.5|
@@ -81,6 +82,8 @@ Players will be able to use their voice in order to activate abilities and even 
 
 Throughout normal gameplay, the player will be able to activate his unlocked abilities by speaking out their name.  
 At specific points the player will be presented with a dialogue tree which he can interact with and select an option by speaking out the singular keyword that each dialogue option has, the keyword will be presented in glowing yellow whilst the rest of the text will be a different colour.  
+
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/740335202634825778/unknown.png" width="420"> 
 
 View more details [at the TTD](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#speech-specific-interaction).
 
