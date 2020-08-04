@@ -73,14 +73,16 @@ The player traverses the game's levels using slide controls, this is more immers
 
 | Deadzone| Value|
 | ------ | ------ |
-| Inner-Ring| 25%|
-| Outer-Ring| 25%|
+| Inner-Ring| 25u|
+| Outer-Ring| 25u|
 
 ### Voice Recognition  
 Players will be able to use their voice in order to activate abilities and even talk to other characters, this helps alleviate the issue caused by the lack of buttons/methods of interaction presented by the HTC Vive's controller and proves a more seamless experience.  
 
 Throughout normal gameplay, the player will be able to activate his unlocked abilities by speaking out their name.  
-At specific points the player will be presented with a dialogue tree which he can interact with and select an option by speaking out the singular keyword that each dialogue option has, the keyword will be presented in glowing yellow whilst the rest of the text will be a different colour. 
+At specific points the player will be presented with a dialogue tree which he can interact with and select an option by speaking out the singular keyword that each dialogue option has, the keyword will be presented in glowing yellow whilst the rest of the text will be a different colour.  
+
+View more details [at the TTD](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#speech-specific-interaction).
 
 ### Physics Interactables
 The game features a physics interactables system, certain objects (all of which have physics to some degree, even if kinematic/restricted) will be able to be picked up and manipulated by the player.  
