@@ -12,8 +12,8 @@ Below you will find all the section titulars and any especially important micro-
 * [Technical Design Document - VRTK](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---vrtk)
 * [Technical Design Document - Mechanics Breakdown](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---mechanics-breakdown)
 * [MOVED: - Level Breakdown](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/LDD)
-* [Technical Design Document - Testing Plan & Risks](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---testing-plan--risks)
-* * [Technical Design Document - Risks](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#risks)
+* [Technical Design Document - Testing Plan](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---testing-plan)
+* * [REMOVED: Technical Design Document - Risks](http://google.com/thisisa404)
 
 # Technical Design Document - General
 This Technical Design Document includes all details necessary to understand a general overview of resource utilization and execution of design ideals listed on the Game Design Document.  
@@ -289,14 +289,8 @@ An example of this is the slider mentioned before, it has a unique ID that match
 
 Interactables that are not meant to represent physics objects (such as a ball or crate) but instead meant to be items such as buttons or sliders are generally referred to as "Static Interactables" even though they all feature physics.
 
-# Technical Design Document - Testing Plan & Risks  
-## Testing Plan
+# Technical Design Document - Testing Plan 
 Besides in-house testing done by myself and my dad, public builds will be handed out to volunteers across several platforms in order to ensure a vast supply of feedback.  
 
 There is no set schedule for tests, it will be whenever a major feature has been added or a deadline is either soon or has already past.  
 All feedback will be received directly through Discord instead of a form, this allows me to dissect and better understand the complaints and suggestions of testers through talking to them.  
-
-## Risks  
-| IF| BY| THEN|
-| ------ | ------ | ------ |
-| AAA| BBB| CCC|
