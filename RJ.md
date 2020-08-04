@@ -131,3 +131,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 030 [03/08/2020]  
 * Character interaction system now has physics interaction reactions (EG: Pick cardboard Hugo up and he will get grumpy).
 * Heavy work on assignments. Like wow thats a lot of work I dont even understand.
+### Day 031 [04/08/2020]  
+* Fixed detection issues with character interactions.
+* Updated GDD based on CDD feedback, thanks Chris.
