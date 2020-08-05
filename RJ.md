@@ -134,3 +134,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 031 [04/08/2020]  
 * Fixed detection issues with character interactions.
 * Updated GDD based on CDD feedback, thanks Chris.
+### Day 031 [05/08/2020]  
+* Wasted my time on Telby for a second time.
