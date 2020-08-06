@@ -137,3 +137,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 031 [05/08/2020]  
 * Wasted my time on Telby for a second time.
 * Decided to render my art class animation, yet another mistake, I cannot work for the rest of the day due to the awful render times.
+### Day 032 [06/08/2020] 
+* Downgraded from multi-pass to single-pass rendering to improve performance and fix data handling issues on the Vive's hardware.
+* Single-pass broke a lot of rendering stuff (oh no) but I am on the process of fixing it.
+* Replaced Amplify Ambient Occlusion with Unity's post-processing stack.
