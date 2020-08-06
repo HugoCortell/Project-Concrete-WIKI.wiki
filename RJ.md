@@ -136,3 +136,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Updated GDD based on CDD feedback, thanks Chris.
 ### Day 031 [05/08/2020]  
 * Wasted my time on Telby for a second time.
+* Decided to render my art class animation, yet another mistake, I cannot work for the rest of the day due to the awful render times.
