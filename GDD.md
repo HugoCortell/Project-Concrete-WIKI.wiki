@@ -67,6 +67,8 @@ The player lays his fingers on the pad in order to direct the movement.
 Speed and direction are based on a combination of length from the centre point and pressure applied to the pad.  
 The player is also capable of interacting with the environment by picking up (trigger) or pushing (grip) objects.
 
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/741388619880857742/ezgif.com-gif-maker1.webp" width="720"> 
+
 | Movement Type| Units Per Second|
 | ------ | ------ |
 | Walking| 1.5|
