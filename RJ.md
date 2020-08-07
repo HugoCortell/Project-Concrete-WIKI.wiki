@@ -144,3 +144,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Replaced MSAAx4 for FXAA-F, except for "extreme graphics mode" which still uses MSAAx8.
 ### Day 033 [07/08/2020] 
 * Implemented advanced, high-fidelity hands. They really add a lot of polish!
+* Split collision concaves into convexes, it is an awful process and there will eventually be a day when someone makes a lot of money by making a tool that automates that. If only I knew python...
