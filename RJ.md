@@ -141,3 +141,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Downgraded from multi-pass to single-pass rendering to improve performance and fix data handling issues on the Vive's hardware.
 * Single-pass broke a lot of rendering stuff (oh no) but I am on the process of fixing it.
 * Replaced Amplify Ambient Occlusion with Unity's post-processing stack.
+* Replaced MSAAx4 for FXAA-F, except for "extreme graphics mode" which still uses MSAAx8.
