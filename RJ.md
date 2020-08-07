@@ -142,3 +142,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Single-pass broke a lot of rendering stuff (oh no) but I am on the process of fixing it.
 * Replaced Amplify Ambient Occlusion with Unity's post-processing stack.
 * Replaced MSAAx4 for FXAA-F, except for "extreme graphics mode" which still uses MSAAx8.
+### Day 033 [07/08/2020] 
+* Implemented basic final hands, visuals only. Collision logic comes later. They really add a lot of polish lol.
