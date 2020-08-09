@@ -146,3 +146,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Implemented advanced, high-fidelity hands. They really add a lot of polish!
 * Split collision concaves into convexes, it is an awful process and there will eventually be a day when someone makes a lot of money by making a tool that automates that. If only I knew python...
 * Switched from real-time, post-process -based AO to baked AO, results both in quality and performance are fantastic.
+### Day 034 [08/08/2020] 
+* Continued work on kinematic physics, no progress was done.
