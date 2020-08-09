@@ -131,17 +131,17 @@ The game is also influenced by the design philosophy of immersive sims, one-off 
 ### Assets list 2D
 | Level|  Name| Ammount|
 | ------ | ------ | ------ |
-| cell | cell | cell |
-| cell | cell | cell |
-| cell | cell | cell |
+| N/A| Misc animated sprites| ~4|
+| N/A| Poster Artwork| ~12|
+| N/A| Generic Materials| ~40|
 | cell | cell | cell |
 | cell | cell | cell |
 
 ### Assets list 3D
 | Level|  Name| Ammount|
 | ------ | ------ | ------ |
-| cell | cell | cell |
-| cell | cell | cell |
+| N/A| Playermodels| 1|
+| Tram Ride| City| 1|
 | cell | cell | cell |
 | cell | cell | cell |
 | cell | cell | cell |
@@ -149,8 +149,8 @@ The game is also influenced by the design philosophy of immersive sims, one-off 
 ### Assets list Audio & Video
 | Level|  Name| Ammount|
 | ------ | ------ | ------ |
-| cell | cell | cell |
-| cell | cell | cell |
+| N/A | Instructional Videos| ~12|
+| N/A| Voice Lines| ~45|
 | cell | cell | cell |
 | cell | cell | cell |
 | cell | cell | cell |
@@ -167,11 +167,11 @@ The game is also influenced by the design philosophy of immersive sims, one-off 
 ### Levels
 | Section| Ammount|
 | ------ | ------ |
-| cell | cell |
-| cell | cell |
-| cell | cell |
-| cell | cell |
-| cell | cell |
+| Intro| 2|
+| Tutorials| ~4|
+| Part 1| ~5|
+| Part 2| ~4|
+
 # Technical Design Document - Programming Conventions
 ## The Priorities
 The golden rule: Readable, Fast, Simple.  
