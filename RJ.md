@@ -148,3 +148,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Switched from real-time, post-process -based AO to baked AO, results both in quality and performance are fantastic.
 ### Day 034 [08/08/2020] 
 * Continued work on kinematic physics, no progress was done.
+### Day 035 [09/08/2020] 
+* Action movies, like westerns, are great because they can make you scream. Call my code spaghetti western because yee-fucking-haw its as awful as this joke. Solution found for explosions, but at what cost? (Answer: 4ms somehow).
