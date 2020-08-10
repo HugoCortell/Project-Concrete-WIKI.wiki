@@ -13,8 +13,6 @@ Milestones with ⚠️ are critical milestones, they were added in by VFS and th
 | Milestone| Deadline| Status| Accomplishment Goal|
 | ------ | ------ | ------ | ------ |
 | cell | UNKNOWN| 📆| cell |
-| cell | UNKNOWN| 📆| cell |
-| cell | UNKNOWN| 📆| cell |
 
 ## Pre-Production
 | Milestone| Deadline| Status| Accomplishment Goal|
