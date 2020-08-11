@@ -154,4 +154,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Continued work on physics interactables.
 * Improved freeze ability to work while grabbing.
 ### Day 037 [11/08/2020] 
-* Continued work on physics.
+* Successfully implemented custom airborne physics.
