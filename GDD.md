@@ -5,7 +5,8 @@ Here, I wish to work with proven ideas. While fantasising is all well and good, 
 This document will only include things that I can either prove or have high confidence that it can be done.  
 
 ## Index
-_**Note:** This GDD does not include things such as level design or art direction, visit the respective pages for that._
+_**Note:** This GDD does not include things such as level design or art direction, visit the respective pages for that._  
+There is a tab to the right which contains a list of all pages, otherwise [visit the index](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki) for a list of all relevant pages.  
 
 ### General
 * [High Concept & Vision Statement](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#high-concept)
