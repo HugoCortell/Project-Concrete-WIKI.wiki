@@ -32,6 +32,23 @@ As for our target platform, we will target Windows 10 HTC Vive users for two rea
 * We do not have the resources to accommodate a wider range of VR headsets.  
 * Windows 10 is necessary for voice recognition to function due to system dependencies.  
 
+## Pillars of Design & Development  
+These pillars are the ones that guide the decision making of every team member when developing the game.  
+### Know Your Weaknesses  
+Nobody is perfect, in fact, most people are only good at a very small range of things.  
+Know what your weaknesses are and either work around them or find a way to close the gap.  
+> If you know the enemy and know yourself, you need not fear the result of a hundred battles. If you know yourself but not the enemy, for every victory gained you will also suffer a defeat. If you know neither the enemy nor yourself, you will succumb in every battle.
+### Keep. It. Simple.  
+When making documents, use swift, sharp words.  
+When translating the documents into gameplay, use simple, easy to comprehend and modify rules.  
+### Limit Information  
+The game's ambience thrives on the lack of information, the fear of the unknown is a very powerful tool that should be pushed to the limit whenever possible.  
+Big things can be built out of small things. What you dont say speaks more than what you do.  
+### Serve The System  
+This is a VR title, blindly translating tropes of game design of other genres and platforms into the game will lead only to ruin.  
+Ensure that all makes sense within the environment it is being built in. If it cannot be translated over, then create a whole new system to replace it.
+> A victorious army first obtains conditions for victory, then seeks to do battle. A defeated army first seeks to do battle, then obtains conditions for victory.
+
 ## Tools - Hardware
 | Item | Price Range (USD)|
 | ------ | ------ |
