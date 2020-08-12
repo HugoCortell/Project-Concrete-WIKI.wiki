@@ -10,15 +10,16 @@ There is a tab to the right which contains a list of all pages, otherwise [visit
 
 ### General
 * [High Concept & Vision Statement](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#high-concept)
-* [Pillars (Multiple)](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#pillars-of-identity--personality)
+* [Pillars of Identity](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#pillars-of-identity--personality)
 * [Features](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#pillars-of-identity--personality)
 * * [Core Features](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#core-features)
 * * * [Ability Specifications](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#top-5-features)
 * [MOVED: Narrative](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/NDS)
+* [MOVED: Level Design](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/LDD)
 
 ### Player-Specific
 * [Controll Scheme](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#movement-controlls)
-* [Character Backstory](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#main-character-backstory--characteristics)
+* [MOVED: Character Backstory](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/NDS#backstory--characteristics)
 
 ## High Concept  
 This is a first-person VR game where the player, a mere conscript which has been given bionic parts after an accident, must use his using his newfound abilities to puzzle a way out of military re-conscription and escape a medical research institute operated by a fascist AI.
