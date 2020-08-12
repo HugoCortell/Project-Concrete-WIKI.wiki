@@ -2,28 +2,29 @@
 Project Concrete, by Team Beton (Béton volonté).  
 Composed by Hugo Cortell, Hugo Cortell & Hugo Cortell.  
 
-## High Concept
+# Index
+
+# High Concept
+This is a first-person VR game where the player, a mere conscript turned bionic supersoldier after an accident, must puzzle his way out of military re-conscription and escape a high-tech research institute operated by an evil AI.
+
+## Categorization
 ### Camera
 First Person, VR.
 
 ### Genre
-**Definition:**  
 Puzzle Platformer
 
-**Inspiration Sources:**  
+## Inspiration Sources
 [Watching Paint Dry: The Game](https://www.moddb.com/mods/watching-paint-dry-the-game) - Story direction  
 [Source Engine](https://developer.valvesoftware.com/wiki/Source) - Physics Interactions and puzzle-solving design  
 [Pavlov VR](https://store.steampowered.com/app/555160/Pavlov_VR/) - VR movement scheme  
-
-### High Concept Paragraph
-This is a first-person VR game where the player, a mere conscript turned bionic supersoldier after an accident, must puzzle his way out of military re-conscription and escape a high-tech research institute operated by an evil AI.
 
 ### Gameplay Mockup
 ![](https://cdn.discordapp.com/attachments/727625891076898826/730124421699862549/delete.png)
 In the image above you can see a very simple puzzle, the room has an exit that is blocked by a deadly laser, the player must use his hands to grab and push both cubes in order to block the laser and be granted safe passage.
 
 # Media Design Document - Relevant Characters
-## Character Name
+## Character Name - The Protagonist
 “He”, “Him”, The character is never referred to by name for plot reasons, he's just some conscript, nobody cares about his name.  
 His motivation is trying to ditch military draft so he does not die.  
 ### Mood Board
@@ -41,9 +42,14 @@ The height of the player will vary depending on the user's actual height, for th
 
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/729148659798900787/unknown.png" width="256">
 
-The only rig necessary is for the hands, it has more bones than usual because of the importance of the hands.
+The only rig necessary is for the hands, it has more bones than usual because of the importance of the hands.  
 
-## Character Name
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/741388619880857742/ezgif.com-gif-maker1.webp" width="720">
+
+Most characters don't have a colour palette for obvious reasons (not having bodies), but the player has hands, these hands are a pale blue.  
+(I hope I don't need to post an image of blue for the colour palette, I believe everyone reading this understands the colour sufficiently well), the reason why I chose blue is because it is easy to spot but also means that the player-character is not of a specific skin tone.
+
+## Character Name - The Antagonist
 "The AI" is the artificial intelligence in charge of managing part the Biomedical Research Institute, it is a very friendly, professional and accomodating host (its a machine after all) as long as you do not act against its will or that of its masters, its motivation is to its job, its raison d'être.
 ### Mood Board
 <img src="https://i1.theportalwiki.net/img/thumb/7/79/GLaDOS_P2.png/400px-GLaDOS_P2.png" width="256">
@@ -55,7 +61,7 @@ In the case of "The AI", its been programmed by an evil fascist authoritarian st
 ### Character 3/4
 "The AI" is never shown, you only hear it through an intercom system that runs throughout the entire facility. 
 Its voice will be based on a combination of "The Announcer" from the portal series and "HAL-9000".
-## Character Name
+## Character Name - The Companion
 ASCU, the Auxiliary Sentient Combat Unit, 
 it is an artificial intelligence embedded within one of the neural interconnection chips inside the main character's parietal lobe.
 
@@ -87,7 +93,7 @@ A very important thing to note too is that most detail will be presented in the 
 
 First thing to note is that all props will be part of the level geometry, meaning that they will be made using a CSG instead of being a true 3D model.  
 
-This hero prop is a statue of a generic authoritarian strong man, to reflect a sense of strength, the statue is massive in comparison with the player (using GOD for scale), this sense of scale will feel even greater when starting from the bottom up with a VR headset.  
+This hero prop is a statue of a generic authoritarian strong man, to reflect a sense of strength, the statue is massive in comparison with the player (character besides the statue is a cut character, but still valid to show scale), this sense of scale will feel even greater when starting from the bottom up with a VR headset.  
 Like most statues, it will be primarily made out of either concrete, metal, bricks or a combination of all; this palette of brown and shades of grey also help convey a sense of darkness. The lack of vivid colours reinforces the fact that this is not a nice place to exist in.  
 
 # Media Design Document - Other
