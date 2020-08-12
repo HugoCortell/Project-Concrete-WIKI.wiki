@@ -3,6 +3,13 @@ Project Concrete, by Team Beton (Béton volonté).
 Composed by Hugo Cortell, Hugo Cortell & Hugo Cortell.  
 
 # Index
+* [High Concept](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/MDD#high-concept)
+* [Story Characters](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/MDD#media-design-document---relevant-characters)
+* * [Protagonist](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/MDD#character-name---the-protagonist)
+* * [Antagonist](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/MDD#character-name---the-antagonist)
+* * [Companion](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/MDD#character-name---the-companion)
+* [Enviroments](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/MDD#media-design-document---environments)
+* [Other (Fonts and Logos)](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/MDD#media-design-document---other)
 
 # High Concept
 This is a first-person VR game where the player, a mere conscript turned bionic supersoldier after an accident, must puzzle his way out of military re-conscription and escape a high-tech research institute operated by an evil AI.
