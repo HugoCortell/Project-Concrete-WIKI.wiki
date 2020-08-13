@@ -12,13 +12,18 @@ Below you will find all the section titulars and any especially important micro-
 * [Technical Design Document - VRTK](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---vrtk)
 * [Technical Design Document - Mechanics Breakdown](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---mechanics-breakdown)
 * [MOVED: - Level Breakdown](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/LDD)
+* [Technical Design Document - User Experience](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---user-experience)
 * [Technical Design Document - Testing Plan](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---testing-plan)
-* * [REMOVED: Technical Design Document - Risks](http://google.com/thisisa404)
+* [Technical Design Document - Technical Risks](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/TDD#technical-design-document---technical-risks)
 
 # Technical Design Document - General
 This Technical Design Document includes all details necessary to understand a general overview of resource utilization and execution of design ideals listed on the Game Design Document.  
 ## Light Summary Description
-Project Concrete is a first-person (HTC-Vive) VR light-platforming puzzle game.
+Project Concrete is a first-person (HTC-Vive) VR light-platforming puzzle game.  
+The game consists of utilizing special abilities in order to solve puzzles, most of them involving deadly hazards and physics objects.  
+
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/730124421699862549/delete.png" width="420">
+
 ## Similar titles
 [Watching Paint Dry: The Game](https://www.moddb.com/mods/watching-paint-dry-the-game) - Story direction  
 [Source Engine Games](https://developer.valvesoftware.com/wiki/Source) - Physics Interactions and puzzle-solving design  
@@ -151,7 +156,7 @@ The game is also influenced by the design philosophy of immersive sims, one-off 
 | N/A| Misc animated sprites| ~4|
 | N/A| Poster Artwork| ~12|
 | N/A| Generic Materials| ~40|
-| cell | cell | cell |
+| N/A| Custom Shaders| ~8|
 | cell | cell | cell |
 
 ### Assets list 3D
@@ -159,35 +164,21 @@ The game is also influenced by the design philosophy of immersive sims, one-off 
 | ------ | ------ | ------ |
 | N/A| Playermodels| 1|
 | Tram Ride| City| 1|
-| cell | cell | cell |
-| cell | cell | cell |
-| cell | cell | cell |
 
 ### Assets list Audio & Video
 | Level|  Name| Ammount|
 | ------ | ------ | ------ |
 | N/A | Instructional Videos| ~12|
 | N/A| Voice Lines| ~45|
-| cell | cell | cell |
-| cell | cell | cell |
-| cell | cell | cell |
-
-### Prefabs
-| Level|  Name| Ammount|
-| ------ | ------ | ------ |
-| cell | cell | cell |
-| cell | cell | cell |
-| cell | cell | cell |
-| cell | cell | cell |
-| cell | cell | cell |
+| N/A| Physics Sounds| ~8|
 
 ### Levels
 | Section| Ammount|
 | ------ | ------ |
 | Intro| 2|
-| Tutorials| ~4|
-| Part 1| ~5|
-| Part 2| ~4|
+| Tutorials| ~3|
+| Section One| ~5|
+| Section Two| ~4|
 
 # Technical Design Document - Programming Conventions
 ## The Priorities
@@ -304,9 +295,28 @@ An example of this is the slider mentioned before, it has a unique ID that match
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/735925684274462821/ezgif.com-optimize.gif" width="720"> 
 
 Interactables that are not meant to represent physics objects (such as a ball or crate) but instead meant to be items such as buttons or sliders are generally referred to as "Static Interactables" even though they all feature physics.
+# Technical Design Document - User Experience
+Besides a few exceptions, such as the dialogue trees, the game features no on-screen UI whatsoever.  
+This is because the need for information is already fulfilled by character dialogue and the player can always guess what is going on by looking at the environment. (Special items and special locations will always look distinct).
+
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/733792234067066981/delete.png" width="420">   
+
+Menus, besides those so-kindly provided (and forced upon us) by SteamVR, will utilize world elements to be interacted with.  
+The menu "screen", or level, is a perfect example of this, all the options require the player to push down an actual button.  
 
 # Technical Design Document - Testing Plan 
 Besides in-house testing done by myself and my dad, public builds will be handed out to volunteers across several platforms in order to ensure a vast supply of feedback.  
 
 There is no set schedule for tests, it will be whenever a major feature has been added or a deadline is either soon or has already past.  
 All feedback will be received directly through Discord instead of a form, this allows me to dissect and better understand the complaints and suggestions of testers through talking to them.  
+
+# Technical Design Document - Technical Risks
+As it stands, there is only one technical risk in the project and that is the base of the project itself, VRTK.  
+When I started this game, I had the choice between VRTK 3 and VRTK 4.  
+In the end, I chose version four because they provided support for it, unlike previous versions.  
+
+There are two big issues with VRTK 4 however, the first one is that there is no documentation, just a bunch of videos on how to set up the basics.  
+This is not so bad thanks to the live support they provide, I usually manage to understand a new system by the end of the day.  
+
+That said, the other big issue has been a pain in my back since the start of the project, it is still in development.  
+VRTK 4 breaks down, a lot, currently nearly all bugs can be attributed to VRTK in some way or another. These bugs are very hard to fix because of how incredibly complex the code itself is and how little I know its inner-workings, because of this, the overwhelming majority of bug fixing related to VRTK is delegated to the VRTK development team itself (which means that at least updates won't re-introduce the bug), but they can be slow, sometimes they can take upwards of a month and a half.
