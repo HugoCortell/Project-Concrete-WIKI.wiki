@@ -220,7 +220,18 @@ Examples of code will be either on the line itself or right below it depending o
 * Similarly, If an `if` statement leads to only one line of code, then it must all be written in one line.
 
 # Technical Design Document - VRTK
-AAAA  
+VRTK is immense and very complex, all mechanics and features utilize it to some degree, so I will only give a very light overview of its capabilities and the extent at which I utilize it.  
+
+## Character Setup
+For starters, I use the XR camera rig alongside the tracked alias.  
+This handles rendering in VR, camera movement and real-time camera and location calculations plus updating the data received by the HTC lighthouses.
+
+This is followed by the pseudo-body, it handles the physics and collisions of the player and ensures that physical movement is both translated and properly adapted to the VR environment.  
+Next on is the axis move component, this does exactly as the name implies and handles translating trackpad data to character controller inputs for the pseudo body to manage.
+
+After it are the controller mapping objects, they are game objects with scripts that track the custom inputs I create through the unity event system.
+
+Finally, there is the climbing component, it handles climbing.
 
 # Technical Design Document - Mechanics Breakdown  
 ## Speech-Specific Interaction  
