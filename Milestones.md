@@ -18,9 +18,9 @@ Milestones with ⚠️ are critical milestones, they were added in by VFS and th
 | Milestone| Deadline| Status| Accomplishment Goal|
 | ------ | ------ | ------ | ------ |
 | Movement Prototype| 21/07/2020| ✔| Creation of basic movement.|
-| Interaction Prototype| 15/08/2020| 🛠| Creation of basic physical interactions.|
+| Interaction Prototype| 15/08/2020| ✔| Creation of basic physical interactions.|
 | Voice Command Implementation| 21/07/2020| ✔| Implementation of voice recognition libraries.|
-| Creation of DEMO scene| 18/08/2020| 🔜| Level to showcase prototype contents.|
+| Creation of DEMO scene| 18/08/2020| 🛠| Level to showcase prototype contents.|
 | cell | UNKNOWN| 📆| cell |
 | cell | UNKNOWN| 📆| cell |
 | cell | UNKNOWN| 📆| cell |
