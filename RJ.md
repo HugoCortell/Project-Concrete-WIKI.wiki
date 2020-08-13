@@ -157,3 +157,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Successfully implemented custom airborne physics. Broke all collisions in the process lol.
 ### Day 038 [12/08/2020] 
 * Fixed collisions, a single reference was missing lol.
+### Day 038 [13/08/2020] 
+* Worked on assignments.
