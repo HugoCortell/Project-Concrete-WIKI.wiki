@@ -1,8 +1,5 @@
 # Game Design Document 📝 
-When I made the CDD, I made it knowing it was a concept document, something I could theorise and make radical, far-fetched assumptions with.  
-Here, I wish to work with proven ideas. While fantasising is all well and good, it means that what's written will either need to be scrapped or entirely re-written as soon as I am faced with the realities of testing. This is a massive, unnecessary time sink.
-
-This document will only include things that I can either prove or have high confidence that it can be done.  
+As per request, this document now includes ideas that might be easily cut during development due to time constraints.
 
 ## Index
 _**Note:** This GDD does not include things such as level design or art direction, visit the respective pages for that._  
