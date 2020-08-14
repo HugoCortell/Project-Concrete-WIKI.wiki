@@ -16,6 +16,9 @@ There is a tab to the right which contains a list of all pages, otherwise [visit
 * * * [Ability Specifications](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#top-5-features)
 * [MOVED: Narrative](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/NDS)
 * [MOVED: Level Design](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/LDD)
+* [Traps & Hazards](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#game-design-document---features---traps--hazards)
+* * [Lasers](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#lasers)
+* * [Turrets](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#turrets)
 
 ### Player-Specific
 * [Controll Scheme](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/GDD#movement-controlls)
@@ -125,7 +128,7 @@ Though the name implies otherwise, they will actually re-enable the gravity of a
 
 <img src="https://cdn.discordapp.com/attachments/716792975228665868/743634319309930557/unknown.png" width="420">
 
-### Anti-Materiel laser
+### Anti-Materiel Laser
 Anti-materiel lasers are the opposite of the killer laser, they are harmful only to physics objects, any object that comes in contact with it will be slowly destroyed.
 
 <img src="https://cdn.discordapp.com/attachments/716792975228665868/743634474654498856/unknown.png" width="420">
