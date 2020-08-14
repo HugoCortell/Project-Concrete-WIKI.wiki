@@ -1,5 +1,5 @@
 # Game Design Document 📝 
-As per request, this document now includes ideas that might be easily cut during development due to time constraints.
+As per request, this document now includes ideas that might be cut during development.
 
 ## Index
 _**Note:** This GDD does not include things such as level design or art direction, visit the respective pages for that._  
