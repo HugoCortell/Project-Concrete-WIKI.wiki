@@ -104,3 +104,41 @@ The second is to allow the player to move heavy objects with greater ease, heavy
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/733393809857052713/Untitled_Diagram.jpg" width="420">
 
 When the player grabs an object, he is able to activate this ability which will, in turn, enable or disable the gravity state of said object depending on its previous state.   
+
+# Game Design Document - Features - Traps & Hazards
+Danger is one way to create excitement and make achieving goals feel all the more well-earned.  
+
+## Lasers
+### Killer Lasers
+Killer lasers are the simplest form of laser hazard, it only reacts to contact with living entities (aka the player) and will both cause damage and push back the player. Pushback may differ depending on the specific instance, players should be careful when interacting with them.
+
+<img src="https://cdn.discordapp.com/attachments/716792975228665868/743630207994298418/unknown.png" width="420">
+
+<img src="https://cdn.discordapp.com/attachments/716792975228665868/743632784425222164/ezgif.com-gif-maker1.webp" width="420">
+
+Thankfully the player can easily thwart this deadly trap by using a physics object to block its path.  
+Advanced players can also exploit the "pushback" properties of a killer laser to propel themselves to a goal.
+
+### Anti-Gravitational Lasers
+Anti-gravitational lasers are non-lethal lasers which are designed to counteract the effects of the "freeze" ability.  
+Though the name implies otherwise, they will actually re-enable the gravity of any object they touch.
+
+<img src="https://cdn.discordapp.com/attachments/716792975228665868/743634319309930557/unknown.png" width="420">
+
+### Anti-Materiel laser
+Anti-materiel lasers are the opposite of the killer laser, they are harmful only to physics objects, any object that comes in contact with it will be slowly destroyed.
+
+<img src="https://cdn.discordapp.com/attachments/716792975228665868/743634474654498856/unknown.png" width="420">
+
+Thankfully for the player, important objects necessary to accomplish a level will generally re-spawn at their original location after destruction.
+
+## Turrets
+### Static Turrets
+Static turrets are very similar to killer lasers, they are immobile guns which will automatically shoot anything that comes in its line of sight.  
+Turrets also have pushback properties but their high-damage outputs discourage players from exploiting them.
+
+Thankfully for the player, they are static and the laser they use to detect contact is minuscule, they can be easily avoided.
+
+### Motion-Detection Turrets
+Motion-Detection Turrets (MD Turrets) are much more dangerous, they have a wide field of view and will shoot any organic entities that move too quickly past its view cone.  
+They can easily be outplayed by moving slower but that may become difficult if there are other obstacles that attempt to force the player into hasty movement.
