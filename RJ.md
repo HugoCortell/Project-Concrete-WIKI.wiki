@@ -159,3 +159,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Fixed collisions, a single reference was missing lol.
 ### Day 038 [13/08/2020] 
 * Worked on assignments.
+### Day 039 [14/08/2020] 
+* Worked on assignments.
+* Made slideshow inside the game to save presentation time. Now I pray zoom does not break the voice recognition.
