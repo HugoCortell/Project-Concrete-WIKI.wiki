@@ -48,7 +48,7 @@ He is not a hero that saves people, his only goal is to live.
 
 # Game Design Document - Features
 ## Core Features  
-### Movement Controlls  
+### Movement Controls  
 The player traverses the game's levels using slide controls, this is more immersive and fairer on the level design than the standard teleport system seen in nearly all other VR titles.  
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/733754859307925596/delete.png" width="720">
 
