@@ -27,6 +27,12 @@ This is a first-person VR game where the player, a mere conscript which has been
 ## Vision Statement  
 The goal of Project Concrete is to create an awe-inspiring world to go alongside the well-thought-out control scheme that will lead to an environment where immersion is maximized and used to great effect in order enhance the puzzle-solving gameplay of the game.
 
+## Short Gameplay Loop Explanation
+The game is quite simple, the objective is to reach the end of each level which is composed of a puzzle and may also contain a small section of narrative exposition.  
+The loop itself consists of the player encountering the puzzle, utilizing his new-found abilities to solve it and then (optionally) engaging with the narrative exposition.
+
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/744367453114597426/0003.jpg" width="720">
+
 ## Pillars of Identity & Personality  
 These pillars help answer questions and establish guidelines about how to handle thematic implementations.
 ### The many work for the few
