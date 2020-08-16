@@ -30,6 +30,7 @@ From least to most important:
 | CalculationJitter| Not a bug. The screen jitters when teleporting back into bounds.| 🟡| ✔|
 | FeatherFall| If the players slides and falls off a set of stairs, fall speed is reduced greatly.| 🟢| ✔|
 | ClimbCol| All collisions stop working while climbing.| 🟡| 🔜|
+| HeavyLeak| "Heavy" objects appear to randomly spike performance up to 40ms when touched| 🟠| 🔜|
 | NAME| DESCRIPTION| ------ | 🔜|
 | NAME| DESCRIPTION| ------ | 🔜|
 | NAME| DESCRIPTION| ------ | 🔜|
