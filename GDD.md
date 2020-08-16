@@ -33,6 +33,8 @@ The loop itself consists of the player encountering the puzzle, utilizing his ne
 
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/744367453114597426/0003.jpg" width="720">
 
+<sub>Image taken from mentor pitch, not fully representative of the core loop.</sub>
+
 ## Pillars of Identity & Personality  
 These pillars help answer questions and establish guidelines about how to handle thematic implementations.
 ### The many work for the few
