@@ -162,3 +162,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 039 [14/08/2020] 
 * Worked on assignments.
 * Made slideshow inside the game to save presentation time. Now I pray zoom does not break the voice recognition.
+### Day 039 [14/08/2020] 
+* Worked on assignments. Updated GDD too as part of it.
+* Studied for management exams.
+* Tested zoom, should work but I'm still spooked.
