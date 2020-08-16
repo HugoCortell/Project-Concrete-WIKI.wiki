@@ -1,5 +1,8 @@
 # Narrative Design Specifications 🖋
 ### Index
+* [Narrative Design Specifications - Characters](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/NDS#narrative-design-specifications---characters)
+* [Narrative Design Specifications - Backstory](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/NDS#narrative-design-specifications---world-themes--backstory)
+* [Narrative Design Specifications - Story Summary](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/NDS#narrative-design-specifications---story-summary)
 
 ### Notes
 Please view [the MDD](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/MDD) for reference images.  
