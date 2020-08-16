@@ -60,3 +60,18 @@ On top of that, the few AIs that are allowed to operate have all been given "pri
 
 Overall, the world is in a deplorable state, the lack of resources has men fighting with bolt action rifles in the era of laser weaponry;
 and as mountains of corpses pile up high, the authorities only grow more desperate to do whatever may be necessary for the survival of the state...
+
+# Narrative Design Specifications - Story (Summary)
+The game starts with the player at a station, once the player enters the transportation system he is told by the automated intercom system that he has undergone surgery after a fatal wound in battle, his memories were wiped in the process.  
+The player is bound for the Biomedical Research Institute, a top of the line medical research institute which specializes in bionics.
+
+Once inside the Biomedical Research Institute (Institute for short), the player is greeted by the only other sentient entity within its premises, "The AI", an artificial intelligence dedicated to the upkeep of the institute.  
+The AI tells the player that he is going to be rehabilitated and trained so he may go back into combat after having given new and experimental bionic parts, at this point the player is introduced to the firs of many abilities.
+
+The player and the AI interact with each other throughout the game, talking to each other to better understand themselves and the world they inhabit. There is also an unknown entity which keeps attempting to communicate to the player, but it is unable to.
+
+Half-way through the game, the player is told that he has completed the basic training necessary and he is going to be re-conscripted into the army (This is sure to be a death sentence).  
+Thankfully for the player,  the unknown entity which had previously been trying to contact the player, known as ASCU, has finally managed to directly establish contact with the player; ASCU tells the player that he can attempt to escape the facility so they may live.
+
+The player obviously chooses to escape and proceeds to face the full wrath of the AI as it deploys lethal traps in an attempt to stop him.  
+Eventually, the player makes it out of the institute, but his fate after that is never shown...
