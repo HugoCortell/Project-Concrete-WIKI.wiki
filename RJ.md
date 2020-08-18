@@ -166,3 +166,8 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Worked on assignments. Updated GDD too as part of it.
 * Studied for management exams.
 * Tested zoom, should work but I'm still spooked.
+### Day 041 [16/08/2020] 
+* Turns out discord breaks voice recognition. This won't be fixed, I cannot do anything about it.
+* Finished all my assignments... I think... And hope.
+### Day 042 [17/08/2020] 
+* Fixed typos on slides, updated prototype.
