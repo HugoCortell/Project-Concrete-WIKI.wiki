@@ -157,19 +157,19 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Successfully implemented custom airborne physics. Broke all collisions in the process lol.
 ### Day 038 [12/08/2020] 
 * Fixed collisions, a single reference was missing lol.
-### Day 038 [13/08/2020] 
+### Day 039 [13/08/2020] 
 * Worked on assignments.
-### Day 039 [14/08/2020] 
+### Day 040 [14/08/2020] 
 * Worked on assignments.
 * Made slideshow inside the game to save presentation time. Now I pray zoom does not break the voice recognition.
-### Day 040 [15/08/2020] 
+### Day 041 [15/08/2020] 
 * Worked on assignments. Updated GDD too as part of it.
 * Studied for management exams.
 * Tested zoom, should work but I'm still spooked.
-### Day 041 [16/08/2020] 
+### Day 042 [16/08/2020] 
 * Turns out discord breaks voice recognition. This won't be fixed, I cannot do anything about it.
 * Finished all my assignments... I think... And hope.
-### Day 042 [17/08/2020] 
+### Day 043 [17/08/2020] 
 * Fixed typos on slides, updated prototype.
-### Day 043 [18/08/2020] 
+### Day 044 [18/08/2020] 
 * Rehearsed my presentation, oh lawrd its happening.
