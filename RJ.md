@@ -171,3 +171,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Finished all my assignments... I think... And hope.
 ### Day 042 [17/08/2020] 
 * Fixed typos on slides, updated prototype.
+### Day 043 [18/08/2020] 
+* Rehearsed my presentation, oh lawrd its happening.
