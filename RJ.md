@@ -173,3 +173,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Fixed typos on slides, updated prototype.
 ### Day 044 [18/08/2020] 
 * Rehearsed my presentation, oh lawrd its happening.
+### Day 044 [19/08/2020] 
+* Presentation went almost perfectly, a great success.
+* Now I take a break and let my head cool for a bit. Even though I really should not.
