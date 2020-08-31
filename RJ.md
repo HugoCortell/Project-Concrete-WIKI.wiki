@@ -176,3 +176,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 045 [19/08/2020] 
 * Presentation went almost perfectly, a great success.
 * Now I take a break and let my head cool for a bit. Even though I really should not.
+### Day 046 [31/08/2020] 
+* That break was wayy too long!
+* Anyways, I have started by writing the necessary dialogue for the intro level, this will help me figure out how to go about making it.
