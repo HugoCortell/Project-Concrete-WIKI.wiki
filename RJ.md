@@ -179,3 +179,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 046 [31/08/2020] 
 * That break was wayy too long!
 * Anyways, I have started by writing the necessary dialogue for the intro level, this will help me figure out how to go about making it.
+### Day 047 [1/09/2020] 
+* Updated all dependencies and worked out kinks.
