@@ -181,3 +181,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Anyways, I have started by writing the necessary dialogue for the intro level, this will help me figure out how to go about making it.
 ### Day 047 [1/09/2020] 
 * Updated all dependencies and worked out kinks.
+* 70% done with intro level, all I need is the voice actor lines.
+* Started work on BCE1, leaving the menu for last, I know it sounds weird but thats how I roll.
