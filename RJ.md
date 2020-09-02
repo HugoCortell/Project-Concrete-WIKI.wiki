@@ -184,3 +184,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * 70% done with intro level, all I need is the voice actor lines.
 * 45% done with BCE1.
 * Begun work on pusher trap, that pushes you.
+### Day 048 [2/09/2020] 
+* Continued work on BCE1, did great progress.
