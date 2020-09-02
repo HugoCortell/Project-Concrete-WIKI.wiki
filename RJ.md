@@ -182,4 +182,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 047 [1/09/2020] 
 * Updated all dependencies and worked out kinks.
 * 70% done with intro level, all I need is the voice actor lines.
-* Started work on BCE1, leaving the menu for last, I know it sounds weird but thats how I roll.
+* 45% done with BCE1.
+* Begun work on pusher trap, that pushes you.
