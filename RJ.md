@@ -190,3 +190,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Upgraded debug tools to help with ability unlocks. Which helps skip index overflows during testing.
 ### Day 049 [3/09/2020] 
 * 70% done with BCE1 (basically all done), the pushers now work correctly thanks to Quin.
+* Continued to optimize the baking process. Saving around 10 to 15 minutes currently.
+* Begun work on a system to disable collision of picked up objects.
