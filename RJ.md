@@ -188,6 +188,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * 69% (nice) done with BCE1, the traps are broken and lights need to be fine-tuned, but in terms of geometry, it's pretty much finished.
 * Begun work on fixing lasers, fixed selective updates (it was only working in debug mode oops). I can't figure out the rest.
 * Upgraded debug tools to help with ability unlocks. Which helps skip index overflows during testing.
-
-### Day 048 [2/09/2020] 
+### Day 049 [3/09/2020] 
 * 70% done with BCE1 (basically all done), the pushers now work correctly thanks to Quin.
