@@ -185,4 +185,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * 45% done with BCE1.
 * Begun work on pusher trap, that pushes you.
 ### Day 048 [2/09/2020] 
-* Continued work on BCE1, did great progress.
+* 69% (nice) done with BCE1, the traps are broken and lights need to be fine-tuned, but in terms of geometry, it's pretty much finished.
