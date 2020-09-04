@@ -190,5 +190,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Upgraded debug tools to help with ability unlocks. Which helps skip index overflows during testing.
 ### Day 049 [3/09/2020] 
 * 70% done with BCE1 (basically all done), the pushers now work correctly thanks to Quin.
-* Continued to optimize the baking process. Saving around 10 to 15 minutes currently.
+* Continued to optimize the baking process. Fucked it up somehow. Ouch. Help.
 * Begun work on a system to disable collision of picked up objects.
+* Finished early version of the menu, which includes an autosave system, loading system and code executed automatically depending on how much of the game has been completed (might be cool for an easter egg?).
+* This marks, without taking the bugs into account, the bulk of the milestone complete. Yes, all of it in just four days, now watch me spend the rest of the time trying to fix a single fucking bug and failing at it.
