@@ -26,11 +26,11 @@ From least to most important:
 | Propsurfing| Players can push themselves with props.| 🟠| 🩹|
 | SideSlide| Players can double their speed by moving in a direction where two axises intersect.| 🟠| ✔|
 | SingleOcclusion| Occlusion will sometimes only render on one eye.| 🟢| ✔|
-| WeightProblems| High-Mass Objects behave like low-mass objects.| 🟡| 🩹|
+| WeightProblems| High-Mass Objects behave like low-mass objects.| 🟡| ❌|
 | CalculationJitter| Not a bug. The screen jitters when teleporting back into bounds.| 🟡| ✔|
 | FeatherFall| If the players slides and falls off a set of stairs, fall speed is reduced greatly.| 🟢| ✔|
-| ClimbCol| All collisions stop working while climbing.| 🟡| 🔜|
-| HeavyLeak| "Heavy" objects appear to randomly spike performance up to 40ms when touched| 🟠| 🔜|
+| ClimbCol| All collisions stop working while climbing.| 🟡| ❌|
+| HeavyLeak| "Heavy" objects appear to randomly spike performance up to 40ms when touched| 🟠| ❌|
 | MultiRender| Builds render in multipass instead of single, causes ghosting.| 🔴| 🔜|
 | NAME| DESCRIPTION| ------ | 🔜|
 | NAME| DESCRIPTION| ------ | 🔜|
