@@ -194,3 +194,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Begun work on a system to disable collision of picked up objects.
 * Finished early version of the menu, which includes an autosave system, loading system and code executed automatically depending on how much of the game has been completed (might be cool for an easter egg?).
 * This marks, without taking the bugs into account, the bulk of the milestone complete. Yes, all of it in just four days, now watch me spend the rest of the time trying to fix a single fucking bug and failing at it.
+### Day 050 [4/09/2020] 
+* Begun work on a user guide, which covers common issues and how to troubleshoot them. I hope nobody breaks their PC messing with the registry.
