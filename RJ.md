@@ -196,3 +196,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * This marks, without taking the bugs into account, the bulk of the milestone complete. Yes, all of it in just four days, now watch me spend the rest of the time trying to fix a single fucking bug and failing at it.
 ### Day 050 [4/09/2020] 
 * Begun work on a user guide, which covers common issues and how to troubleshoot them. I hope nobody breaks their PC messing with the registry.
+* Finished laser code it now works 19 out of 20 times. (Lag can cause the player to clip, but this is a win on my book).
