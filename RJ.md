@@ -197,3 +197,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 050 [4/09/2020] 
 * Begun work on a user guide, which covers common issues and how to troubleshoot them. I hope nobody breaks their PC messing with the registry.
 * Finished laser code it now works 19 out of 20 times. (Lag can cause the player to clip, but this is a win on my book).
+* Begun work on a "stream camera" that smooths the original display so its more palatable outside of VR, currently having some really bad rendering issues.
