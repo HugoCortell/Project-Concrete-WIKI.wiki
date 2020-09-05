@@ -179,22 +179,22 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 046 [31/08/2020] 
 * That break was wayy too long!
 * Anyways, I have started by writing the necessary dialogue for the intro level, this will help me figure out how to go about making it.
-### Day 047 [1/09/2020] 
+### Day 047 [01/09/2020] 
 * Updated all dependencies and worked out kinks.
 * 70% done with intro level, all I need is the voice actor lines.
 * 45% done with BCE1.
 * Begun work on pusher trap, that pushes you.
-### Day 048 [2/09/2020] 
+### Day 048 [02/09/2020] 
 * 69% (nice) done with BCE1, the traps are broken and lights need to be fine-tuned, but in terms of geometry, it's pretty much finished.
 * Begun work on fixing lasers, fixed selective updates (it was only working in debug mode oops). I can't figure out the rest.
 * Upgraded debug tools to help with ability unlocks. Which helps skip index overflows during testing.
-### Day 049 [3/09/2020] 
+### Day 049 [03/09/2020] 
 * 70% done with BCE1 (basically all done), the pushers now work correctly thanks to Quin.
 * Continued to optimize the baking process. Fucked it up somehow. Ouch. Help.
 * Begun work on a system to disable collision of picked up objects.
 * Finished early version of the menu, which includes an autosave system, loading system and code executed automatically depending on how much of the game has been completed (might be cool for an easter egg?).
 * This marks, without taking the bugs into account, the bulk of the milestone complete. Yes, all of it in just four days, now watch me spend the rest of the time trying to fix a single fucking bug and failing at it.
-### Day 050 [4/09/2020] 
+### Day 050 [04/09/2020] 
 * Begun work on a user guide, which covers common issues and how to troubleshoot them. I hope nobody breaks their PC messing with the registry.
 * Finished laser code it now works 19 out of 20 times. (Lag can cause the player to clip, but this is a win on my book).
-* Begun work on a "stream camera" that smooths the original display so its more palatable outside of VR, currently having some really bad rendering issues.
+* Begun work on a "stream camera" that smooths the original display so its more palatable outside of VR, [it also comes with a copy of my face.](https://cdn.discordapp.com/attachments/716792975228665868/751666012587294780/unknown.png)
