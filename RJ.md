@@ -198,3 +198,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Begun work on a user guide, which covers common issues and how to troubleshoot them. I hope nobody breaks their PC messing with the registry.
 * Finished laser code it now works 19 out of 20 times. (Lag can cause the player to clip, but this is a win on my book).
 * Begun work on a "stream camera" that smooths the original display so its more palatable outside of VR, [it also comes with a copy of my face.](https://cdn.discordapp.com/attachments/716792975228665868/751666012587294780/unknown.png)
+### Day 051 [05/09/2020] 
+* twext
