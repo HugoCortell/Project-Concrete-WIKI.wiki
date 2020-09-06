@@ -200,3 +200,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Begun work on a "stream camera" that smooths the original display so its more palatable outside of VR, [it also comes with a copy of my face.](https://cdn.discordapp.com/attachments/716792975228665868/751666012587294780/unknown.png)
 ### Day 051 [05/09/2020] 
 * Might have found the source of the bug that causes ghosting but was unable to recreate it later so I guess not.
+* Streamed the game but nobody came
+* Added "Unlocked Abilities" list to menu, easy way for player to remember what abilities they have unlocked and what their name is.
