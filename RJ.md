@@ -202,3 +202,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Might have found the source of the bug that causes ghosting but was unable to recreate it later so I guess not.
 * Streamed the game but nobody came
 * Added "Unlocked Abilities" list to menu, easy way for player to remember what abilities they have unlocked and what their name is.
+### Day 052 [06/09/2020] 
+* Begun work on the second level (BCE2), it is 60% complete (needs final pass on geometry and is devoid of any audio or interactables).
+* Created two custom PBR textures. An intercom and a tileable terminal. The second of which will be used in all backgrounds.
