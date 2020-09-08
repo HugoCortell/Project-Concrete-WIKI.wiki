@@ -205,3 +205,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 052 [06/09/2020] 
 * Begun work on the second level (BCE2), it is 60% complete (needs final pass on geometry and is devoid of any audio or interactables).
 * Created two custom PBR textures. An intercom and a tileable terminal. The second of which will be used in all backgrounds.
+### Day 053 [08/09/2020] 
+* Managed to enable logging, which gave me all sorts of strange insight. Most of it makes very little sense, like, at all.
