@@ -207,3 +207,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Created two custom PBR textures. An intercom and a tileable terminal. The second of which will be used in all backgrounds.
 ### Day 053 [08/09/2020] 
 * Managed to enable logging, which gave me all sorts of strange insight. Most of it makes very little sense, like, at all.
+* Ensured levels properly terminate the voice recognizer.
