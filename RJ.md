@@ -208,4 +208,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 053 [08/09/2020] 
 * Managed to enable logging, which gave me all sorts of strange insight. Most of it makes very little sense, like, at all.
 * Ensured levels properly terminate the voice recognizer.
-* Created new door type (4x3x2) and finally added audio capabilities to the gate behaviour (about time).
+* Created new door type (4x3x2) and finally added audio capabilities to the gate behaviour (about time). Also new PBR mat and renovated BCE1 with background items.
