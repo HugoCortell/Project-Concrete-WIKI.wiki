@@ -210,4 +210,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Ensured levels properly terminate the voice recognizer.
 * Created new door type (4x3x2) and finally added audio capabilities to the gate behaviour (about time). Also new PBR mat and renovated BCE1 with background items.
 ### Day 054 [09/09/2020] 
-* Failed to fix bugs.
+* Fixed collision bugs on menu and BCE2, with much help from Ethan (VRTK4 dev) whom let me know that Unity has a bug that causes unprefabed objects to invalidate events.
