@@ -23,7 +23,7 @@ From least to most important:
 ## The List
 | Name| Description| Importance| Status|
 | ------ | ------ | ------ | ------ |
-| Propsurfing| Players can push themselves with props.| 🟠| 🩹|
+| Propsurfing| Players can push themselves with props.| 🟠| ✔|
 | SideSlide| Players can double their speed by moving in a direction where two axises intersect.| 🟠| ✔|
 | SingleOcclusion| Occlusion will sometimes only render on one eye.| 🟢| ✔|
 | WeightProblems| High-Mass Objects behave like low-mass objects.| 🟡| ❌|
