@@ -215,3 +215,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Fixed (partially) PBR rendering issues with my custom materials.
 * Begun setup of cloud builds, so far they all seem to break.
 * Reorganized layering so that stuff is no longer wack bro™
+* Fixed lasers
