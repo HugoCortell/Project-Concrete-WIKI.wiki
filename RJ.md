@@ -216,3 +216,8 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Begun setup of cloud builds, so far they all seem to break.
 * Reorganized layering so that stuff is no longer wack bro™
 * Fixed lasers
+### Day 056 [13/09/2020] 
+* Re-asserted my goals for the project.
+* I did heavy research into other games and realized I could never compete due to my poor and unpolished presentation, but was able to get myself unstuck from the cycle of panic and self-pity by realizing that this was never really meant to be a game but a showpiece for my development prowess and commitment.
+### Day 057 [14/09/2020] 
+* Worked on assignments (business class, came in handy that I had a realization about my project).
