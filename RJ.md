@@ -222,3 +222,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 057 [14/09/2020] 
 * Worked on assignments (business class, came in handy that I had a realization about my project).
 * Worked on some new shaders, decided to make some objects be models so I could have better UVs.
+### Day 058 [15/09/2020] 
+* Finished BCE2 for realizies this time guys
+* Made some new art assets
