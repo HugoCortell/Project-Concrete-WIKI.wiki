@@ -225,3 +225,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 058 [15/09/2020] 
 * Finished BCE2 for realizies this time guys
 * Made some new art assets
+* Created in-build debug system that allows the player to modify save data from the build (still needs regedit to activate)
