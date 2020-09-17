@@ -227,3 +227,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Made some new art assets
 * Created in-build debug system that allows the player to modify save data from the build (still needs regedit to activate)
 * Begun work on BCE3, completed all base geometry.
+### Day 059 [16/09/2020] 
+* Begun work on core mechanics for BCE3, new trigger interactions, an entire shooting gallery (which I reckon is going to be a blast) and a simple introduction to antigrav lasers.
+* Created "procedural papers" which is actually a spawner that randomizes a sprite and then its variables (such as rotation and scale), look great except for the non-functional lighting.
