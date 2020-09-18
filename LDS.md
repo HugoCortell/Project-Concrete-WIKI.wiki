@@ -1,23 +1,22 @@
 # Level Design Specifications - Level Dimensions
-[Explain CSGs and why they allow for such mathematical perfection]
-Player dimensions are 45cm width and ~180cm height.
+[Explain CSGs and why they allow for such mathematical perfection]  
+Player dimensions are exactly 45cm width and max 2.5m hight.
 
 Min height of 3m for all rooms! No head bumping!
 
 ## Hallways
 | Item | Dimensions (Width)|
 | ------ | ------ |
-| Crammed Hallway| 1m|
-| Standard Hallway| 2m|
-| Large Hallway| 4m|
+| Vent System| 1m|
+| Crammed Hallway| 2m|
+| Standard Hallway| 4m|
+| Large Hallway| 6m|
 
 ## Doors
 | Item | Dimensions|
 | ------ | ------ |
-| Door| 1x2m|
-| Double Door| 2x2m|
-| Large Door| 2x3m / 3x3m|
-| XL Doors| 4x3m|
+| Door| 2x3m|
+| Large Door| 3x4m|
 
 ## Bridges
 | Item | Dimensions (width)|
@@ -29,7 +28,7 @@ Min height of 3m for all rooms! No head bumping!
 | Item | Dimensions (Step Height)|
 | ------ | ------ |
 | Recommended | 10cm / 15cm|
-| Maximun| 20cm|
+| Maximun| ~45cm|
 
 # Level Design Specifications - Lightmap Production  
 ## Directional Light Setup
