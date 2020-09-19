@@ -230,3 +230,9 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 059 [16/09/2020] 
 * Begun work on core mechanics for BCE3, new trigger interactions, an entire shooting gallery (which I reckon is going to be a blast) and a simple introduction to antigrav lasers.
 * Created "procedural papers" which is actually a spawner that randomizes a sprite and then its variables (such as rotation and scale), look great except for the non-functional lighting.
+### Day 060 [17/09/2020] 
+* Worked on reports for M1 deadline, delivered M1.
+### Day 061 [18/09/2020] 
+* Added animated sprites showing hand motions to make tutorial foolproof (TODO: Add a "how to run" spritesheet)
+* Fixed all UVs on BCE3
+* Continued work on fine details of BCE3, full testing to commence soon.
