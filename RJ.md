@@ -236,3 +236,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Added animated sprites showing hand motions to make tutorial foolproof (TODO: Add a "how to run" spritesheet)
 * Fixed all UVs on BCE3
 * Continued work on fine details of BCE3, full testing to commence soon.
+### Day 062 [20/09/2020] 
+* Did not work yesterday due to "internal injuries" (aka hungover)
+* Finished BCE2, about god damn time.
