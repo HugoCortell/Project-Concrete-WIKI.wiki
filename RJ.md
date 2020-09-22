@@ -240,3 +240,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Did not work yesterday due to "internal injuries" (aka hungover)
 * Finished BCE3, about time.
 * Begun designing BCE4.
+### Day 063 [21/09/2020] 
+* Begun work on BCE4, with many technical complications along the way.
+* Attempted to integrate discord rich presence but then gave up due to awful documentation and terrible business practices.
+* Created character model (V1) for The AI, its underdeveloped but it will do.
