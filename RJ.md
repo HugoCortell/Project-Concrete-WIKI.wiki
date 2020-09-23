@@ -244,3 +244,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Begun work on BCE4, with many technical complications along the way.
 * Attempted to integrate discord rich presence but then gave up due to awful documentation and terrible business practices.
 * Created character model (V1) for The AI, its underdeveloped but it will do.
+### Day 064 [22/09/2020] 
+* Continued work on BCE4, got stalled by a bug with laser algorithms. 
+* Presented the M1 build for review.
+* Added "mic check" feature to menu.
