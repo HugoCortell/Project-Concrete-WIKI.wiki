@@ -246,5 +246,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Created character model (V1) for The AI, its underdeveloped but it will do.
 ### Day 064 [22/09/2020] 
 * Continued work on BCE4, got stalled by a bug with laser algorithms. 
+* Wrote a lot of dialogue for BCE4.
 * Presented the M1 build for review.
 * Added "mic check" feature to menu.
