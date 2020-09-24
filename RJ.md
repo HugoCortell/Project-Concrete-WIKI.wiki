@@ -249,3 +249,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Wrote a lot of dialogue for BCE4.
 * Presented the M1 build for review.
 * Added "mic check" feature to menu.
+### Day 065 [23/09/2020] 
+* Made a tester discord server for when I release a build.
