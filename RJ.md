@@ -251,3 +251,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Added "mic check" feature to menu.
 ### Day 065 [23/09/2020] 
 * Made a tester discord server for when I release a build.
+* Re-baked level 2 and Baked level 3, CPU.
+* Made good progress on level 4, doom style keycard shenanigans going on.
+* Had Quin help me simplify and fix my laser code (further testing will be done soon)
