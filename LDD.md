@@ -55,3 +55,12 @@ The second platform is far more complex, the player is tasked to use his newly g
 
 The final platform is the exact same challenge except that now the distance is much shorter but also there is an "anti-gravitational field" which will re-enable the gravity of any object that passes through it. The player can solve this task by either using a normal throw to toss an object or if he is creative enough, go to the lower level and freeze the object at an angle where the laser won't hit it.  
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/730997197180633150/BCE3.png" width="420">  
+
+### BCE4
+This level has the player interact with The AI for the first time, teaching him about voice dialogue. Dialogue gives lore and tips.  
+The AI then challenges the player to pass the following tests:
+1. Very hard timing-based bridge skipping.  
+2. Doom-style keycard maze with rotating lasers and crushers.  
+
+Upon completion, the player is taken to the elevator hall where he may proceed to the next level.  
+<img src="https://cdn.discordapp.com/attachments/716792975228665868/758792137458057276/map_35x82.png" width="420">  
