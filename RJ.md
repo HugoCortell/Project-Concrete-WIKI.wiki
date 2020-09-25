@@ -254,3 +254,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Re-baked level 2 and Baked level 3, CPU.
 * Made good progress on level 4, doom style keycard shenanigans going on.
 * Had Quin help me simplify and fix my laser code (further testing will be done soon)
+### Day 066 [24/09/2020] 
+* Finalized BCE4 base geometry + UVs.
+* Confirmed that the second challenge is officially fun. Quite easy, but fun.
