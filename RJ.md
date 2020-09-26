@@ -260,4 +260,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 067 [25/09/2020] 
 * Balanced BCE4 (it's basically finished now)
 * Added audio to BCE4, began loading up on generic movie "whoom" effects to make up for the lack of audio (ouch)
-* Began designing BCE5.
+* Long overdue bug hunt and debug menu expansion.
