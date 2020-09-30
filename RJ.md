@@ -264,8 +264,9 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 068 [26/09/2020] 
 * Begun work on BCE5, its got trains baby.
 * Added occlusion culling, it works most of the time. I need it to work all of the time.
-### Day 068 [27/09/2020] 
+### Day 069 [27/09/2020] 
+* Nice.
 * Continued work on BCE5
 * Lots of homework.
-### Day 068 [29/09/2020] 
+### Day 070 [29/09/2020] 
 * Finished base geometry for BCE5
