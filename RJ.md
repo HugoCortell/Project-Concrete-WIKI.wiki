@@ -270,3 +270,8 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Lots of homework.
 ### Day 070 [29/09/2020] 
 * Finished base geometry for BCE5
+### Day 071 [30/09/2020] 
+* Begun fixing UVs and adding details to BCE5, my best-looking map so far. Probably because its not a puzzle map.
+* Manually sorted through 3/4 audio libraries I had loaded up on, several hundred sounds were listened to, but only about a dozen were kept.
+* Added placeholder audio to intro
+* Continued to expand user guide, begun writing README.
