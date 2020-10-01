@@ -275,3 +275,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Manually sorted through 3/4 audio libraries I had loaded up on, several hundred sounds were listened to, but only about a dozen were kept.
 * Added placeholder audio to intro
 * Continued to expand user guide, begun writing README.
+### Day 072 [1/10/2020] 
+* Got told by Unity support that basically this is not their problem, go bother OpenXR or something.
+* Did a last-ditch attempt to fix the multi-pass bug by updating the engine, it failed.
+* Got playtesters too early and now they are just kind of sitting around.
