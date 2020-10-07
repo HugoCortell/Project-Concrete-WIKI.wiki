@@ -279,3 +279,13 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Got told by Unity support that basically this is not their problem, go bother OpenXR or something.
 * Did a last-ditch attempt to fix the multi-pass bug by updating the engine, it failed.
 * Got playtesters too early and now they are just kind of sitting around.
+### Day 073 [2/10/2020] 
+* Complete change of plans and scope because of Unity not wanting to fix XR.
+* Begun writing emails to everybody about the topic. A lot of stuff is happening.
+### Day 074 [5/10/2020] 
+* Took the weekend (mostly) off to prevent death by anxiety.
+* Figured out the issue comes from a race condition, but I can't fix it myself because I don't know if it's safe to fix.
+### Day 075 [6/10/2020] 
+* Re-exported city map as FBX (broke it a bit in the process but whatever) to fix source control issues.
+* Cloud buidls now work too.
+* Met with Mr. Hwang so I could understand & sort out the legal paper work to get my own (non-vfs) voice actors.
