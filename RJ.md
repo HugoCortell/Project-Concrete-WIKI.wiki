@@ -293,3 +293,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Wrote the necessary reports from M2, with extra salt for no reason.
 * Playtested the whole game (except intro cause I dont want to fall asleep)
 * Did some quick fixes based on playtest results, such as making the BCE4 door faster and making debug menu reload compatible with the tech demo level.
+### Day 077 [8/10/2020] 
+* M2 related last-minute bug fixes & extras.
+* Expanded debug tools, now with a "difficult part skipper" for filthy casuals.
