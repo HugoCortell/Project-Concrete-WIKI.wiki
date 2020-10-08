@@ -289,3 +289,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Re-exported city map as FBX (broke it a bit in the process but whatever) to fix source control issues.
 * Cloud buidls now work too.
 * Met with Mr. Hwang so I could understand & sort out the legal paper work to get my own (non-vfs) voice actors.
+### Day 076 [7/10/2020] 
+* Wrote the necessary reports from M2, with extra salt for no reason.
+* Playtested the whole game (except intro cause I dont want to fall asleep)
+* Did some quick fixes based on playtest results, such as making the BCE4 door faster and making debug menu reload compatible with the tech demo level.
