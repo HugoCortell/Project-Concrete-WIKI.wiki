@@ -296,3 +296,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 077 [8/10/2020] 
 * M2 related last-minute bug fixes & extras.
 * Expanded debug tools, now with a "difficult part skipper" for filthy casuals.
+* Yeah just minor bug fixes, ensuring M2 is ready for submission y'know.
