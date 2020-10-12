@@ -297,3 +297,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * M2 related last-minute bug fixes & extras.
 * Expanded debug tools, now with a "difficult part skipper" for filthy casuals.
 * Yeah just minor bug fixes, ensuring M2 is ready for submission y'know.
+### Day 078 [12/10/2020] 
+* Added reaction sounds to abilities, now you can tell if they worked.
