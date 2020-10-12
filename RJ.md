@@ -299,3 +299,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Yeah just minor bug fixes, ensuring M2 is ready for submission y'know.
 ### Day 078 [12/10/2020] 
 * Added reaction sounds to abilities, now you can tell if they worked.
+* Used playtester feedback to improve level 1.
