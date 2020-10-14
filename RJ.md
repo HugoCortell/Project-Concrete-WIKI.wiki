@@ -300,3 +300,9 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 078 [12/10/2020] 
 * Added reaction sounds to abilities, now you can tell if they worked.
 * Used playtester feedback to improve level 1.
+### Day 079 [13/10/2020] 
+* Begun work on level 6, its looking good.
+* Randomized Shelf Item Placement (Because yes)
+* Fixed lasers (kind of, they work but they are still buggy
+### Day 080 [14/10/2020] 
+* Continued work on level 6 ([plus did a great physics test](https://twitter.com/CortellHugo/status/1316468233734684673))
