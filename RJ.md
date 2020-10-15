@@ -306,3 +306,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Fixed lasers (kind of, they work but they are still buggy
 ### Day 080 [14/10/2020] 
 * Continued work on level 6 ([plus did a great physics test](https://twitter.com/CortellHugo/status/1316468233734684673))
+* Fixed shelf item remover
