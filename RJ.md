@@ -311,3 +311,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Added promotional content to voice actor submission form ([Link](https://cdn.discordapp.com/attachments/716792975228665868/766442530480586772/delete.png))
 * Added collision boxes (real ones) to lasers, did not really do much but hey it does not break anything so ill keep it for now.
 * Begun work on new ability, boost. It lets you rocketjump for a single puzzle or so.
+* Continued work on level 6.
