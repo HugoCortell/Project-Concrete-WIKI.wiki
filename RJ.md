@@ -312,3 +312,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Added collision boxes (real ones) to lasers, did not really do much but hey it does not break anything so ill keep it for now.
 * Begun work on new ability, boost. It lets you rocketjump for a single puzzle or so.
 * Continued work on level 6.
+* Updated menu to ensure (but sadly not enforce) system compatibility before proceeding with any game mode.
