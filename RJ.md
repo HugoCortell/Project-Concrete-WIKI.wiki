@@ -307,3 +307,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 080 [14/10/2020] 
 * Continued work on level 6 ([plus did a great physics test](https://twitter.com/CortellHugo/status/1316468233734684673))
 * Fixed shelf item remover
+### Day 081 [15/10/2020] 
+* Added promotional content to voice actor submission form ([Link](https://cdn.discordapp.com/attachments/716792975228665868/766442530480586772/delete.png))
+* Added collision boxes (real ones) to lasers, did not really do much but hey it does not break anything so ill keep it for now.
+* Begun work on new ability, boost. It lets you rocketjump for a single puzzle or so.
