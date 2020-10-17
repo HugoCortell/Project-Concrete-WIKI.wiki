@@ -315,3 +315,8 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Updated menu to ensure (but sadly not enforce) system compatibility before proceeding with any game mode.
 ### Day 082 [16/10/2020] 
 * Level 6 still needs to be fine-tuned but I have already [started work on level 7](https://twitter.com/CortellHugo/status/1317294432992088064).
+### Day 083 [17/10/2020] 
+* Level 7 is mostly complete, already did polish pass for lighting and UVs (although lights have mapping issues, I should talk to the RCSG guys about it)
+* Begun work on adding levers, by all means, they work, except they don't.
+* Received feedback from multiple sources and modified the voice actor submission form accordingly.
+* Did final bake for level 6 (which is not final but it sure took time).
