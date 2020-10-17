@@ -313,3 +313,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Begun work on new ability, boost. It lets you rocketjump for a single puzzle or so.
 * Continued work on level 6.
 * Updated menu to ensure (but sadly not enforce) system compatibility before proceeding with any game mode.
+### Day 082 [16/10/2020] 
+* Level 6 still needs to be fine-tuned but I have already [started work on level 7](https://twitter.com/CortellHugo/status/1317294432992088064).
