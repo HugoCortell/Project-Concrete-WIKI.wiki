@@ -64,3 +64,19 @@ The AI then challenges the player to pass the following tests:
 
 Upon completion, the player is taken to the elevator hall where he may proceed to the next level.  
 <img src="https://cdn.discordapp.com/attachments/716792975228665868/758792137458057276/map_35x82.png" width="420">  
+
+### BCE5
+This level does not have many puzzles, instead it is a story turning point which involves a lot of vent crawling through enviroments as the theme changes from simplistic research chambers to complex and vibrant industrial enviroments.  
+This level takes place in a disorganized train station.
+
+The original layout plan for BCE5 has been lost. Its somewhere in my PC but I cant find it.
+
+### BCE6
+This level takes the player through a storage depo, the first puzzle involves using planks from an elevator to hop across shelves.  
+Then the player is given the ability to turbo "boost" (jump), this is used to hop across containers.  
+<img src="https://cdn.discordapp.com/attachments/716792975228665868/767111704428544030/delete.png" width="720">  
+
+### BCE7
+This level has the player hop across extreme heights and strange angles formed by piles of containers. The goal is to reach the control room to turn on some cranes which will act as impromptu platforms.  
+Afterwards, the player must retrieve a data key (name pending) which leads to an ambush by the AI, the player can breakthrough with "boost" and then escape towards the elevator.  
+<img src="https://cdn.discordapp.com/attachments/716792975228665868/767111794745016341/delete.png" width="420">  
