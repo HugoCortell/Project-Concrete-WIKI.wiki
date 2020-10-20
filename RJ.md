@@ -320,3 +320,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Begun work on adding levers, by all means, they work, except they don't.
 * Received feedback from multiple sources and modified the voice actor submission form accordingly.
 * Did final bake for level 6 (which is not final but it sure took time).
+### Day 084 [20/10/2020] 
+* Finnaly go working levers!
