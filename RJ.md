@@ -327,5 +327,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 086 [23/10/2020] 
 * Decided to drop the idea of a horror level, it does not fit and would be too expensive.
 * Begun designing level 9, even though I should be doing 8 lol.
-### Day 087 [20/10/2020] 
+### Day 087 [24/10/2020] 
 * Added cut content section to wiki. [View CC](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/CC) 
