@@ -32,6 +32,7 @@ Contains an overview of the game's narrative.
 
 ## List of Not-So-Relevant pages  
 **Level Design Specifications:** [View LDS page](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/LDS)  
+**Cut Content:** [View CC](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/CC)  
 **Understanding Versioning and Revisions:** [View VAR page](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/VAR)  
 **Sample Documentation Issue Submission:** [View Sample Issue](https://github.com/HugoCortell/Project-Concrete-WIKI/issues/1) 
 
