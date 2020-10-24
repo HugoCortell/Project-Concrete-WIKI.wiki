@@ -322,3 +322,10 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Did final bake for level 6 (which is not final but it sure took time).
 ### Day 084 [20/10/2020] 
 * Finnaly go working levers!
+### Day 085 [22/10/2020] 
+* Begun work on implementing IK for a horror level, made a new AI model.
+### Day 086 [23/10/2020] 
+* Decided to drop the idea of a horror level, it does not fit and would be too expensive.
+* Begun designing level 9, even though I should be doing 8 lol.
+### Day 087 [20/10/2020] 
+* Added cut content section to wiki. [View CC](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/CC) 
