@@ -329,3 +329,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Begun designing level 9, even though I should be doing 8 lol.
 ### Day 087 [24/10/2020] 
 * Added cut content section to wiki. [View CC](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/CC) 
+* Begun work on level 8. Its an ammo depo.
+* Created new "conveyor belt" shader, its literally just scrolling textures.
+* Begun work on turret AI.
+* Created line renderer -based sniper laser. (It actually looks great)
