@@ -333,3 +333,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Created new "conveyor belt" shader, its literally just scrolling textures.
 * Begun work on turret AI.
 * Created line renderer -based sniper laser. (It actually looks great)
+### Day 088 [25/10/2020] 
+* Continued work on level 8.
