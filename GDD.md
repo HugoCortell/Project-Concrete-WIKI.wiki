@@ -113,6 +113,10 @@ The second is to allow the player to move heavy objects with greater ease, heavy
 
 When the player grabs an object, he is able to activate this ability which will, in turn, enable or disable the gravity state of said object depending on its previous state.   
 
+## Boost
+Jump ability, allows the player to leap one meter up and three forward.  
+However, the momentum still carries which might lead to players slipping on metal upon landing. It is a (relativeley) hard to master ability but one that I have personally found to be very fun.
+
 # Game Design Document - Features - Traps & Hazards
 Danger is one way to create excitement and make achieving goals feel all the more well-earned.  
 
@@ -141,12 +145,7 @@ Anti-materiel lasers are the opposite of the killer laser, they are harmful only
 Thankfully for the player, important objects necessary to accomplish a level will generally re-spawn at their original location after destruction.
 
 ## Turrets
-### Static Turrets
-Static turrets are very similar to killer lasers, they are immobile guns which will automatically shoot anything that comes in its line of sight.  
-Turrets also have pushback properties but their high-damage outputs discourage players from exploiting them.
+Turrets are dangerous traps, they can target the player instantly and will usually shoot the player dead within 1.5 seconds of detection.  
+However, although their ball empacements gives them anywhere between 180 and 360 degrees of rotational freedom, they are unable to move on their own, the player can usually avoid turret fire by fooling their simplistic AI with cover and even objects as shields.
 
-Thankfully for the player, they are static and the laser they use to detect contact is minuscule, they can be easily avoided.
-
-### Motion-Detection Turrets
-Motion-Detection Turrets (MD Turrets) are much more dangerous, they have a wide field of view and will shoot any organic entities that move too quickly past its view cone.  
-They can easily be outplayed by moving slower but that may become difficult if there are other obstacles that attempt to force the player into hasty movement.
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/770121414559924254/ezgif.com-gif-maker2.webp" width="720">
