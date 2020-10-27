@@ -340,3 +340,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Fixed targeting for turrets.
 ### Day 090 [27/10/2020] 
 * ~~Added the first particle system to the game. A muzzle flash.~~ Then lost it thanks to a crash.
+* Got the flash FX back in, I saved this time.
+* Did two more interviews (and survived one surprise inspection).
