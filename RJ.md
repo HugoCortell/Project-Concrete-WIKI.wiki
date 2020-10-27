@@ -335,3 +335,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Created line renderer -based sniper laser. (It actually looks great)
 ### Day 088 [25/10/2020] 
 * Continued work on level 8.
+### Day 089 [26/10/2020] 
+* Continued work on level 8.
+* Fixed targeting for turrets.
