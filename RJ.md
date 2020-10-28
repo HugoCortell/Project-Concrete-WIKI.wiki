@@ -342,3 +342,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * ~~Added the first particle system to the game. A muzzle flash.~~ Then lost it thanks to a crash.
 * Got the flash FX back in, I saved this time.
 * Did two more interviews (and survived one surprise inspection).
+* Fixed collision issues with tram (head bumps).
+* Made level 3 easier (now you only need to hit one of four targets to proceed).
