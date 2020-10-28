@@ -345,3 +345,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Fixed collision issues with tram (head bumps).
 * Made level 3 easier (now you only need to hit one of four targets to proceed).
 * Begun process of creating unique graffiti for specific levels, it actually looks good?
+### Day 091 [28/10/2020] 
+* Continued work on level 8.
