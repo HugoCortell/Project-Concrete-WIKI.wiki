@@ -91,10 +91,10 @@ Due to time constraints, heavy usage of third party plugins and content will be 
 
 | Item | Link| Reasoning|
 | ------ | ------ | ------ |
-| VRTK 4| [Link](https://www.vrtk.io/)| Base for all VR-related content.|
+| VRTK 4| [Link](https://www.vrtk.io/)| Base for all VR-related content|
 | HOTween V2| [Link](http://dotween.demigiant.com/)| Allows for a superior animation workflow|
 | Realtime CSG| [Link](https://realtimecsg.com/index.html)| Primary level design tool|
-| LightShafts| [Link](https://github.com/robertcupisz/LightShafts)| Improves visual fidelity of light|
+| HoloShield| [Link](https://github.com/AdultLink/HoloShield)| Used to replace low quality self-made laser shaders|
 | ShaderForge| [Link](https://github.com/FreyaHolmer/ShaderForge)| Makes shader creation easier|
 | cell | [Link](XXXX)| cell |
 
