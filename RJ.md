@@ -347,4 +347,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Begun process of creating unique graffiti for specific levels, it actually looks good?
 ### Day 091 [28/10/2020] 
 * Continued work on level 8.
-* Had an Eureka moment that lead to me essentially finalizing turrets. They just need some tweaking now.
+* Had an Eureka moment that lead me to essentially finalizing turrets. They just need some tweaking now.
+* Fully uninstalled autodesk genuine malware, I hope.
