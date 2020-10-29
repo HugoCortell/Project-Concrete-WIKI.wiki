@@ -351,6 +351,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Fully uninstalled autodesk genuine malware, I hope.
 * Added new ability: Shield. Adding custom shaders with it too.
 ### Day 091 [28/10/2020] 
-* Continued work on level 8. I'm close to finishing it.
+* Continued work on level 8. It is essentially finished now.
 * Made shield easier to use (bigger).
 * Ensured all levels had the correct transitions.
