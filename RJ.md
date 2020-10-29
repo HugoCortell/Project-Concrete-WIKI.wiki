@@ -349,3 +349,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Continued work on level 8.
 * Had an Eureka moment that lead me to essentially finalizing turrets. They just need some tweaking now.
 * Fully uninstalled autodesk genuine malware, I hope.
+* Begun work on new ability: Shield. Adding custom shaders with it too.
