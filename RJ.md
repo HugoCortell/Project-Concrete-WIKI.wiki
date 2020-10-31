@@ -360,3 +360,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 093 [30/10/2020] 
 * Updating a prefab used in level geometry resulted in much of the earlier level geometry being damaged. Had to be rebuilt.
 * Created some new detail sprites for level 5.
+* One out of three voice actors have signed the DAC, hurray. Thanks Edu!
+* Had to re-bake 4 maps, which took several hours.
