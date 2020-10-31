@@ -354,3 +354,9 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Continued work on level 8. It is essentially finished now.
 * Made shield easier to use (bigger).
 * Ensured all levels had the correct transitions.
+### Day 092 [29/10/2020] 
+* Delivered M3, we are in Alpha now.
+* Had to showcase the game to several people (total of four showcases, each lasting around 45 minutes).
+### Day 093 [30/10/2020] 
+* Updating a prefab used in level geometry resulted in much of the earlier level geometry being damaged. Had to be rebuilt.
+* Created some new detail sprites for level 5.
