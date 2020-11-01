@@ -365,3 +365,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 094 [1/11/2020] 
 * Did first pass on QA for dialogue.
 * Added "skip" feature to the start game button.
+* Finalized the ability roster, it's disappointingly small but oh well.
