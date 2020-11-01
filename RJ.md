@@ -364,3 +364,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Had to re-bake 4 maps, which took several hours.
 ### Day 094 [1/11/2020] 
 * Did first pass on QA for dialogue.
+* Added "skip" feature to the start game button.
