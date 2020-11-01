@@ -362,3 +362,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Created some new detail sprites for level 5.
 * One out of three voice actors have signed the DAC, hurray. Thanks Edu!
 * Had to re-bake 4 maps, which took several hours.
+### Day 094 [1/11/2020] 
+* Did first pass on QA for dialogue.
