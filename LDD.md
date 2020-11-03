@@ -1,4 +1,9 @@
 # Level Design Document 🧱
+The usage of CSGs means that level design is a very step-by-step process where you constnatly tweak, change and tune the map until it "feels right".  
+This means a lot of the images (and a few descriptions) might be wildly out of date. It still provides a valid point of reference and is even useful for providing a comparison between the (clearly crapper) original idea and the (better, further developed) results.
+
+This is also why I changed from proper level design blueprints to plain sketches, there is no point to creating such a meassured and well detailed plans if im going to make such heavy changes in response to gameplay influences.
+
 ## Index
 * [Details and Information](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/LDD#details)
 
@@ -80,3 +85,19 @@ Then the player is given the ability to turbo "boost" (jump), this is used to ho
 This level has the player hop across extreme heights and strange angles formed by piles of containers. The goal is to reach the control room to turn on some cranes which will act as impromptu platforms.  
 Afterwards, the player must retrieve a data key (name pending) which leads to an ambush by the AI, the player can breakthrough with "boost" and then escape towards the elevator.  
 <img src="https://cdn.discordapp.com/attachments/716792975228665868/767111794745016341/delete.png" width="420">  
+
+### BCE8
+Level 8 is the munitions distribution centre, which is equipped with turrets for defense.  
+The player must avoid the turrets by utilizing cover when possible and "boost" when not.
+
+After the introduction of turrets comes the final ability, "shield". It blocks bullets and must be used in quick succession to cross an open field in the last cargo bay before exiting the level.
+
+### BCE9
+This level is the grand finale, a great set-piece stands at its centre.  
+A railway meant to vaporize fortifications from great distances, so great that its barrel can fit the size of the player.  
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/773051235452452915/delete.png" width="420">  
+This fact is used to the player's advantage, whose objective is now to cycle the gun and raise its barrel so it may be used as a ramp to access the final level.  
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/773053814684516412/delete.png" width="420">  
+The Control room itself does not have much, just a more complicated version of the control room from level 7.  
+However, doing so will require the player to navigate through a maze of discarted shells and munitions (which are much larger than the player) while evading multiple moving turrets in order to open the blast door that blocks the way to the control room.
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/773050912188268564/delete.png" width="720">  
