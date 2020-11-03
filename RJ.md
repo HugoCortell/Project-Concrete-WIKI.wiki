@@ -369,3 +369,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 095 [2/11/2020] 
 * Did not voluntarily take the weekend off. I swear.
 * Updated GDD with starting comment and details on BCE9.
+* Begun work on BCE9.
