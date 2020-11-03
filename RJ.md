@@ -370,3 +370,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Did not voluntarily take the weekend off. I swear.
 * Updated GDD with starting comment and details on BCE9.
 * Begun work on BCE9.
+### Day 096 [3/11/2020] 
+* Second voice actor acquired.
+* Continued work on BCE9, excited to continue developing that railway gun.
