@@ -366,3 +366,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Did first pass on QA for dialogue.
 * Added "skip" feature to the start game button.
 * Finalized the ability roster, it's disappointingly small but oh well.
+### Day 095 [2/11/2020] 
+* Did not voluntarily take the weekend off. I swear.
+* Updated GDD with starting comment and details on BCE9.
