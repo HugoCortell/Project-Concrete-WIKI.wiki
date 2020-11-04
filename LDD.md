@@ -97,6 +97,7 @@ This level is the grand finale, a great set-piece stands at its centre.
 A railway meant to vaporize fortifications from great distances, so great that its barrel can fit the size of the player.  
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/773051235452452915/delete.png" width="420">  
 This fact is used to the player's advantage, whose objective is now to cycle the gun and raise its barrel so it may be used as a ramp to access the final level.  
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/773367957194801152/ezgif-6-c2a67f900627.gif" width="420">  
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/773053814684516412/delete.png" width="420">  
 The Control room itself does not have much, just a more complicated version of the control room from level 7.  
 However, doing so will require the player to navigate through a maze of discarted shells and munitions (which are much larger than the player) while evading multiple moving turrets in order to open the blast door that blocks the way to the control room.
