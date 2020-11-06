@@ -375,4 +375,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Continued work on BCE9, excited to continue developing that railway gun.
 ### Day 097 [4/11/2020] 
 * Minor progress on BCE9, was out of action for the grand majority of the time due to injury.
-* Added rotating valve that lets you adjust the elevation of the turret, now I just need to figure out variable remaping. 
+* Added rotating valve that lets you adjust the elevation of the turret.
