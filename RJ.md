@@ -376,3 +376,8 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 097 [4/11/2020] 
 * Minor progress on BCE9, was out of action for the grand majority of the time due to injury.
 * Added rotating valve that lets you adjust the elevation of the turret.
+### Day 098 [5/11/2020] 
+* Orange-level storm on my area, walls & ceilings were damaged, meaning I had to spend more time keeping buckets empty than working. 
+* Minor progress on BCE9.
+### Day 099 [6/11/2020] 
+* Continued work on BCE9
