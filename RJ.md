@@ -381,3 +381,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Minor progress on BCE9.
 ### Day 099 [6/11/2020] 
 * Continued work on BCE9.
+### Day 100 [7/11/2020] 
+* Day 100! Yay!
+* Continued work on BCE9.
+* Begun research on improving static lighting (not baked, static)
