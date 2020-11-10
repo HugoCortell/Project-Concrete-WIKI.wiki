@@ -272,20 +272,30 @@ But this is all with good reason, it ensures that all is kept within the domain 
 I also believe that it is necessary to have this large set of arrays due to the complex nature of branching (linear) dialogue.  
 
 ## Abilities  
-Abilities are the player's superpowers, they are presented as [Word here for the field of medicine of peg legs] enhancements.
-### Highlight Vision  
-The highlight vision allows the player to highlight important objects within his field of view.  
-
-The game manager will upon loading a new level find and clear the player's "important" object array, then it will find an object named "Local Database" which stores that level's level-specific references (they are assigned in-editor) and have the player copy its "important" object array over.  
-Once this is done, the player will be able to activate this ability, which upon activation will get every object in the array using `foreach` and apply a shader which makes it glow red. This can be toggled using a simple boolean.  
-
-![](https://cdn.discordapp.com/attachments/727625891076898826/727625923423109190/TDDexp.jpg)
+Abilities are the player's superpowers, they are presented as bionic enhancements/extensions.  
+Originally there were a lot more abilities (many of which had been programmed), but were taken out to avoid excessive redundancy. 
 
 ### Freeze  
 Freeze is really straightforward and simple, requiring less than 20 lines of (new) code in total. There won't be a diagram for this one.
 
 Using events, the game will store in a list every game object that is currently being picked up by the player.  
 If the player uses the voice recognition to activate the ability, it will run a `foreach` item in the list and disable/enable its rigid body gravity.  
+### Boost
+Boost allows the player to propel itself in an arch at great distances.
+
+The player is physics-based which means that propelling the player forward is as easy as utilizing `_Rigidbody.AddExplosionForce`, however, getting the position _behind_ the player (where the explosion will emerge from) is much harder to get because "forward" is based on the direction the player is looking at, not the rigidbody.
+
+This is where Vector3.Cross comes from, by utilizing the (inverse) "left hand rule", we can get the position behind the player by combining `Vector3.Up` and `_HeadAnchor.transform.right`, then adding the position of the head anchor (the player's head) to the result).  
+<img src="https://docs.unity3d.com/StaticFiles/ScriptRefImages/LeftHandRuleDiagram.png" width="420">  
+This setup allows the entire function to be one line long and avoids unecessary references.
+
+### Shield
+Shield allows the player to summon a kinetic energy shield that blocks incoming projectiles.  
+Unlike other abilities, Shield is not self-contained, instead its code is broken between the actual Shield and the AI scripts.
+
+For starters, the Shield Manager controls and keeps track of the shield's state, which is no more than a series of invoke functions which flick booleans and modify shader data. The shield's game object has its own tag, which lets the AI turret (which ignores the shield and will only track the player itself) know that when a raycast ray has hit the shield, it must trigger a public function on the Shield Manager (which will simply modify shader data to show the shield as damaged, play some audio and then wait for a cooldown) rather than deal damage to the player.
+
+Its logic is very simple and very linear, however, it is capable of handeling unexpected circumstances such as the player being shot while the cooldown is active. During this time, the collider on the shield is disabled, which means it wont be registered by any raycast, thus eliminating the possibility of a cooldown being called twice.
 
 ## Physics Interactables
 Physics Interactables are game objects which contain physics and will execute code when grabbed or otherwise interacted with.  
