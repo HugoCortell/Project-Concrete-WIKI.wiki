@@ -48,5 +48,5 @@ Copyright (C) 2002-2019 M+ FONTS PROJECT
 http://mplus-fonts.osdn.jp  
 
 ## Special Thanks
-### Daniel Cornelius
-Programming assistance with plugin that did not end up being used on the project.
+### Programming Assistance
+Daniel Cornelius, William C and the Unity Developer Community.
