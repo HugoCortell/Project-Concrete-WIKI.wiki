@@ -385,3 +385,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Day 100! Yay!
 * Continued work on BCE9.
 * Begun research on improving static lighting (not baked, static)
+### Day 101 [8/11/2020] 
+* Continued work on BCE9. 90% Done with base geometry, although much refinement work is left.
+### Day 100 [9/11/2020] 
+* x
