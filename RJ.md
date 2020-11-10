@@ -387,6 +387,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Begun research on improving static lighting (not baked, static)
 ### Day 101 [8/11/2020] 
 * Continued work on BCE9. 90% Done with base geometry, although much refinement work is left.
-### Day 100 [9/11/2020] 
+### Day 102 [9/11/2020] 
 * Finished base geometry for BCE9.
 * Continued efforts to ensure voice acting is delivered in time. 
