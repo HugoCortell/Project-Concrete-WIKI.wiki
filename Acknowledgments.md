@@ -2,66 +2,47 @@
 This acts both as a "credits" and a "legal" file acknowledging the involvement of first and third parties.
 
 ## First-Party Individuals & Organizations
+### Hugo Cortell
+Developer.
+
 ### Vancouver Film School
 ASDA masters of the universe or something idk
 
-### Steve Royea (Part of VFS)
-ASDA audio
+### Steve Royea (VFS)
+Audio/Sound Design Collaborator.
 
-### ASAADAS
-ASDA
+### Kit Harrison
+Voice Actor for The AI.
+
+### Dewby
+Voice Actress for A.S.C.U.
+
+### UNKNOWN
+Voice Actor for the Tram Intercom System.
 
 ## Unity Plugins, Assets, Etc
-### ASAADAS
-ASDA
+### Virtual Reality Toolkit (VRTK) v4
+Base for all VR-related content.
 
-### ASAADAS
-ASDA
+### HOTween V2
+Primary animation tool used on project.
 
-### ASAADAS
-ASDA
+### Realtime CSG (Sander van Rossen)
+Primary level production tool for project.
 
-### ASAADAS
-ASDA
+### HoloShield (Guillermo Angel)
+Replacement for placeholder visuals for several game assets.
 
-### ASAADAS
-ASDA
+### ShaderForge (Freya Holmér)
+Primary shader development plug-in utilized.
 
-### ASAADAS
-ASDA
+### AllSkyFree (rpgwhitelock)
+Skyboxes utilized on several levels.
 
-## External Tools
-### ASAADAS
-ASDA
-
-### ASAADAS
-ASDA
-
-### ASAADAS
-ASDA
-
-### ASAADAS
-ASDA
+### TextMesh Pro
+Primary text rendering scheme utilized on project.
 
 ## External Resources
 ### M+ FONTS
 Copyright (C) 2002-2019 M+ FONTS PROJECT  
 http://mplus-fonts.osdn.jp  
-
-### ASAADAS
-ASDA
-
-### ASAADAS
-ASDA
-
-### ASAADAS
-ASDA
-
-### ASAADAS
-ASDA
-
-### ASAADAS
-ASDA
-
-### ASAADAS
-ASDA
