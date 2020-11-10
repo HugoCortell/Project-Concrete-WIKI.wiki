@@ -390,3 +390,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 102 [9/11/2020] 
 * Finished base geometry for BCE9.
 * Continued efforts to ensure voice acting is delivered in time. 
+### Day 103 [10/11/2020] 
+* Begun work on the Industry Night Plan.
