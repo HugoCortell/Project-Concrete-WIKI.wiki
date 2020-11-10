@@ -213,6 +213,8 @@ Examples of code will be either on the line itself or right below it depending o
         Debug.Log("<color=red>[A]KillZ:</color> An object has fallen and been destroyed!" + " (" + col + ")");
         Destroy(col.gameObject);
     }
+
+/// Nobody up until release noticed that this code would not actually work if it were used.
 ```
 * The usage of `Update` is to be avoided at all costs, when possible replace it with a self-calling delayed function.
 * The usage of `Type.Find` outside of awake is also to be avoided at all costs, unless absolutely necessary for reasons such as automation.
