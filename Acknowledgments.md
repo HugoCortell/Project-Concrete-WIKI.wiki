@@ -19,7 +19,7 @@ Voice Actress for A.S.C.U.
 
 ### Mackenzie H
 Voice Actor for the Tram Intercom System.  
-https://www.youtube.com/channel/UCnj72XL8dKUszg7T1_RshlQ
+https://www.youtube.com/c/MackenzieH459
 
 ## Unity Plugins, Assets, Etc
 ### Virtual Reality Toolkit (VRTK) v4
