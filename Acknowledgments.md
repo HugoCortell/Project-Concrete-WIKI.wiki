@@ -3,7 +3,9 @@ This acts both as a "credits" and a "legal" file acknowledging the involvement o
 
 ## First-Party Individuals & Organizations
 ### Hugo Cortell
-Developer.
+Developer.  
+https://github.com/HugoCortell  
+https://twitter.com/CortellHugo
 
 ### Vancouver Film School
 ASDA masters of the universe or something idk
@@ -15,8 +17,8 @@ Audio/Sound Design Collaborator.
 Voice Actor for The AI.
 
 ### Dewby
-Voice Actress for A.S.C.U.
-https://twitter.com/DewbyVoices
+Voice Actress for A.S.C.U.  
+https://twitter.com/DewbyVoices  
 https://dewby.info/
 
 ### Mackenzie H
