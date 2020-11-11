@@ -397,3 +397,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Begun designing BCE10, the grand (and honestly rushed and a tad disappointing) finnale. 
 * Implemented voice lines for level 1 and 2
 * All voice actors have signed the DAC, most legal paperwork is done.
+### Day 104 [11/11/2020] 
+* Metric ton of paperwork and legal stuff, these requirements are too specific!
