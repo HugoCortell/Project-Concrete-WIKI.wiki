@@ -394,3 +394,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Begun work on the [Industry Night Plan](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/INP).
 * Fixed geometry issues on BCE2
 * Fixed player ability settings on every level (players started with the wrong abilities)
+* Begun designing BCE10, the grand (and honestly rushed and a tad disappointing) finnale. 
