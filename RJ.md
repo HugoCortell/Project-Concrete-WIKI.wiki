@@ -392,3 +392,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Continued efforts to ensure voice acting is delivered in time. 
 ### Day 103 [10/11/2020] 
 * Begun work on the [Industry Night Plan](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/INP).
+* Fixed geometry issues on BCE2
