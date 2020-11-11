@@ -395,3 +395,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Fixed geometry issues on BCE2
 * Fixed player ability settings on every level (players started with the wrong abilities)
 * Begun designing BCE10, the grand (and honestly rushed and a tad disappointing) finnale. 
+* Implemented voice lines for level 1 and 2
+* All voice actors have signed the DAC, most legal paperwork is done.
