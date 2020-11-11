@@ -16,6 +16,8 @@ Voice Actor for The AI.
 
 ### Dewby
 Voice Actress for A.S.C.U.
+https://twitter.com/DewbyVoices
+https://dewby.info/
 
 ### Mackenzie H
 Voice Actor for the Tram Intercom System.  
