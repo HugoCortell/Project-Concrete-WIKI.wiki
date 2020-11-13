@@ -402,4 +402,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Implemented VO for level 7, although I'm still missing some lines.
 * Fixed bug on level 7 where you could load level 8 by spamming the data key.
 ### Day 105 [12/11/2020] 
-* Literally going through the Vietnam of legal stuff, _the trees speak small print_. 
+* Literally went through the Vietnam of legal stuff, _the trees speak small print_, but everyone was happy in the end!
