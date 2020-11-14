@@ -406,3 +406,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Begun designing and making level 10.
 ### Day 106 [13/11/2020] 
 * Continued work on level 10.
+* Finished writing lines for level 8, begun writing lines for level 9.
