@@ -1,8 +1,8 @@
 # Level Design Document 🧱
-The usage of CSGs means that level design is a very step-by-step process where you constnatly tweak, change and tune the map until it "feels right".  
+The usage of CSGs means that level design is a very iterative process where you constantly tweak, change and tune the map until it "feels right".  
 This means a lot of the images (and a few descriptions) might be wildly out of date. It still provides a valid point of reference and is even useful for providing a comparison between the (clearly crapper) original idea and the (better, further developed) results.
 
-This is also why I changed from proper level design blueprints to plain sketches, there is no point to creating such a meassured and well detailed plans if im going to make such heavy changes in response to gameplay influences.
+This is also why I changed from proper level design blueprints to plain sketches, there is no point to creating such a measured and well-detailed plans if I'm going to make such heavy changes in response to gameplay influences.
 
 ## Index
 * [Details and Information](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/LDD#details)
