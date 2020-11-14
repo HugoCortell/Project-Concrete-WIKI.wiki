@@ -394,7 +394,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Begun work on the [Industry Night Plan](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/INP).
 * Fixed geometry issues on BCE2
 * Fixed player ability settings on every level (players started with the wrong abilities)
-* Begun designing BCE10, the grand (and honestly rushed and a tad disappointing) finnale. 
+* Begun designing BCE10, the grand (and honestly rushed and a tad disappointing) finale. 
 * Implemented voice lines for level 1 and 2
 * All voice actors have signed the DAC, most legal paperwork is done.
 ### Day 104 [11/11/2020] 
@@ -404,5 +404,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 105 [12/11/2020] 
 * Literally went through the Vietnam of legal stuff, _the trees speak small print_, but everyone was happy in the end!
 * Begun designing and making level 10.
-### Day 105 [12/11/2020] 
+### Day 106 [13/11/2020] 
 * Continued work on level 10.
