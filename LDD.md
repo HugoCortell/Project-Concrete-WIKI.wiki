@@ -101,5 +101,11 @@ This fact is used to the player's advantage, whose objective is now to cycle the
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/773367957194801152/ezgif-6-c2a67f900627.gif" width="420">  
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/773053814684516412/delete.png" width="420">  
 The Control room itself does not have much, just a more complicated version of the control room from level 7.  
-However, doing so will require the player to navigate through a maze of discarted shells and munitions (which are much larger than the player) while evading multiple moving turrets in order to open the blast door that blocks the way to the control room.
-<img src="https://cdn.discordapp.com/attachments/727625891076898826/773050912188268564/delete.png" width="720">  
+However, doing so will require the player to navigate through a maze of discarded shells and munitions (which are much larger than the player) while evading multiple moving turrets in order to open the blast door that blocks the way to the control room.
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/773050912188268564/delete.png" width="720"> 
+### BCE10
+This level is the end, the player just talks to The AI and leaves.  
+Not the greatest ending. Usually, there's a "but" after this, not here. Not with the time I had left.  
+<img src="https://cdn.discordapp.com/attachments/727625891076898826/777029120881328148/delete.png" width="420">   
+The player starts inside a vent and crawls out into an "overseeing" room, attentative players will remember that The AI is being forced to work for the federation, this room reinforces that.  
+Once inside, the player can freely access the "core room" where the central mainframe of The AI lays. To finish the level, the player must disable the "Overwatch Unit" attached to the mainframe by throwing a EMP-grande-like item, upon doing this, The AI will become thankful towards the player and open the elevator for him.
