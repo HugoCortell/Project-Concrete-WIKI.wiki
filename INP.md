@@ -1,9 +1,9 @@
 # Industry Night Plan 👁️‍🗨️
-Industry Night is the time when my project will be presented to important people in the industry. They will be the judges of my work.  
-As such, it is only natural that I prepare and plan as best as I can.
+Industry Night (also called Pitch & Play) is the time when my project will be presented to important people in the industry.  
+They will be the judges of my work, as such, it is only natural that I prepare and plan as best as I can.
 
 ## Zoom
-WhawhilIdoviazoom
+_I am still inquiring about what exactly zoom is for and how long it lasts._
 
 ## Twitch
 Twitch will play a pre-recorded full gameplay (~45 minutes) video on loop for the entire duration of the event.  
