@@ -94,7 +94,7 @@ After the introduction of turrets comes the final ability, "shield". It blocks b
 
 ### BCE9
 This level is the grand finale, a great set-piece stands at its centre.  
-A railway meant to vaporize fortifications from great distances, so great that its barrel can fit the size of the player.  
+A railway gun meant to vaporize fortifications from great distances, so great that its barrel can fit the size of the player.  
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/773051235452452915/delete.png" width="420">
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/774904378712522783/delete.png" width="420">  
 This fact is used to the player's advantage, whose objective is now to cycle the gun and raise its barrel so it may be used as a ramp to access the final level.  
