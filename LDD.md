@@ -104,8 +104,7 @@ The Control room itself does not have much, just a more complicated version of t
 However, doing so will require the player to navigate through a maze of discarded shells and munitions (which are much larger than the player) while evading multiple moving turrets in order to open the blast door that blocks the way to the control room.
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/773050912188268564/delete.png" width="720"> 
 ### BCE10
-This level is the end, the player just talks to The AI and leaves.  
-Not the greatest ending. Usually, there's a "but" after this, not here. Not with the time I had left.  
+This level is very different from my original idea, time constraints tend to do that.  
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/777029120881328148/delete.png" width="420">   
-The player starts inside a vent and crawls out into an "overseeing" room, attentative players will remember that The AI is being forced to work for the federation, this room reinforces that.  
-Once inside, the player can freely access the "core room" where the central mainframe of The AI lays. To finish the level, the player must disable the "Overwatch Unit" attached to the mainframe by throwing a EMP-grande-like item, upon doing this, The AI will become thankful towards the player and open the elevator for him.
+The player starts inside a vent and crawls out into an "overseeing" room, attentive players will remember that The AI is being forced to work for the federation, this room reinforces that.  
+Once inside, the player can freely access the "core room" where the central mainframe of The AI lays. To finish the level, the player must disable the "Overwatch Unit" attached to the mainframe by throwing an EMP-grande-like item, upon doing this, The AI will become thankful towards the player and open the elevator for him.
