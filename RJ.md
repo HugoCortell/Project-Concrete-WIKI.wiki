@@ -407,3 +407,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 106 [13/11/2020] 
 * Continued work on level 10.
 * Finished writing lines for level 8 and 9.
+### Day 107 [14/11/2020] 
+* Finished base geometry for level 10. It's a very basic level.
