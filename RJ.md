@@ -411,3 +411,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Finished base geometry for level 10. It's a very basic level.
 * ~~Fixed objects being too light on level 3, required the addition of all-new physics code which is dreadfully hacky because it was made in two hours. The last two hours of the day to be more specific.~~
 * Did not work. Dirty fix it is, it's not like I got an entire dev team behind me to remake the engine when the physics break. 
+### Day 108 [15/11/2020] 
+* Finished writing dialogue for the whole game. Now is the time for implementation and bugfixes.
