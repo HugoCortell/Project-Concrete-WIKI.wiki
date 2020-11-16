@@ -416,3 +416,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Made player run at native resolution (on borderless windowed because fullscreen is for evil developers).
 * Fixed issue where cortana would not work while the app was unselected, now the entire app stops working when unselected.
 * Tried to have the game render the VFS logo as per request, was unable to because of technical difficulties with the engine. I am baffled at how poorly thought-out this was, this is incredible. 
+### Day 109 [16/11/2020] 
+* Made my own rudimentary splash screen by abusing quirks in the engine, I refuse to waste more time on this. 
