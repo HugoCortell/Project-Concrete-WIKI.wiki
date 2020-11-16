@@ -414,4 +414,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 108 [15/11/2020] 
 * Finished writing dialogue for the whole game. Now is the time for implementation and bugfixes.
 * Made player run at native resolution (on borderless windowed because fullscreen is for evil developers).
-* Fixed issue where cortana would not work while app was unselected, now the entire app stops working when unselected.
+* Fixed issue where cortana would not work while the app was unselected, now the entire app stops working when unselected.
+* Tried to have the game render the VFS logo as per request, was unable to because of technical difficulties with the engine. I am baffled at how poorly thought-out this was, this is incredible. 
