@@ -419,3 +419,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 109 [16/11/2020] 
 * Made my own rudimentary splash screen by abusing quirks in the engine, I refuse to waste more time on this. 
 * Begun work on credits section.
+* Finished all legal paperwork, sent it in for final check.
+* Did a bunch of minor tasks.
