@@ -27,14 +27,15 @@ This is also why I changed from proper level design blueprints to plain sketches
 ### Menu Level
 The game's menu is an actual level, this is because staring at floating text is not immersive.  
 
-The way the level is set up is quite simple, the player appears in a dark room where there are a few TV's explaining the bare basics of movement and interaction with buttons. A voice will help the player along if he takes too long to figure it out.  
+The way the level is set up is quite simple, the player appears in a dark room where there are a few images explaining the bare basics of movement and interaction with buttons.  
+The player can load a save or start a new game from here, once they have proven the hardware is compatible.  
 
-The player will inevitably cross the dark room in order to press the big, bright, red button.  
-This will fade the screen out and play an audio cue letting the player know who he is and what is is doing before loading the next level.  
-The audio will be of a doctor and a nurse debating if he is ready to be sent to the BRI, after all, he only lost the majority of its body parts and functions a short while ago!  
+This section also holds the credits, which are unlocked after beating the game.
 
 On a similar topic, the game does not feature a pause menu because SteamVR already provides one. Its better than anything I could make for sure.
 ### Tram Ride
+The player is unable to move during this segment, it is a scripted (on-rails one may even say) scene that gives context to the player.  
+
 ## Biomedical Centre Entrance (Biomedical Research Institute)
 ### BCE1
 This is the testing subject arrivals station of the biomedical research institute.  
