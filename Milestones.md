@@ -34,8 +34,7 @@ Milestones with ⚠️ are critical milestones, they were added in by VFS and th
 ## Beta
 | Milestone| Deadline| Status| Accomplishment Goal|
 | ------ | ------ | ------ | ------ |
-| Implement Voice Lines| UNKNOWN| 📆| Have all the character's voice lines fully implemented into the game.|
-| Second Half| UNKNOWN| ✔| All levels up until ending have been finished.|
-| Extra Content| UNKNOWN| 🛠| Credits level + easter eggs.|
-| Final Audio Pass| UNKNOWN| 📆| All audio (SFX and BG) has been implemented.|
-| cell | UNKNOWN| 📆| cell |
+| Implement Voice Lines| 24/11/2020| 📆| Have all the character's voice lines fully implemented into the game.|
+| Second Half| 20/11/2020| ✔| All levels up until ending have been finished.|
+| Extra Content| 20/11/2020| 🛠| Credits level + easter eggs.|
+| Final Audio Pass| 24/11/2020| 🛠| All audio (SFX and BG) has been implemented.|
