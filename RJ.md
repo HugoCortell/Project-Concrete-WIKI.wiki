@@ -424,3 +424,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 110 [17/11/2020] 
 * Begun work with Quin to fix the laser bug, things look promising.
 * Fixed bug with turrets shooting too early, it had to do with optimization: Basically, the turret stops updating its info when you are outside of its range, but it never bothers to do a final refresh before that, which means it keeps the "hit count" stored until you next step into bounds.
+* Begun to tweak intro level to match custom audio lines.
