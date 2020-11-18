@@ -430,3 +430,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 111 [18/11/2020] 
 * Added image to BCE3 which explains the correct Order of Operations. There is NO WAY players can get confused anymore.
 * Fixed several minor bugs.
+* Expanded on "streaming tools" so the game is easier to record, getting ready for that trailer!
