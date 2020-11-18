@@ -427,3 +427,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Begun to tweak intro level to match custom audio lines.
 * Fixed intro issues, github at it again.
 * Streamed the whole game from start to finish, due to the lack of audio on some levels, it only took like 40 minutes!
+### Day 111 [18/11/2020] 
+* Added image to BCE3 which explains the correct Order of Operations. There is NO WAY players can get confused anymore.
