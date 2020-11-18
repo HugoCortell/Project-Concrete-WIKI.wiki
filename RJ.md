@@ -421,3 +421,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Begun work on credits section.
 * Finished all legal paperwork, sent it in for final check.
 * Did a bunch of minor tasks.
+### Day 110 [17/11/2020] 
+* Begun work with Quin to fix the laser bug, things look promising.
