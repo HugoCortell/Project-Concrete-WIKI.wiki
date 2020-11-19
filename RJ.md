@@ -431,3 +431,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Added image to BCE3 which explains the correct Order of Operations. There is NO WAY players can get confused anymore.
 * Fixed several minor bugs.
 * Expanded on "streaming tools" so the game is easier to record, getting ready for that trailer!
+* Implemented all audio for two entire levels and added some extra lines for another four.
