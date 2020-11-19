@@ -432,3 +432,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Fixed several minor bugs.
 * Expanded on "streaming tools" so the game is easier to record, getting ready for that trailer!
 * Implemented all audio for two entire levels and added some extra lines for another four.
+* Dislocated a shoulder preventing my cat from eating plastic.
