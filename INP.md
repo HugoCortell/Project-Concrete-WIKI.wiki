@@ -10,6 +10,6 @@ Twitch will play a pre-recorded full gameplay (~45 minutes) video on loop for th
 The video will be streamed through OBS and will contain a greenscreen capture of myself layered on top of the footage, this will help showcase that it is a VR game.
 
 ## Preparation
-Two specific sets of media will be produced in preparatuon for industry night;  
-The first will be a trailer, this will esetially include a condensed version of the game as an emotional experience. It has little value as a showcase piece but it will help attract people to the zoom call, which will in turn lead them to the actual showcase.  
-The second will be a non-vr demo that will showcase the game's voice recognition in an isolated enviroment.
+Two specific sets of media will be produced in preparation for industry night;  
+The first will be a trailer, this will be quite standard, just teasing the game's story (which is more than enough because it shows that the game is long enough to even have a story!). It has little value as a showcase piece but it will help attract people to the zoom call, which will in turn lead them to the actual showcase.  
+The second will be a "condensed gameplay recording", its basically just highlights of the game. This is for groups that want to see the whole game without actually spending an hour watching me play it. It also acts as a sort of developer commentary.
