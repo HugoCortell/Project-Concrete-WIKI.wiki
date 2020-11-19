@@ -434,3 +434,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Implemented all audio for TRHEE entire levels and added some extra lines for another four. This leaves just one level before it's all done.
 * Dislocated a shoulder preventing my cat from eating plastic.
 * Improved dialogue text rendering. 
+### Day 112 [19/11/2020] 
+* Continued with minor improvements to audio.
