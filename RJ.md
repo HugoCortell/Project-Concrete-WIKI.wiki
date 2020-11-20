@@ -438,3 +438,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Continued with minor improvements to audio.
 * THE LASER BUG IS FINALLY FULLY FIXED, THANK YOU QUIN.
 * Played the entire game through and through and wrote down every single tiny mistake that needed to be fixed.
+* Begun recording footage for trailer.
