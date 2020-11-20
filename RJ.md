@@ -439,3 +439,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * THE LASER BUG IS FINALLY FULLY FIXED, THANK YOU QUIN.
 * Played the entire game through and through and wrote down every single tiny mistake that needed to be fixed.
 * Begun recording footage for trailer.
+* Continued to tweak tram section so its got less "free space". Changed the way audio is handled.
