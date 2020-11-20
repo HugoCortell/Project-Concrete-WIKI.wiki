@@ -436,3 +436,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Improved dialogue text rendering. 
 ### Day 112 [19/11/2020] 
 * Continued with minor improvements to audio.
+* THE LASER BUG IS FINALLY FULLY FIXED, THANK YOU QUIN.
