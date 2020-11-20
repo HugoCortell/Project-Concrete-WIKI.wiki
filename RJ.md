@@ -440,3 +440,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Played the entire game through and through and wrote down every single tiny mistake that needed to be fixed.
 * Begun recording footage for trailer.
 * Continued to tweak tram section so its got less "free space". Changed the way audio is handled.
+### Day 113 [20/11/2020] 
+* Re-baked a bunch of levels, took a lot of time.
