@@ -442,3 +442,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Continued to tweak tram section so its got less "free space". Changed the way audio is handled.
 ### Day 113 [20/11/2020] 
 * Re-baked a bunch of levels, took a lot of time.
+* Streamed the whole game, lasted an hour and a half (half-hour can be cut out for industry night).
+* Fixed collision issues with level 9, Fixed UVs on level 2.
+* Fix vent on level 9, by removing it.
