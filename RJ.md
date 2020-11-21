@@ -445,3 +445,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Streamed the whole game, lasted an hour and a half (half-hour can be cut out for industry night).
 * Fixed collision issues with level 9, Fixed UVs on level 2.
 * Fix vent on level 9, by removing it.
+* Begun making trailer.
