@@ -22,7 +22,7 @@ There is a tab to the right which contains a list of all pages, otherwise [visit
 * [MOVED: Character Backstory](https://github.com/HugoCortell/Project-Concrete-WIKI/wiki/NDS#backstory--characteristics)
 
 ## High Concept  
-This is a first-person VR game where the player, a mere conscript which has been given bionic parts after an accident, must use his using his newfound abilities to puzzle a way out of military re-conscription and escape a medical research institute operated by a fascist AI.
+This is a first-person VR game where the player, a mere conscript which has been given bionic parts after an accident, must use his newfound abilities to puzzle a way out of military re-conscription and escape a medical research institute operated by an evil AI.
 
 ## Vision Statement  
 The goal of Project Concrete is to create an awe-inspiring world to go alongside the well-thought-out control scheme that will lead to an environment where immersion is maximized and used to great effect in order enhance the puzzle-solving gameplay of the game.
