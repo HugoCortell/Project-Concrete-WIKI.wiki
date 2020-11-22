@@ -450,3 +450,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Continued editing trailer.
 * Finished Alpha Report (my fingers still hurt).
 * Removed ability to push. It was never useful enough. 
+* VRTK introduced a new bug. I cant even. No. Stop.
