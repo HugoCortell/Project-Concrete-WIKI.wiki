@@ -451,3 +451,4 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Finished Alpha Report (my fingers still hurt).
 * Removed ability to push. It was never useful enough. 
 * VRTK introduced a new bug. I cant even. No. Stop.
+* Made [30 second gameplay sample video](https://twitter.com/CortellHugo/status/1330403725140242432) as per request. 
