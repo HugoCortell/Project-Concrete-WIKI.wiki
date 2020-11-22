@@ -446,3 +446,7 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Fixed collision issues with level 9, Fixed UVs on level 2.
 * Fix vent on level 9, by removing it.
 * Begun making trailer.
+### Day 113 [20/11/2020] 
+* Continued editing trailer.
+* Finished Alpha Report (my fingers still hurt).
+* Removed ability to push. It was never useful enough. 
