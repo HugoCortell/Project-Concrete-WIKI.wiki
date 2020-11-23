@@ -452,3 +452,6 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 * Removed ability to push. It was never useful enough. 
 * VRTK introduced a new bug. I cant even. No. Stop.
 * Made [30 second gameplay sample video](https://twitter.com/CortellHugo/status/1330403725140242432) as per request. 
+### Day 115 [22/11/2020] 
+* Continued editing trailer.
+* Got 28 game screenshots (from a selection of 58). Selected the four I liked the most.
