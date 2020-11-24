@@ -455,3 +455,5 @@ This section encompasses all work done previous to any milestone, this is pre-pr
 ### Day 115 [22/11/2020] 
 * Continued editing trailer.
 * Got 28 game screenshots (from a selection of 58). Selected the four I liked the most.
+### Day 116 [23/11/2020] 
+* Broke the entire project trying not to break it.
