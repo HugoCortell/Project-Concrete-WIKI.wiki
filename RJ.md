@@ -458,3 +458,6 @@ _**NOTE: There might be some reports that have the same day written, this is bec
 ### Day 117 [24/11/2020] 
 * Alpha Presentation
 * Continued editing trailer
+### Day 118 [25/11/2020] 
+* Found a fix for the VRTK gimbal lock bug. Thank you fox. 
+* Making push towards other bug.
