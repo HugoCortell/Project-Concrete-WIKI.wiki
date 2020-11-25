@@ -7,7 +7,7 @@ However, they were not very good so I removed and replaced them with spray-paint
 <img src="https://cdn.discordapp.com/attachments/727625891076898826/778122249273868318/delete5.jpg" width="420"> 
 
 The quality was also quite bad, they were not just ugly but often gave little to no useful information about the current level or even lore.  
-I also decided during M2 that I would remove all images containing identificable people in them, both for storytelling reasons but also out of basic respect for the people in the images.
+I also decided during M2 that I would remove all images containing identifiable people in them, both for storytelling reasons but also out of basic respect for the people in the images.
 
 ## Horror Level [M2]
 Early in M2 I knew I wanted to make a horror level based on a dark maze (like the one in level 1 but dark), I also wanted the player to be chased by something while having to pick up a flare or a flashlight.
@@ -21,3 +21,6 @@ The goal was to find a way out of the maze by turning on bridges and stuff while
 ![](https://cdn.discordapp.com/attachments/727625891076898826/769702418903859230/Ek482wJWMAEQe-o.png)
 
 I still want to do it, but I know programming the AI, getting the IK ready and the rest would be too expensive and might take an entire milestone alone to complete. I can make 4 levels in that time.
+
+## Game Ending [Alpha]
+More information about this to be added soon.
