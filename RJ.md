@@ -462,5 +462,6 @@ _**NOTE: There might be some reports that have the same day written, this is bec
 * Found a fix for the VRTK gimbal lock bug. Thank you fox. 
 * Making push towards other bug.
 ### Day 119 [26/11/2020] 
+* Small update to menu.
 * Final Beta build.
 * Continued to work on trailer. Today was a good day.
