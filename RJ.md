@@ -465,3 +465,19 @@ _**NOTE: There might be some reports that have the same day written, this is bec
 * Small update to menu.
 * Final Beta build.
 * Continued to work on trailer. Today was a good day.
+### Day 120 [27/11/2020] 
+* I got so piled-up with video editing and trying to meet the requirements of three different (and conflicting!) pitch and play asset lists that I kind of forgot to update this until the 4th. Oopsies.
+* Continued working on trailer.
+### Day 121 [28/11/2020] 
+* Continued working on trailer.
+### Day 122 [29/11/2020] 
+* Continued working on trailer and teaser.
+### Day 123 [30/11/2020] 
+* Continued working on trailer and teaser.
+### Day 124 [1/12/2020] 
+* Continued working on trailer, teaser and other pitch and play assets.
+### Day 125 [2/12/2020] 
+* Continued working on Teaser and other pitch and play assets.
+### Day 125 [3/12/2020] 
+* Finished working on pitch and play assets.
+* Had to submit the final build early because one file says by the 4th and another by the 9th.
