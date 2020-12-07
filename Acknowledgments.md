@@ -48,6 +48,9 @@ Skyboxes utilized on several levels.
 Primary text rendering scheme utilized on the project.
 
 ## External Resources
+### ZapSplat
+Additional sound effects from https://www.zapsplat.com
+
 ### M+ FONTS
 Copyright (C) 2002-2019 M+ FONTS PROJECT  
 http://mplus-fonts.osdn.jp  
